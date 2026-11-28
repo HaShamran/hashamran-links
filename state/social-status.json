@@ -1,17 +1,10 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": {
-    "slot": "2026-11-28#2",
-    "slug": "2026-07-27-conti-big-techs-war-on-human-achievement",
-    "quote": 1,
-    "text": "״תמיד רצינו להוציא תחת ידינו לא רק שירה, אלא משוררים; [...] לא רק מדיניות, אלא מדינאים.״ גרגורי קונטי על מה שהבינה המלאכותית תיקח מאיתנו.\n\nhttps://hashamran.github.io/hashamran-links/2026-07-27-conti-big-techs-war-on-human-achievement.html",
-    "at": "2026-11-28T19:05:19+00:00",
-    "buffer_id": "6b0b25f01a50ad40505d001a"
-  },
+  "tweet": null,
   "alerts": [
-    "2026-11-12-fletcher-is-us-manufacturing-recovering-the-midterm-scorecard has waited 1d 14h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-11-25-frankopan-the-rise-and-fall-of-the-byzantine-empire has waited 1d 14h to be published: check that dud is on and signed in to Substack (run login.cmd)"
+    "2026-11-12-fletcher-is-us-manufacturing-recovering-the-midterm-scorecard has waited 1d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-11-25-frankopan-the-rise-and-fall-of-the-byzantine-empire has waited 1d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)"
   ],
   "substack_unreachable": true
 }
