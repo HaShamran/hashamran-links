@@ -1,9 +1,17 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-11-28#1",
+    "slug": "2026-07-27-conti-big-techs-war-on-human-achievement",
+    "quote": 0,
+    "text": "״אנו צופים במהירות מדהימה בהיווצרותו של עולם שבו הבינה המלאכותית מרבה ממצאים אך מייתרת את המוצאים.״ גרגורי קונטי ב־Compact.\n\nhttps://hashamran.github.io/hashamran-links/2026-07-27-conti-big-techs-war-on-human-achievement.html",
+    "at": "2026-11-28T14:05:25+00:00",
+    "buffer_id": "6b0adfa6be536564e4355f9c"
+  },
   "alerts": [
     "2026-11-12-fletcher-is-us-manufacturing-recovering-the-midterm-scorecard has waited 1d 9h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-11-25-frankopan-the-rise-and-fall-of-the-byzantine-empire has waited 1d 9h to be published: check that dud is on and signed in to Substack (run login.cmd)"
-  ]
+  ],
+  "substack_unreachable": true
 }
