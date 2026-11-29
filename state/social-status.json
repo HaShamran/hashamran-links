@@ -1,16 +1,8 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": {
-    "slot": "2026-11-29#2",
-    "slug": "2026-11-25-frankopan-the-rise-and-fall-of-the-byzantine-empire",
-    "quote": 1,
-    "text": "״יריבים קמו ונפלו; העיקר, בנסיבות כאלה, היה לשמור על קור רוח.״ פיטר פרנקופן ב־Engelsberg Ideas.\n\nhttps://hashamran.github.io/hashamran-links/2026-11-25-frankopan-the-rise-and-fall-of-the-byzantine-empire.html",
-    "at": "2026-11-29T19:05:21+00:00",
-    "buffer_id": "6b0c77713e3c740122da79ec"
-  },
+  "tweet": null,
   "alerts": [
     "2026-09-17-mccarthy-swedens-election-has-a-harsh-lesson-for-america-first-conservatives has waited 1d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)"
-  ],
-  "substack_unreachable": true
+  ]
 }
