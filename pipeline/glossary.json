@@ -1370,10 +1370,8 @@
  {
   "en": "lumber",
   "he": "עץ מנוסר",
-  "avoid": [
-   "עצים"
-  ],
-  "note": "Fletcher 2026-11-27."
+  "avoid": [],
+  "note": "Fletcher 2026-11-27. (no avoid form: ״עצים״ and ״מרץ״ = vigor have other meanings)"
  },
  {
   "en": "excommunicate",
@@ -1446,5 +1444,60 @@
   "he": "הגבלה",
   "avoid": [],
   "note": "McCarthy 2026-11-28; 'restriction is not restoration' → הגבלה איננה שיקום."
+ },
+ {
+  "en": "apportionment (House seats)",
+  "he": "חלוקת המושבים",
+  "avoid": [],
+  "note": "Weingarten 2026-11-29."
+ },
+ {
+  "en": "usual residence (Census)",
+  "he": "מקום המגורים הרגיל",
+  "avoid": [],
+  "note": "Weingarten 2026-11-29."
+ },
+ {
+  "en": "respondents (census, survey)",
+  "he": "הנשאלים",
+  "avoid": [],
+  "note": "Weingarten 2026-11-29; משיבים is a court term. (no avoid form: ״המשיבים״ is right in court contexts)"
+ },
+ {
+  "en": "originalist reading",
+  "he": "פרשנות הנשענת על המשמעות המקורית של החוקה",
+  "avoid": [
+   "מקורנית",
+   "הפרשנות המקורית"
+  ],
+  "note": "Weingarten 2026-11-29."
+ },
+ {
+  "en": "recursive self-improvement (RSI)",
+  "he": "שיפור עצמי רקורסיבי (RSI)",
+  "avoid": [],
+  "note": "Piper 2026-11-29."
+ },
+ {
+  "en": "sleepwalk into",
+  "he": "לצעוד כסהרורים אל",
+  "avoid": [
+   "להיגרר כסהרורים"
+  ],
+  "note": "Piper 2026-11-29."
+ },
+ {
+  "en": "plan",
+  "he": "תכנית",
+  "avoid": [
+   "תוכנית"
+  ],
+  "note": "STYLE.md: תכלת writes תכנית (168 to 2)."
+ },
+ {
+  "en": "March (month)",
+  "he": "מרס",
+  "avoid": [],
+  "note": "Piper 2026-11-29; house spelling. (no avoid form: ״עצים״ and ״מרץ״ = vigor have other meanings)"
  }
 ]

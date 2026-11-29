@@ -653,5 +653,29 @@
     "status": "translated",
     "source": "backfill",
     "post": "posts/2026-09-17-mccarthy-swedens-election-has-a-harsh-lesson-for-america-first-conservatives/post.json"
+  },
+  {
+    "url": "https://thefederalist.com/2026/09/17/why-trumps-plan-to-stop-noncitizens-from-rigging-the-census-might-work-this-time",
+    "title": "Why Trump’s Plan to Stop Noncitizens From Rigging the Census Might Work This Time",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-09-17-weingarten-why-trumps-plan-to-stop-noncitizens-from-rigging-the-census-might-work-this-time/post.json"
+  },
+  {
+    "url": "https://heritage.org/conservatism/report/make-classical-education-roman-again",
+    "title": "Make Classical Education Roman Again",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "failed",
+    "source": "backfill",
+    "error": "extraction garbled (same Heritage report bug as Papadopoulos 27 Nov): footnote texts interleaved with the body and words lost before italic spans (e.g. P41 \"*The Paideia Proposal*, Adler rejects...\", P149 \"*līber*, Latin for free) because...\"). Needs a clean copy (PDF)."
+  },
+  {
+    "url": "https://theargumentmag.com/p/losing-control-of-ai-is-actually",
+    "title": "Losing Control of AI is Actually the Plan",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-09-08-piper-losing-control-of-ai-is-actually-the-plan/post.json"
   }
 ]

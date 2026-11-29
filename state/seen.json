@@ -158,17 +158,20 @@
   "https://thefederalist.com/2026/09/17/why-trumps-plan-to-stop-noncitizens-from-rigging-the-census-might-work-this-time": {
     "title": "Why Trump’s Plan to Stop Noncitizens From Rigging the Census Might Work This Time",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-11-29T03:44:23+00:00"
   },
   "https://heritage.org/conservatism/report/make-classical-education-roman-again": {
     "title": "Make Classical Education Roman Again",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-11-29T03:44:23+00:00"
   },
   "https://theargumentmag.com/p/losing-control-of-ai-is-actually": {
     "title": "Losing Control of AI is Actually the Plan",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-11-29T03:44:23+00:00"
   },
   "https://firstthings.com/why-the-afd-wins": {
     "title": "Why the AfD Wins",

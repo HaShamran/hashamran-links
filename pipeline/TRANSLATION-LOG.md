@@ -730,3 +730,26 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   ״לבטל״; "a close parliamentary system" calqued as ״צמודה״; quote cut a leading ״אבל״ without ״[...]״.
 - Not translated today: Goodwin "Why Britain will vote to Stay Out" (mattgoodwin.org TLS certificate error, failed);
   Moore & Weyl, American Affairs (only the endnotes are served, paywalled).
+
+### 2026-11-29 · 2026-09-17-weingarten-why-trumps-plan-to-stop-noncitizens-from-rigging-the-census-might-work-this-time
+- The Federalist op-ed (18 paragraphs, backfill). Title ״מדוע הפעם טראמפ עשוי להוציא לא־אזרחים מן המפקד״; the
+  literal 13-word title failed the TITLES.md length check. No bio on the page.
+- Pass 2 (2 major, one error): "blunting the impact of decades of open borders via the Census" came out as the borders'
+  impact *on* the Census → ״שימוש במפקד כדי לרכך את ההשפעה של...״ (body and quote 3). Minor: subtitle "new rule" → it
+  is only ״תקנה מוצעת״; "executive action" ≠ ״צו נשיאותי״; census "respondents" = ״הנשאלים״, not ״המשיבים״ (a court
+  term); "latest salvo" ≠ ״המטח האחרון״ → ״האחרון עד כה״; "originalist reading" ≠ ״המקורנית״ or ״בפרשנות המקורית״
+  (= first interpretation) → ״הנשענת על המשמעות המקורית של החוקה״ (caught again by the fix-check).
+
+### 2026-11-29 · 2026-09-08-piper-losing-control-of-ai-is-actually-the-plan
+- The Argument (Substack) explainer on recursive self-improvement, 26 paragraphs. Title ״אובדן השליטה בבינה המלאכותית
+  הוא בעצם התכנית״. Reader comments and "Recommended reading" dropped; truncated image credit dropped.
+- First draft failed qc on distinct connectives (5) → added ״אפוא״, ״אמנם… אך״, ״שהרי״, ״עם זאת״; ״עצמו״ forms over
+  the median → cut emphatic ״עצמה/עצמם״.
+- Pass 2 (0 major, 19 minor): ״תכנית״ not ״תוכנית״ (STYLE.md: 168 to 2 in תכלת; 13 older posts use ״תוכנית״);
+  ״מרס״ not ״מרץ״; "sleepwalked into" = walked in ourselves → ״צעדנו כסהרורים אל״ (not ״נגררנו״); "track record" ≠
+  ״הרקורד״; "beat the drum" calque; anaphora "It's that… It's that…" must not become bare ״ש…״ fragments.
+- Heritage "Make Classical Education Roman Again" marked failed: same Heritage report extraction bug (footnotes
+  interleaved, words lost before italic spans).
+- Glossary note: an "avoid" form is checked across the whole body whenever the English term appears, so it must not be
+  a common word with other meanings (״עצים״, ״מרץ״ = vigor, ״המשיבים״ in court). Waiting posts Weingarten, Fletcher and
+  Frankopan re-finalized after ״תוכנית״ → ״תכנית״.
