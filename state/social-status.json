@@ -1,9 +1,16 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-11-29#1",
+    "slug": "2026-11-25-frankopan-the-rise-and-fall-of-the-byzantine-empire",
+    "quote": 0,
+    "text": "״באלף השנים הבאות, להיות רומאי פירושו היה להיות נוצרי. גיוון והכלה לא נתקלו בהסתייגות; הם פשוט לא היו קיימים.״ פיטר פרנקופן על האימפריה הרומית במזרח.\n\nhttps://hashamran.github.io/hashamran-links/2026-11-25-frankopan-the-rise-and-fall-of-the-byzantine-empire.html",
+    "at": "2026-11-29T14:05:20+00:00",
+    "buffer_id": "6b0c3120f3fb62025638cac1"
+  },
   "alerts": [
-    "2026-09-17-mccarthy-swedens-election-has-a-harsh-lesson-for-america-first-conservatives has waited 1d 9h to be published: check that dud is on and signed in to Substack (run login.cmd)"
+    "2026-09-17-mccarthy-swedens-election-has-a-harsh-lesson-for-america-first-conservatives has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)"
   ],
   "substack_unreachable": true
 }
