@@ -155,7 +155,7 @@
     "slug": "2026-09-17-weingarten-why-trumps-plan-to-stop-noncitizens-from-rigging-the-census-might-work-this-time",
     "field": "title",
     "find": "מדוע הפעם טראמפ עשוי להוציא לא־אזרחים מן המפקד",
-    "replace": "לספור רק אזרחים: מדוע הפעם טראמפ עשוי להצליח"
+    "replace": "רק אזרחים במפקד האוכלוסין: מדוע הפעם טראמפ עשוי להצליח"
   },
   {
     "id": "2026-11-30-weingarten-1",
@@ -168,6 +168,13 @@
     "slug": "2026-09-17-weingarten-why-trumps-plan-to-stop-noncitizens-from-rigging-the-census-might-work-this-time",
     "field": "title",
     "find": "מדוע תכנית טראמפ למפקד האוכלוסין עשויה להצליח הפעם",
-    "replace": "לספור רק אזרחים: מדוע הפעם טראמפ עשוי להצליח"
+    "replace": "רק אזרחים במפקד האוכלוסין: מדוע הפעם טראמפ עשוי להצליח"
+  },
+  {
+    "id": "2026-11-30-weingarten-title-3",
+    "slug": "2026-09-17-weingarten-why-trumps-plan-to-stop-noncitizens-from-rigging-the-census-might-work-this-time",
+    "field": "title",
+    "find": "לספור רק אזרחים: מדוע הפעם טראמפ עשוי להצליח",
+    "replace": "רק אזרחים במפקד האוכלוסין: מדוע הפעם טראמפ עשוי להצליח"
   }
 ]
