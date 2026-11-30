@@ -753,3 +753,35 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
 - Glossary note: an "avoid" form is checked across the whole body whenever the English term appears, so it must not be
   a common word with other meanings (״עצים״, ״מרץ״ = vigor, ״המשיבים״ in court). Waiting posts Weingarten, Fletcher and
   Frankopan re-finalized after ״תוכנית״ → ״תכנית״.
+
+### 2026-11-30 · 2026-09-08-holland-the-sickness-and-silliness-of-modern-socialism
+- spiked report on the Socialism 2026 conference, 15 paragraphs. Two inserted related-article subheads dropped.
+- "tower blocks" (British public housing) → ״מגדלי המגורים של שכונות הדיור הציבורי״, in body and quote 2; the
+  back-translation was re-run after the change.
+- Pass 2 (0 major, 13 minor): keep the author's insults at full strength ("fattie" ≠ ״שמנמן״, "freaks" ≠ ״משונים״);
+  "Sounds like a plan" is a stock phrase, not ״נשמע כמו תכנית״; unvocalized ״הדוגמה״ reads as "the example", so
+  "dogma" gets a vowel (״הדוֹגמה״); comma goes outside the closing quote mark (STYLE §12); "up to $500" kept "up to".
+
+### 2026-11-30 · 2026-09-10-neff-my-friend-charlie-and-the-line-between-good-and-evil
+- Spectator memorial essay, one year after the Kirk assassination. Two pull quotes (repeats of P10, P19) dropped.
+- Pass 2 (3 major, 24 minor): title ״חברי צ׳ארלי״ reads first as "Charlie's friends" → ״צ׳ארלי, חברי, …״. The blind
+  back-translation missed it because it echoed the English; an unvocalized possessive in a title needs the reviewer.
+  "more thinkable" ≠ "more likely to happen" (״קלה יותר להעלות על הדעת״); "an example to look up to" →
+  ״לשאת אליה עיניים״, not ״להביט אליה״; "gloat" → ״לשמוח לאיד״; don't call the US ״המדינה״; ״מאז 11 בספטמבר״ →
+  ״מאז פיגועי 11 בספטמבר״; explain TPUSA and MAGA on first use.
+- Lesson: connectives added only to pass qc must match a connective in the English. ״זאת ועוד״, ״יתרה מזאת״ and
+  ״לפיכך״ with no English counterpart were flagged and removed; ״ואולם״ was kept only where the English has "But".
+- Fix-check round 1 found 4 fixes still broken (״מה ש״ with no verb, a three-noun construct chain, a sentence that
+  restarted its subject, a possessive split by a parenthetical). Corrected and re-checked.
+
+### 2026-11-30 · 2026-09-07-caldwell-why-the-afd-wins
+- First Things long-form essay (5,600 words, 45 paragraphs) on the AfD and Germany's "fortified democracy".
+  Title ״מדוע ״אלטרנטיבה לגרמניה״ מנצחת״: the Latin acronym alone is opaque to a Hebrew reader, so the title names the
+  party and the body uses ה־AfD after first mention.
+- Pass 2 (0 major, 33 minor): "revanchist" ≠ ״רוויזיוניסט״ (in Israel that means Jabotinsky's Revisionism) →
+  ״שוחרי רוונש״; in a German-states essay don't call Germany ״המדינה״ (the Länder are ״מדינות״); "minister-president" →
+  ״ראש ממשלת המדינה״; "traditionalist" ≠ bare ״מסורתי״ (reads as a traditionally observant Jew) → ״שוחר מסורת״;
+  "housepainter" → vocalized ״צַבָּע״; "mug shot" = ״תמונת מעצר משטרתית״; keep authorial irony ("primitive" villages).
+- Place names follow Hebrew Wikipedia: ״סקסוניה-אנהלט״ (not ״זקסוניה״); memorial = ״האנדרטה לזכר יהודי אירופה שנרצחו״.
+- Assembly bug: joining translated chunks with a single newline merged P9/P10 and P30/P31. Join chunks with a blank line.
+- ״כי״ was under the median (0.22/1,000): use ״כי״ after verbs of saying (טען, שוכנע, אמר, הסביר, חשש).

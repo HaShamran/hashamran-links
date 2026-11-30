@@ -1499,5 +1499,81 @@
   "he": "מרס",
   "avoid": [],
   "note": "Piper 2026-11-29; house spelling. (no avoid form: ״עצים״ and ״מרץ״ = vigor have other meanings)"
+ },
+ {
+  "en": "tower blocks (UK public housing)",
+  "he": "מגדלי המגורים של שכונות הדיור הציבורי",
+  "avoid": [],
+  "note": "Holland 2026-11-30"
+ },
+ {
+  "en": "dogma",
+  "he": "דוֹגמה",
+  "avoid": [],
+  "note": "Holland 2026-11-30; vocalize ״דוֹגמה״ where ״דוגמה״ could read as 'example'"
+ },
+ {
+  "en": "martyr",
+  "he": "קדוש מעונה",
+  "avoid": [],
+  "note": "Neff 2026-11-30"
+ },
+ {
+  "en": "gloat",
+  "he": "לשמוח לאיד",
+  "avoid": [
+   "להתמוגג"
+  ],
+  "note": "Neff 2026-11-30"
+ },
+ {
+  "en": "thinkable",
+  "he": "קל להעלות על הדעת",
+  "avoid": [],
+  "note": "Neff 2026-11-30; not 'likely to happen'"
+ },
+ {
+  "en": "fortified democracy (wehrhafte Demokratie)",
+  "he": "דמוקרטיה מתגוננת",
+  "avoid": [],
+  "note": "Caldwell 2026-11-30"
+ },
+ {
+  "en": "firewall (Brandmauer)",
+  "he": "חומת האש",
+  "avoid": [],
+  "note": "Caldwell 2026-11-30"
+ },
+ {
+  "en": "Office for the Protection of the Constitution (Verfassungsschutz)",
+  "he": "המשרד להגנת החוקה",
+  "avoid": [],
+  "note": "Caldwell 2026-11-30"
+ },
+ {
+  "en": "old parties (Altparteien)",
+  "he": "המפלגות הישנות",
+  "avoid": [],
+  "note": "Caldwell 2026-11-30"
+ },
+ {
+  "en": "ban (a party)",
+  "he": "להוציא מחוץ לחוק",
+  "avoid": [],
+  "note": "Caldwell 2026-11-30"
+ },
+ {
+  "en": "Left Party (Die Linke)",
+  "he": "מפלגת השמאל",
+  "avoid": [],
+  "note": "Caldwell 2026-11-30"
+ },
+ {
+  "en": "Sachsen-Anhalt",
+  "he": "סקסוניה-אנהלט",
+  "avoid": [
+   "זקסוניה-אנהלט"
+  ],
+  "note": "Caldwell 2026-11-30; Hebrew Wikipedia"
  }
 ]
