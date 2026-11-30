@@ -49,6 +49,10 @@ HEADLINE_IDIOMS = {r"(שתי|שלוש|שלש)\s+תשואות": "two/three cheers
                    r"(לבעוט|בעיטת)\s+(ב)?פחית": "kicking the can down the road = putting the problem off",
                    r"(לשתות|שתיית|שתו)\s+(את\s+)?ה?קול[-־ ]?אייד": "drinking the Kool-Aid = blind faith in a movement",
                    r"(לסדר|סידור)\s+(מחדש\s+)?(את\s+)?כיסאות\s+ה?סיפון": "rearranging the deck chairs = busywork before disaster"}
+# Unvocalized words a title, subtitle or tweet quote must not use bare: out of context they read as something else
+# (TITLES.md section 9). Mistake (Hadar, 30 Nov 2026): ״…להוציא לא־אזרחים מן המפקד״ read as "the commander".
+HEADLINE_HOMOGRAPHS = {r"(?<![א-ת])[הבלמושכ]{0,3}מפקד(?!\s+(ה)?אוכלוסין)(?![א-ת])":
+                       "bare ״מפקד״ reads as מְפַקֵּד (commander); write ״מפקד האוכלוסין״ or ״ספירת האוכלוסין״"}
 JARGON = {"נרטיב": "סיפור, תפיסה", "אג'נדה": "סדר יום", "אג׳נדה": "סדר יום", "קונספט": "מושג, רעיון",
           "דיסקורס": "שיח", "פרובלמטי": "בעייתי", "פרקטי": "מעשי"}
 # Where our drafts drift from תכלת (STYLE.md section 18): warnings, at the 5th/95th percentile of the 224 essays.
@@ -201,6 +205,18 @@ def headline_idiom_problems(post):
     lines += [(f"quote {i}", q) for i, q in enumerate(post.get("quotes_he") or [], 1)]
     return [f"{where}: ״{m.group(0)}״ copies an English idiom word for word; {meaning} (TITLES.md section 8)"
             for where, text in lines for pat, meaning in HEADLINE_IDIOMS.items() for m in [re.search(pat, text or "")] if m]
+
+
+def headline_homograph_problems(post, title=True):
+    """A bare homograph that misreads out of context (TITLES.md section 9): a problem in the title, a warning in
+    the subtitle and tweet quotes (an essay about soldiers may quote a real commander)."""
+    if title:
+        lines = [("title", post.get("title_he", ""))]
+    else:
+        lines = [("subtitle", post.get("subtitle_he", ""))]
+        lines += [(f"quote {i}", q) for i, q in enumerate(post.get("quotes_he") or [], 1)]
+    return [f"{where}: ״{m.group(0)}״ is ambiguous out of context; {meaning} (TITLES.md section 9)"
+            for where, text in lines for pat, meaning in HEADLINE_HOMOGRAPHS.items() for m in [re.search(pat, text or "")] if m]
 
 
 def jargon_warnings(text):
@@ -356,6 +372,7 @@ def check(post, source_markdown=None):
     problems += glossary_problems(plain, load_glossary())
     problems += calque_problems(plain)
     problems += headline_idiom_problems(post)
+    problems += headline_homograph_problems(post)
     problems += double_possessive_problems(plain)
     problems += haaretz_problems(plain, [w.get("phrase", "") for w in post.get("haaretz_ok") or [] if w.get("reason")])
     # A paragraph that is mostly Latin script was probably left untranslated.
@@ -395,6 +412,7 @@ def check(post, source_markdown=None):
     if len(title.split()) > TITLE_WORDS_WARN:
         warnings.append(f"title has {len(title.split())} words; תכלת titles are mostly 2-6 (TITLES.md)")
     warnings += style_warnings(measures) + jargon_warnings(plain)
+    warnings += headline_homograph_problems(post, title=False)
     return {"pass": not problems, "problems": problems, "warnings": warnings, "he_paragraphs": len(paras),
             "words": words, "style": measures}
 

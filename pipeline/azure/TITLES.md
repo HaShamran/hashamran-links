@@ -78,6 +78,17 @@ title names a person and states the essay's thesis, make clear whose view it is:
 מספיק״ reads as Friedman's own claim. Hadar's pick was the thesis alone, ״השוק לבדו אינו מספיק״: the subtitle
 names the author and Friedman's book, so the title needs neither. The same holds for the subtitle and the three tweet quotes. qc fails the common ones (`HEADLINE_IDIOMS`).
 
+## 9. A title must read one way only, without vowels and without the article
+Mistakes (30 Nov 2026): ״מדוע הפעם טראמפ עשוי להוציא לא־אזרחים מן המפקד״ (census) reached Hadar's inbox and read as
+"…from the commander": bare ״המפקד״ is first read as מְפַקֵּד. The same day the reviewer caught ״חברי צ׳ארלי, והקו…״,
+meant as "my friend Charlie" but read first as "Charlie's friends". The blind back-translator knew the English
+title's sense from context and passed both. A title, subtitle or tweet quote travels alone (email subject, X), so:
+- Read it as someone who has not seen the essay. If any word can be vocalized two ways, use the unambiguous form:
+  ״מפקד האוכלוסין״, ״צ׳ארלי, חברי״ (apposition), or add one vowel where Hebrew does (״הדוֹגמה״).
+- Say what the essay is about. ״תכנית טראמפ למפקד״ hides the point; ״רק אזרחים במפקד האוכלוסין: מדוע הפעם
+  טראמפ עשוי להצליח״ names it.
+qc fails the known cases in a title and warns in the subtitle and quotes (`HEADLINE_HOMOGRAPHS`); add each new one there.
+
 ## Shape
 - Most are 2 to 6 words. Use a noun phrase over a sentence. No clickbait and no exclamation marks.
 - Bring it home when the essay allows: Zionism's Compatriots → ״ישראל ומדינות הלאום החדשות״.
