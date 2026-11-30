@@ -149,5 +149,18 @@
     "slug": "2026-10-20-hankins-a-muslim-answer-to-muslim-immigration",
     "find": "מן המלוכה הווהאבית",
     "replace": "מן המלוכה הוהאבית"
+  },
+  {
+    "id": "2026-11-30-weingarten-title",
+    "slug": "2026-09-17-weingarten-why-trumps-plan-to-stop-noncitizens-from-rigging-the-census-might-work-this-time",
+    "field": "title",
+    "find": "מדוע הפעם טראמפ עשוי להוציא לא־אזרחים מן המפקד",
+    "replace": "מדוע תכנית טראמפ למפקד האוכלוסין עשויה להצליח הפעם"
+  },
+  {
+    "id": "2026-11-30-weingarten-1",
+    "slug": "2026-09-17-weingarten-why-trumps-plan-to-stop-noncitizens-from-rigging-the-census-might-work-this-time",
+    "find": "שימוש במפקד כדי",
+    "replace": "שימוש במפקד האוכלוסין כדי"
   }
 ]
