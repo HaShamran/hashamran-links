@@ -35,7 +35,10 @@ and the review is the same without it). Prompt:
 > 3. Title and subtitle against TITLES.md: accurate, idiomatic, the best of `title_options_he`? Would a reader who
 >    knows no English understand every phrase? An English idiom copied word for word (״שתי תשואות ל...״ for
 >    "Two Cheers for") is a **major** title finding (TITLES.md section 8). If the title names a person and states
->    a thesis, is it clear whose thesis it is (the author's, not the person's)?
+>    a thesis, is it clear whose thesis it is (the author's, not the person's)? Read the title, subtitle and each
+>    quote as a stranger to the essay: can any word be vocalized another way (״המפקד״ census/commander, ״חברי״
+>    my friend/friends of)? Does the title say what the essay is about? Either is a **major** finding
+>    (TITLES.md section 9); the back-translator cannot catch it, because it already knows the sense.
 > 4. Back-translation: compare A's English with the original title, subtitle and quoted sentences. Flag any shift
 >    in meaning. A back-translation that reproduces an English idiom word for word is a warning, not a pass: a
 >    calque always back-translates perfectly.

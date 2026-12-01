@@ -805,3 +805,19 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   adding claims or the translator's view (״כביכול״).
 - Rejected: the Sperry "American Medinas" report (RealClearInvestigations) was held for Hadar's call, because it
   names little-known people as tied to Hamas or al-Qaeda.
+
+### 2026-11-30 · Mistake: bare ״המפקד״ for "census" in a title (Weingarten, live)
+- Hadar got the Substack email for ״מדוע הפעם טראמפ עשוי להוציא לא־אזרחים מן המפקד״ and said it made no sense.
+  Out of context, unvocalized ״המפקד״ is read as מְפַקֵּד ("the commander"). The blind back-translator returned
+  "census" because it had the subtitle and quotes, so the check passed.
+- Our posts: of 47, only this one (title, plus quote 3 ״שימוש במפקד״). It is now retitled live to ״רק אזרחים במפקד
+  האוכלוסין: מדוע הפעם טראמפ עשוי להצליח״. Quote 3 and its body sentence now read ״במפקד האוכלוסין״, and quote 2's
+  tail reads ״מפקד האוכלוסין של 2030״.
+- Archive: in all eight banks, census is ״מפקד האוכלוסין״ 38 times, e.g. INSS ״על פי מפקד האוכלוסין האחרון״,
+  ״נתוני מפקד האוכלוסין״, ״תוצאות מפקד האוכלוסין של 1997״. Bare ״מפקד״ appears 1,118 times and is almost always
+  "commander" (תכלת ״כמפקד העליון של צבאה״, ״מפקד הכוחות הקרתגיניים״, ״מפקד הכיבוש האמריקני״). Professional
+  translators never let bare ״מפקד״ mean census.
+- Rule: census = ״מפקד האוכלוסין״ every time in a title, subtitle or quote; bare ״המפקד״ is allowed only in the body,
+  after the full form. More generally, read a title as a stranger to the essay (TITLES.md section 9). The reviewer
+  caught the same kind of error today in ״חברי צ׳ארלי״ (Neff).
+- Prevention: qc `HEADLINE_HOMOGRAPHS` fails it in a title and warns in the subtitle and quotes; REVIEWER.md item 3.

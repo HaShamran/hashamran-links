@@ -257,3 +257,22 @@ def test_headline_idioms_fail_in_title_and_quotes_but_not_body():
     assert any(p.startswith("quote 3:") for p in qc.check(post)["problems"])
     body = GOOD["body_he"] + "\n\nקריסטול כתב מאמר שכותרתו ״שתי תשואות לקפיטליזם״."
     assert qc.check(dict(GOOD, body_he=body))["pass"]
+
+
+def test_headline_homographs_fail_bare_census_but_not_full_form_or_body():
+    post = dict(GOOD, title_he="מדוע טראמפ עשוי להוציא לא־אזרחים מן המפקד",
+                title_options_he=["מדוע טראמפ עשוי להוציא לא־אזרחים מן המפקד", "צרפת", "התהום"])
+    probs = qc.check(post)["problems"]
+    assert any(p.startswith("title: ״מן המפקד״") or ("title:" in p and "מפקד" in p) for p in probs), probs
+    ok = dict(GOOD, title_he="לספור רק אזרחים במפקד האוכלוסין",
+              title_options_he=["לספור רק אזרחים במפקד האוכלוסין", "צרפת", "התהום"])
+    assert not any("ambiguous" in p for p in qc.check(ok)["problems"])
+    body = GOOD["body_he"] + "\n\nהמפקד הורה לנסוג."
+    assert not any("ambiguous" in p for p in qc.check(dict(GOOD, body_he=body))["problems"])
+
+
+def test_headline_homograph_in_quote_is_a_warning_only():
+    post = dict(GOOD, quotes_he=["ציטוט ראשון", "ציטוט שני", "המפקד הורה לנסוג."])
+    r = qc.check(post)
+    assert not any("ambiguous" in p for p in r["problems"])
+    assert any(w.startswith("quote 3:") and "ambiguous" in w for w in r["warnings"]), r["warnings"]
