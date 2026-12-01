@@ -701,5 +701,29 @@
     "status": "translated",
     "source": "backfill",
     "post": "posts/2026-09-08-holland-the-sickness-and-silliness-of-modern-socialism/post.json"
+  },
+  {
+    "url": "https://crisismagazine.com/opinion/the-exile-of-pater-edmund",
+    "title": "The Exile of Pater Edmund",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-09-10-joseph-the-exile-of-pater-edmund/post.json"
+  },
+  {
+    "url": "https://realclearinvestigations.com/articles/2026/08/26/american_medinas_turning_us_cities_into_beachheads_for_islam_1202481.html",
+    "title": "American Medinas: Turning US Cities Into ‘Beachheads’ for Islam",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "skipped",
+    "source": "backfill",
+    "note": "2026-12-01: Hadar chose to skip for good (dossier-like terror-tie allegations against named, little-known people)."
+  },
+  {
+    "url": "https://jonharris.substack.com/p/the-right-without-roots?r=2j3qvv",
+    "title": "The Right Without Roots",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-09-01-harris-the-right-without-roots/post.json"
   }
 ]

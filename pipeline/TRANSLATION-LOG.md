@@ -786,6 +786,26 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
 - Assembly bug: joining translated chunks with a single newline merged P9/P10 and P30/P31. Join chunks with a blank line.
 - ״כי״ was under the median (0.22/1,000): use ״כי״ after verbs of saying (טען, שוכנע, אמר, הסביר, חשש).
 
+### 2026-12-01 · 2026-09-10-joseph-the-exile-of-pater-edmund
+- Crisis Magazine, 14 paragraphs. Two "Tweet This" pull quotes and the comments line dropped; the author bio is from
+  the essay's own page.
+- Pass 2 (0 major, 20 minor). English initials must not become a Hebrew abbreviation: ״ט״ב״ is Tisha BeAv, so
+  T. B. Joseph is ״ט. ב. ג׳וזף״. Catholic "teaching" ≠ ״התורה״ (reads as the Torah), and ״המשנה״ with the article
+  reads as the Mishnah, so write ״משנתה של הכנסייה״; "Catholic social teaching" ״התורה החברתית״ may stay. ״ילמד
+  קורס״ reads as "will study"; teach a course = ״יעביר קורס״. "women theologians" = ״נשים תאולוגיות״. One English
+  word the closing line turns on ("disgrace") keeps one Hebrew word (״חרפה״) in both places, quote included.
+- The title gained the surname (״גלותו של האב אדמונד ולדשטיין״) so a reader sees a real priest, not "father".
+
+### 2026-12-01 · 2026-09-01-harris-the-right-without-roots
+- Jon Harris (Substack), 48 paragraphs. Four reader comments at the end of the extracted text were dropped.
+- Pass 2 (3 major, 27 minor): "Middle America" ≠ ״אמריקה התיכונה״ (= Central America) → ״אמריקה העממית״;
+  "conditioned to think they are controlled by X": the agent is the conditioning, not the control; "subtle"
+  ≠ ״מעודנת״ (praise) → ״סמויה״; "fool's errand", "familiarity breeds contempt", "bought and paid for" are calques;
+  gloss MAGA, Turning Point, administrative state, evangelicals and "red pill" on first use, in brackets and without
+  adding claims or the translator's view (״כביכול״).
+- Rejected: the Sperry "American Medinas" report (RealClearInvestigations) was held for Hadar's call, because it
+  names little-known people as tied to Hamas or al-Qaeda.
+
 ### 2026-11-30 · Mistake: bare ״המפקד״ for "census" in a title (Weingarten, live)
 - Hadar got the Substack email for ״מדוע הפעם טראמפ עשוי להוציא לא־אזרחים מן המפקד״ and said it made no sense.
   Out of context, unvocalized ״המפקד״ is read as מְפַקֵּד ("the commander"). The blind back-translator returned

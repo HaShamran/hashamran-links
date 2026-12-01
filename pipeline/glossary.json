@@ -1577,6 +1577,54 @@
   "note": "Caldwell 2026-11-30; Hebrew Wikipedia"
  },
  {
+  "en": "Middle America",
+  "he": "אמריקה העממית",
+  "avoid": [
+   "אמריקה התיכונה"
+  ],
+  "note": "Harris 2026-12-01; ״אמריקה התיכונה״ = Central America"
+ },
+ {
+  "en": "Catholic teaching (doctrine)",
+  "he": "משנתה של הכנסייה",
+  "avoid": [],
+  "note": "Joseph 2026-12-01; not ״התורה״; ״המשנה״ alone reads as the Mishnah"
+ },
+ {
+  "en": "managerial class",
+  "he": "מעמד המנהלים",
+  "avoid": [
+   "המעמד הניהולי"
+  ],
+  "note": "Harris 2026-12-01"
+ },
+ {
+  "en": "paleoconservatives",
+  "he": "פלאו־שמרנים",
+  "avoid": [
+   "פליאו־שמרנים"
+  ],
+  "note": "Harris 2026-12-01; Hebrew Wikipedia"
+ },
+ {
+  "en": "online Right",
+  "he": "הימין המקוון",
+  "avoid": [],
+  "note": "Harris 2026-12-01"
+ },
+ {
+  "en": "integralism",
+  "he": "אינטגרליזם",
+  "avoid": [],
+  "note": "Joseph 2026-12-01"
+ },
+ {
+  "en": "magisterium",
+  "he": "המגיסטריום",
+  "avoid": [],
+  "note": "Joseph 2026-12-01"
+ },
+ {
   "en": "census",
   "he": "מפקד האוכלוסין",
   "avoid": [],
