@@ -194,17 +194,20 @@
   "https://crisismagazine.com/opinion/the-exile-of-pater-edmund": {
     "title": "The Exile of Pater Edmund",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-01T03:43:59+00:00"
   },
   "https://realclearinvestigations.com/articles/2026/08/26/american_medinas_turning_us_cities_into_beachheads_for_islam_1202481.html": {
     "title": "American Medinas: Turning US Cities Into ‘Beachheads’ for Islam",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-01T03:43:59+00:00"
   },
   "https://jonharris.substack.com/p/the-right-without-roots?r=2j3qvv": {
     "title": "The Right Without Roots",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-01T03:43:59+00:00"
   },
   "https://city-journal.org/article/war-on-terror-911": {
     "title": "Did America Win the War on Terror?",

@@ -701,5 +701,29 @@
     "status": "translated",
     "source": "backfill",
     "post": "posts/2026-09-08-holland-the-sickness-and-silliness-of-modern-socialism/post.json"
+  },
+  {
+    "url": "https://crisismagazine.com/opinion/the-exile-of-pater-edmund",
+    "title": "The Exile of Pater Edmund",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-09-10-joseph-the-exile-of-pater-edmund/post.json"
+  },
+  {
+    "url": "https://realclearinvestigations.com/articles/2026/08/26/american_medinas_turning_us_cities_into_beachheads_for_islam_1202481.html",
+    "title": "American Medinas: Turning US Cities Into ‘Beachheads’ for Islam",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "held",
+    "source": "backfill",
+    "note": "2026-12-01: 8,150-word investigative report naming local imams, officials and aides (Paterson, Dearborn, NYC) as tied to Hamas/al-Qaeda; dossier-like allegations against named, mostly little-known people; held for Hadar editorial call."
+  },
+  {
+    "url": "https://jonharris.substack.com/p/the-right-without-roots?r=2j3qvv",
+    "title": "The Right Without Roots",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-09-01-harris-the-right-without-roots/post.json"
   }
 ]
