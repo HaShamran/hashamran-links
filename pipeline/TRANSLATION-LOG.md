@@ -821,3 +821,25 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   after the full form. More generally, read a title as a stranger to the essay (TITLES.md section 9). The reviewer
   caught the same kind of error today in ״חברי צ׳ארלי״ (Neff).
 - Prevention: qc `HEADLINE_HOMOGRAPHS` fails it in a title and warns in the subtitle and quotes; REVIEWER.md item 3.
+
+### 2026-12-02 · 2026-09-08-herman-did-america-win-the-war-on-terror
+- Arthur Herman (City Journal), 29 paragraphs. The audio-player line and comment policy were dropped from the extraction.
+- Pass 2 (3 major, 26 minor): a subtitle must keep the author's hedge ("has rarely been weaker" ≠ ״חלש מאי־פעם״;
+  "less to do with X, more with Y" ≠ ״אינה X אלא Y״). ״אובדן הביטחון של אמריקה״ alone reads as "security", not
+  "confidence" (TITLES.md section 9) → ״אמריקה אינה בטוחה עוד בערכיה״. "the terrorist cause" ≠ ״מטרת הטרור״
+  (reads as "the target of terror", which reverses the claim). "inspired" ≠ ״השרו״. George W. Bush = ״ג׳ורג׳ ווקר
+  בוש״ (Wikipedia; no Hebrew initial ״ו׳״). Calques: ״הנה אנחנו״, ״שינוי הלב״, ״לשאת את המאבק אל האויב״ (→ ״להעביר
+  את המלחמה לשטח האויב״). "in the wrong" (moral) ≠ ״טעינו״. Body image captions are translated.
+
+### 2026-12-02 · 2026-09-01-schwarz-badenoch-keeps-her-options-open-in-tory-reshuffle
+- Benjamin Schwarz (The American Conservative), British politics, 37 paragraphs. Names with no Hebrew Wikipedia entry
+  were transliterated: גריפית׳, קוטיניו, לאם, בואי, היינדס, הרייט קרוס. Ted Heath = ״אדוארד הית׳״ (Wikipedia).
+- Pass 2 (0 major, 43 minor). British terms: "Tory/Tories" bare ״הטורים״ reads as "columns"; gloss at first use
+  ״השמרנים (ה״טורים״)״ and prefer ״השמרנים״ as an adjective. "cabinet minister" ≠ ״שר בקבינט״ (Israeli security
+  cabinet) → ״שר בכיר״. "her opposition" (her party in opposition) ≠ ״האופוזיציה שלה״ (her opponents). "converts" ≠
+  ״מומרים״ (apostates). "doctrinal" ≠ ״דוקטרינרי״ (dogmatic). "champion" (advocate) ≠ ״אלופה״. "defectors" =
+  ״העריקים״ (my draft had the typo ״העורקים״, arteries). "unacceptable" ≠ ״בלתי קבילים״ (legal). "deportations" never
+  ״גירושים״ (divorce); qc's glossary avoid caught only the form with ה־. "personnel" vs "policy" = ״מינויים״ vs
+  ״מדיניות״. "rupture" = ״שבירת כלים״, not ״קרע״. "the pound" (Hague 2001) = ״המאבק על הליש״ט (מול האירו)״.
+- Title: the first draft stated the "move right" that the essay calls the easy, partial description; the title now
+  carries the essay's point, ״ממשלת הצללים של בדנוק: ימינה במדיניות, רחבה במינויים״ (״בהרכבה״ was dropped: it reads as הַרְכָּבָה, assembly).

@@ -212,17 +212,20 @@
   "https://city-journal.org/article/war-on-terror-911": {
     "title": "Did America Win the War on Terror?",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-02T03:43:49+00:00"
   },
   "https://nationalconservatism.org/wp-content/uploads/2026/09/Iceland-puts-the-freeze-on-Brussels-‘ever-closer-union.pdf": {
     "title": "Iceland Puts the Freeze on Brussels’ ‘Ever Closer Union’",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-02T03:43:49+00:00"
   },
   "https://theamericanconservative.com/badenoch-keeps-her-options-open-in-tory-reshuffle": {
     "title": "Badenoch Keeps Her Options Open in Tory Reshuffle",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-02T03:43:49+00:00"
   },
   "https://rupakchattopadhyay.substack.com/p/indian-foundations-of-british-imperial": {
     "title": "Indian Foundations of British Imperial Power",

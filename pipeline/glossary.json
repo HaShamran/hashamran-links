@@ -1629,5 +1629,83 @@
   "he": "מפקד האוכלוסין",
   "avoid": [],
   "note": "Weingarten 2026-11-30: bare ״המפקד״ reads as \"the commander\"; titles/quotes always the full form (qc HEADLINE_HOMOGRAPHS)"
+ },
+ {
+  "en": "shadow cabinet",
+  "he": "ממשלת הצללים",
+  "avoid": [],
+  "note": "Schwarz 2026-12-02"
+ },
+ {
+  "en": "shadow chancellor",
+  "he": "שר האוצר בממשלת הצללים",
+  "avoid": [],
+  "note": "Schwarz 2026-12-02"
+ },
+ {
+  "en": "reshuffle",
+  "he": "חילופי תיקים",
+  "avoid": [],
+  "note": "Schwarz 2026-12-02"
+ },
+ {
+  "en": "indefinite leave to remain",
+  "he": "היתר שהייה לצמיתות",
+  "avoid": [],
+  "note": "Schwarz 2026-12-02: UK settlement status (ILR)"
+ },
+ {
+  "en": "Reform UK",
+  "he": "מפלגת רפורם",
+  "avoid": [],
+  "note": "Schwarz 2026-12-02: first mention ״מפלגת רפורם (Reform UK)״, then ״רפורם״"
+ },
+ {
+  "en": "UKIP",
+  "he": "מפלגת העצמאות של בריטניה (UKIP)",
+  "avoid": [],
+  "note": "Schwarz 2026-12-02"
+ },
+ {
+  "en": "Tory",
+  "he": "השמרנים",
+  "avoid": [],
+  "note": "Schwarz 2026-12-02: bare ״הטורים״ reads as \"columns\"; gloss at first use ״השמרנים (ה״טורים״)״"
+ },
+ {
+  "en": "cabinet minister (UK)",
+  "he": "שר בכיר",
+  "avoid": [
+   "שר בקבינט"
+  ],
+  "note": "Schwarz 2026-12-02: ״קבינט״ = Israeli security cabinet"
+ },
+ {
+  "en": "defectors",
+  "he": "העריקים",
+  "avoid": [],
+  "note": "Schwarz 2026-12-02"
+ },
+ {
+  "en": "deportations",
+  "he": "גירוש",
+  "avoid": [
+   "גירושים"
+  ],
+  "note": "Schwarz 2026-12-02: ״גירושים״ = divorce"
+ },
+ {
+  "en": "lone wolf",
+  "he": "זאב בודד",
+  "avoid": [],
+  "note": "Herman 2026-12-02"
+ },
+ {
+  "en": "the terrorist cause",
+  "he": "מאבקם של ארגוני הטרור",
+  "avoid": [
+   "מטרת הטרור"
+  ],
+  "note": "Herman 2026-12-02: ״מטרת הטרור״ reads as \"the target of terror\""
  }
 ]

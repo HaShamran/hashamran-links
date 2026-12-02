@@ -219,8 +219,9 @@
     "date": "September 1, 2026",
     "context": "Paul McCarthy, “Iceland Puts the Freeze on Brussels’ ‘Ever Closer Union’” The Washington Times , September 1, 2026",
     "first_seen": "2026-10-30T03:44:19+00:00",
-    "status": "translated",
-    "post": "posts/2026-09-01-mccarthy-iceland-puts-the-freeze-on-brussels-ever-closer-union/post.json"
+    "status": "skipped",
+    "post": "posts/2026-09-01-mccarthy-iceland-puts-the-freeze-on-brussels-ever-closer-union/post.json",
+    "note": "2026-12-02: duplicate of the already translated post 2026-09-01-mccarthy-iceland-puts-the-freeze-on-brussels-ever-closer-union (NatCon PDF of the same essay)."
   },
   {
     "url": "https://nationalconservatism.org/wp-content/uploads/2026/04/Why-Tucker-Carlson-Is-Turning-on-Donald-Trump_-%E2%80%98I-Feel-Betrayed-WSJ.pdf",
@@ -725,5 +726,29 @@
     "status": "translated",
     "source": "backfill",
     "post": "posts/2026-09-01-harris-the-right-without-roots/post.json"
+  },
+  {
+    "url": "https://city-journal.org/article/war-on-terror-911",
+    "title": "Did America Win the War on Terror?",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-09-08-herman-did-america-win-the-war-on-terror/post.json"
+  },
+  {
+    "url": "https://nationalconservatism.org/wp-content/uploads/2026/09/Iceland-puts-the-freeze-on-Brussels-‘ever-closer-union.pdf",
+    "title": "Iceland Puts the Freeze on Brussels’ ‘Ever Closer Union’",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "skipped",
+    "source": "backfill",
+    "note": "2026-12-02: duplicate of the already translated post 2026-09-01-mccarthy-iceland-puts-the-freeze-on-brussels-ever-closer-union (NatCon PDF of the same essay)."
+  },
+  {
+    "url": "https://theamericanconservative.com/badenoch-keeps-her-options-open-in-tory-reshuffle",
+    "title": "Badenoch Keeps Her Options Open in Tory Reshuffle",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-09-01-schwarz-badenoch-keeps-her-options-open-in-tory-reshuffle/post.json"
   }
 ]
