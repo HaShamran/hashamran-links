@@ -1,14 +1,7 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": {
-    "slot": "2026-12-02#2",
-    "slug": "2026-09-07-caldwell-why-the-afd-wins",
-    "quote": 1,
-    "text": "״ייתכן שהבעיה אינה שהדמוקרטיה המתגוננת איבדה את יעילותה, אלא שהיא איבדה את ההיגיון שלה.״ כריסטופר קולדוול על ה־AfD.\n\nhttps://hashamran.github.io/hashamran-links/2026-09-07-caldwell-why-the-afd-wins.html",
-    "at": "2026-12-02T19:05:23+00:00",
-    "buffer_id": "6b106bf37a7414e68f00eaf2"
-  },
+  "tweet": null,
   "alerts": [
     "2026-09-01-harris-the-right-without-roots has waited 1d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-09-10-joseph-the-exile-of-pater-edmund has waited 1d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)"
