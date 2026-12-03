@@ -9,7 +9,7 @@ up to three days. A speaker is never scheduled twice: natcon6/scheduled.json rec
 Usage:
     python pipeline/natcon6.py              # schedule (needs BUFFER_API_KEY)
     python pipeline/natcon6.py --dry-run    # decide and print, send nothing
-    python pipeline/natcon6.py --check      # check the Buffer key, the channel, and every card URL
+    python pipeline/natcon6.py --check      # check the Buffer key, the channel, every card URL; send a test alert
 
 Inputs in natcon6/: config.json (times, dates, text template), speakers.csv (id,name,title,handle,image; a `text` column
 is ignored: every post uses the one template; `image` is a file in natcon6/cards/, default <id>.png) and
@@ -263,6 +263,7 @@ def check():
     except tweets.BufferError as e:
         out["buffer_error"] = str(e)
     out["cards_missing_online"] = [s["id"] for s in speakers if not card_is_up(s)]
+    out["test_alert_sent"] = alert("NatCon 6 poster check: live alerts for @NatConTalk will arrive here.")
     print(json.dumps(out, ensure_ascii=False, indent=2))
     return 0 if "channel_id" in out else 1
 

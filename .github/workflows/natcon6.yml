@@ -7,7 +7,7 @@ name: natcon6
 on:
   schedule:
     - cron: "17 11 * * *"
-    # Shortly after each slot (9:00, 13:00, 18:00 ET = 14, 18, 23 UTC in winter): WhatsApp Hadar what went live.
+    # Shortly after each slot (9:00, 13:00, 18:00 ET = 14, 18, 23 UTC in winter): tell Hadar (Telegram/WhatsApp) what went live.
     - cron: "12 14,18,23 * * *"
     - cron: "42 14,18,23 * * *"
   push:
@@ -20,7 +20,7 @@ on:
         type: boolean
         default: true
       check:
-        description: "Only check the Buffer key, the @NatConTalk channel and the card URLs"
+        description: "Only check the Buffer key, the @NatConTalk channel, the card URLs, and send a test alert"
         type: boolean
         default: false
 
