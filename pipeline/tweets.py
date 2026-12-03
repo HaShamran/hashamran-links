@@ -107,3 +107,8 @@ class Buffer:
         if not res.get("post"):
             raise BufferError(f"Buffer refused the post: {res.get('message')}")
         return res["post"]["id"]
+
+    def post_status(self, post_id):
+        """{status, sentAt, externalLink, error} for one post. status is scheduled, sending, sent or error."""
+        q = """query($id: PostId!) { post(input: {id: $id}) { id status sentAt externalLink error { message } } }"""
+        return self._q(q, {"id": post_id})["post"]

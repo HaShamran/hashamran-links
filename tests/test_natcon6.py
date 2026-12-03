@@ -111,3 +111,26 @@ def test_missing_card_holds_the_line(tmp_path, monkeypatch):
     (tmp_path / "s1.png").write_bytes(b"x")
     st = natcon6.status(SP[:2], [], CFG, et(3, 12))
     assert any("s0.png" in a for a in st["alerts"])
+
+
+def test_whatsapp_once_per_post_when_live_or_failed():
+    class B:
+        st = {"p1": {"status": "sent", "externalLink": "https://x.com/NatConTalk/status/1", "sentAt": "t"},
+              "p2": {"status": "sending"}, "p3": {"status": "error", "error": {"message": "media"}}}
+
+        def post_status(self, i):
+            return self.st[i]
+
+    log = [{"name": "A", "buffer_id": "p1"}, {"name": "B", "buffer_id": "p2"}, {"name": "C", "buffer_id": "p3"}]
+    got = []
+    natcon6.notify_live(log, B(), send=lambda m: got.append(m) or True)
+    assert got == ["Live on @NatConTalk: A\nhttps://x.com/NatConTalk/status/1", "NatCon 6 post FAILED: C (media)"]
+    got.clear()
+    natcon6.notify_live(log, B(), send=lambda m: got.append(m) or True)
+    assert got == []  # never twice; B is still sending
+
+
+def test_whatsapp_needs_secrets(monkeypatch):
+    monkeypatch.delenv("WHATSAPP_PHONE", raising=False)
+    monkeypatch.delenv("CALLMEBOT_APIKEY", raising=False)
+    assert natcon6.whatsapp("hi") is False

@@ -10,5 +10,5 @@
   "last_day": "2027-01-10",
   "queue_ahead": 9,
   "link": "",
-  "template": "ANNOUNCING: {name}{handle}{title} will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/"
+  "template": "We are excited to announce: {name}{handle}{title} will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/"
 }

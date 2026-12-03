@@ -13,8 +13,8 @@ Only speakers on this list are posted, top to bottom. If no listed speaker is re
 | name, title, handle | the only parts of the post that change (title and handle may be empty) |
 | image | the speaker's banner in `cards/` (default `<id>.png`). A speaker without a banner keeps their place and is posted once it is added. |
 
-Every post uses the one template in `config.json`, worded like @NatConTalk's NatCon 5 announcements:
-`ANNOUNCING: {name} (@{handle}), {title}, will address NatCon 6 in Washington, DC, January 11-13.`
+Every post uses the one template in `config.json`, worded as Hadar set it (2026-12-03), based on @NatConTalk's NatCon 5 announcements:
+`We are excited to announce: {name} (@{handle}), {title}, will address NatCon 6 in Washington, DC, January 11-13.`
 `Don't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/`
 
 Names and titles follow nationalconservatism.org/natcon-6-2027; handles were checked on X.
@@ -31,3 +31,10 @@ Currently: Banks, Carr, Knowles, Jim Jordan.
 ## One-time setup
 Connect @NatConTalk in Buffer (free plan allows 3 channels). The `BUFFER_API_KEY` secret is shared with `social.yml`.
 Check it: Actions → natcon6 → Run workflow → check.
+
+## WhatsApp alerts
+A few minutes after each slot, the workflow asks Buffer what went out and WhatsApps Hadar once per post:
+"Live on @NatConTalk: <name>" with the link, or "NatCon 6 post FAILED: <name> (<reason>)". It uses CallMeBot's free
+API. Setup: on WhatsApp, send `I allow callmebot to send me messages` to CallMeBot's number (listed at
+callmebot.com), then add two repository secrets: `WHATSAPP_PHONE` (e.g. +9725...) and `CALLMEBOT_APIKEY`.
+Without them, posting works and alerts are skipped.

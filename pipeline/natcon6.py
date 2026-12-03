@@ -20,6 +20,7 @@ import argparse
 import csv
 import datetime as dt
 import json
+import os
 import sys
 from zoneinfo import ZoneInfo
 
@@ -178,10 +179,53 @@ def run(dry_run=False, now=None, buffer=None, is_up=card_is_up):
     st = status(speakers, log, cfg, now, blocked)
     if skipped and not st["alerts"]:
         st["alerts"].append(f"The card for {skipped[0]} is not reachable at {PAGES_URL}/natcon6/cards/ yet.")
+    if not dry_run and any(not e.get("reported") and parse_iso(e["due"]) <= now for e in log):
+        buffer = buffer or tweets.Buffer()
+        for msg in notify_live([e for e in log if parse_iso(e["due"]) <= now], buffer):
+            print(json.dumps({"whatsapp": msg}, ensure_ascii=False))
+        save_json(STATE_FILE, log)
     if not dry_run:
         save_json(STATUS_FILE, st)
     print(json.dumps(st, ensure_ascii=False, indent=2))
     return sent, st
+
+
+def whatsapp(text, phone=None, key=None):
+    """Sends Hadar a WhatsApp message through CallMeBot's free API. Needs the WHATSAPP_PHONE and
+    CALLMEBOT_APIKEY secrets; without them it does nothing. Returns True when sent."""
+    phone = phone or os.environ.get("WHATSAPP_PHONE", "").strip()
+    key = key or os.environ.get("CALLMEBOT_APIKEY", "").strip()
+    if not (phone and key):
+        return False
+    try:
+        r = requests.get("https://api.callmebot.com/whatsapp.php",
+                         params={"phone": phone, "apikey": key, "text": text}, timeout=60)
+        return r.ok
+    except requests.RequestException:
+        return False
+
+
+def notify_live(log, buffer, send=whatsapp):
+    """For every post whose time has come and that has not been reported yet, asks Buffer whether it went out and
+    sends a WhatsApp: a link when it is live, the reason when it failed. Posts still sending wait for the next run.
+    Returns the messages sent."""
+    sent = []
+    for e in log:
+        if e.get("reported") or not e.get("buffer_id"):
+            continue
+        st = buffer.post_status(e["buffer_id"])
+        status = str(st.get("status") or "").lower()
+        if status == "sent":
+            msg = f"Live on @NatConTalk: {e['name']}\n{st.get('externalLink') or ''}".strip()
+        elif status == "error":
+            msg = f"NatCon 6 post FAILED: {e['name']} ({(st.get('error') or {}).get('message', 'no reason given')})"
+        else:
+            continue
+        if send(msg):
+            e["reported"] = status
+            e["live_at"] = st.get("sentAt")
+            sent.append(msg)
+    return sent
 
 
 def check():

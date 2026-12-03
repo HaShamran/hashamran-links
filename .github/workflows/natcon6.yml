@@ -1,11 +1,15 @@
 # NatCon 6 speaker announcements for @NatConTalk via Buffer. Daily, plus whenever speakers or cards change.
 # Each run tops up Buffer's queue (up to 9 waiting posts), so a late or skipped run never misses a slot.
-# Rules: pipeline/natcon6.py. Secret: BUFFER_API_KEY (the same one the social workflow uses).
+# Rules: pipeline/natcon6.py. Secrets: BUFFER_API_KEY (the same one the social workflow uses), and for WhatsApp
+# alerts WHATSAPP_PHONE (+972...) and CALLMEBOT_APIKEY.
 name: natcon6
 
 on:
   schedule:
     - cron: "17 11 * * *"
+    # Shortly after each slot (9:00, 13:00, 18:00 ET = 14, 18, 23 UTC in winter): WhatsApp Hadar what went live.
+    - cron: "12 14,18,23 * * *"
+    - cron: "42 14,18,23 * * *"
   push:
     branches: [main]
     paths: ["natcon6/speakers.csv", "natcon6/config.json", "natcon6/cards/**", "natcon6/headshots/**", "natcon6/card.html"]
@@ -54,6 +58,8 @@ jobs:
         id: run
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: |
           if [ "${{ inputs.check }}" = "true" ]; then
             python pipeline/natcon6.py --check
