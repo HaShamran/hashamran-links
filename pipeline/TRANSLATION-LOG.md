@@ -854,3 +854,15 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   preposition: ״לשמר ולהרחיב את״, not ״לשמור ולהרחיב את״.
 - Kept ״סנאטור״ (Hebrew Wikipedia, השילוח) although US-POLITICS.md lists ״סנטור״; the table needs checking.
 - Primacists / prioritizers / restrainers = ״מצדדי הבכורה / מצדדי סדרי העדיפויות / מצדדי הריסון״.
+
+### 2026-12-03 · 2026-08-25-chattopadhyay-indian-foundations-of-british-imperial-power
+- Rupak Chattopadhyay (Substack), about 9,600 words, 140 paragraphs plus 9 images. The bibliography, reader comments
+  and the footnote mark after the Powell quote were dropped; image captions were written from the images (the alt
+  texts were junk such as "No photo description available").
+- Pass 2 (5 major, 23 minor): "Indian officials" (officials of the Government of India, mostly British) ≠ ״פקידים
+  הודים״ (ethnic Indians), which contradicts the essay → ״פקידי ממשלת הודו״. "unitary state" ≠ ״אחידה״ (uniform) when
+  the next sentence says "not homogeneous" → ״אחת ומאוחדת״. Secretary of State for India = ״השר לענייני הודו״
+  (Wikipedia). "East Africa Protectorate" ≠ ״חסות מזרח אפריקה״ → ״פרוטקטורט מזרח אפריקה הבריטית״. "made Saudi Arabia"
+  ≠ ״עשה את״ → ״הקים את״. Bushire and Bushehr are one Hebrew spelling, so no "(today Bushehr)".
+- qc style warnings left on purpose: the essay is past-tense history (past negation is ״לא״, so ״אין/אינו״ stays low),
+  and the author's own academic sentences are even; the reviewer's merges were applied where they fit.
