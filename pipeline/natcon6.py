@@ -205,7 +205,33 @@ def whatsapp(text, phone=None, key=None):
         return False
 
 
-def notify_live(log, buffer, send=whatsapp):
+def telegram(text, token=None, chat=None):
+    """Sends the alert through a Telegram bot (free). Needs the TELEGRAM_BOT_TOKEN secret; TELEGRAM_CHAT_ID is
+    optional (else the last chat that messaged the bot). Without a token it does nothing. Returns True when sent."""
+    token = token or os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    chat = chat or os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not token:
+        return False
+    try:
+        if not chat:  # no chat id set: use whoever last messaged the bot (Hadar sends it "hi" once)
+            ups = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=60).json().get("result", [])
+            chats = [u["message"]["chat"]["id"] for u in ups if "message" in u]
+            if not chats:
+                return False
+            chat = chats[-1]
+        r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                          data={"chat_id": chat, "text": text}, timeout=60)
+        return r.ok
+    except requests.RequestException:
+        return False
+
+
+def alert(text):
+    """Sends the alert on every channel that has its secrets set (Telegram, WhatsApp). True if any got it."""
+    return any([telegram(text), whatsapp(text)])
+
+
+def notify_live(log, buffer, send=alert):
     """For every post whose time has come and that has not been reported yet, asks Buffer whether it went out and
     sends a WhatsApp: a link when it is live, the reason when it failed. Posts still sending wait for the next run.
     Returns the messages sent."""

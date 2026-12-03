@@ -134,3 +134,12 @@ def test_whatsapp_needs_secrets(monkeypatch):
     monkeypatch.delenv("WHATSAPP_PHONE", raising=False)
     monkeypatch.delenv("CALLMEBOT_APIKEY", raising=False)
     assert natcon6.whatsapp("hi") is False
+
+
+def test_telegram_needs_secrets(monkeypatch):
+    monkeypatch.delenv("TELEGRAM_BOT_TOKEN", raising=False)
+    monkeypatch.delenv("TELEGRAM_CHAT_ID", raising=False)
+    monkeypatch.delenv("WHATSAPP_PHONE", raising=False)
+    monkeypatch.delenv("CALLMEBOT_APIKEY", raising=False)
+    assert natcon6.telegram("hi") is False
+    assert natcon6.alert("hi") is False

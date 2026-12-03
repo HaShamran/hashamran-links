@@ -32,9 +32,11 @@ Currently: Banks, Carr, Knowles, Jim Jordan.
 Connect @NatConTalk in Buffer (free plan allows 3 channels). The `BUFFER_API_KEY` secret is shared with `social.yml`.
 Check it: Actions → natcon6 → Run workflow → check.
 
-## WhatsApp alerts
-A few minutes after each slot, the workflow asks Buffer what went out and WhatsApps Hadar once per post:
-"Live on @NatConTalk: <name>" with the link, or "NatCon 6 post FAILED: <name> (<reason>)". It uses CallMeBot's free
-API. Setup: on WhatsApp, send `I allow callmebot to send me messages` to CallMeBot's number (listed at
-callmebot.com), then add two repository secrets: `WHATSAPP_PHONE` (e.g. +9725...) and `CALLMEBOT_APIKEY`.
-Without them, posting works and alerts are skipped.
+## Live alerts
+A few minutes after each slot, the workflow asks Buffer what went out and messages Hadar once per post:
+"Live on @NatConTalk: <name>" with the link, or "NatCon 6 post FAILED: <name> (<reason>)". It sends on every
+channel whose secrets are set:
+- Telegram (free): create a bot with @BotFather, add its token as `TELEGRAM_BOT_TOKEN`, and send the bot "hi" once.
+  `TELEGRAM_CHAT_ID` is optional; without it alerts go to the last chat that messaged the bot.
+- WhatsApp via CallMeBot (free, but its bot was full in Dec 2026): `WHATSAPP_PHONE` and `CALLMEBOT_APIKEY`.
+Without any of them, posting works and alerts are skipped.
