@@ -48,6 +48,14 @@
     "substack_draft_id": null
   },
   {
+    "slug": "2026-08-25-chattopadhyay-indian-foundations-of-british-imperial-power",
+    "title_he": "היסודות ההודיים של העוצמה האימפריאלית הבריטית",
+    "status": null,
+    "ready_at": null,
+    "substack_slug": null,
+    "substack_draft_id": null
+  },
+  {
     "slug": "2026-09-01-harris-the-right-without-roots",
     "title_he": "ימין בלי שורשים",
     "status": "ready",
@@ -405,6 +413,14 @@
     "status": "ready",
     "ready_at": "2026-11-27T04:14:09+00:00",
     "substack_slug": "frankopan-the-rise-and-fall-of-the-byzantine-empire",
+    "substack_draft_id": null
+  },
+  {
+    "slug": "2026-11-29-kahloon-donald-trump-foreign-policy-intellectual",
+    "title_he": "טראמפ, הוגה של מדיניות חוץ",
+    "status": "ready",
+    "ready_at": "2026-12-03T04:02:17+00:00",
+    "substack_slug": "kahloon-donald-trump-foreign-policy-intellectual",
     "substack_draft_id": null
   }
 ]

@@ -750,5 +750,32 @@
     "status": "translated",
     "source": "backfill",
     "post": "posts/2026-09-01-schwarz-badenoch-keeps-her-options-open-in-tory-reshuffle/post.json"
+  },
+  {
+    "url": "https://nationalconservatism.org/wp-content/uploads/2026/12/Donald-Trump-Foreign-Policy-Intellectual-The-Atlantic.pdf",
+    "title": "Donald Trump, Foreign-Policy Intellectual",
+    "author": "Idrees Kahloon",
+    "publication": "The Atlantic",
+    "date": "November 29, 2026",
+    "context": "Idrees Kahloon, “Donald Trump, Foreign-Policy Intellectual” The Atlantic , November 29, 2026",
+    "first_seen": "2026-12-03T03:43:54+00:00",
+    "status": "translated",
+    "post": "posts/2026-11-29-kahloon-donald-trump-foreign-policy-intellectual/post.json"
+  },
+  {
+    "url": "https://rupakchattopadhyay.substack.com/p/indian-foundations-of-british-imperial",
+    "title": "Indian Foundations of British Imperial Power",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "failed_qc",
+    "source": "backfill",
+    "post": "posts/2026-08-25-chattopadhyay-indian-foundations-of-british-imperial-power/post.json"
+  },
+  {
+    "url": "https://foreignaffairs.com/united-states/new-rights-grand-strategy-after-trump",
+    "title": "The New Right’s Grand Strategy After Trump",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "paywalled",
+    "source": "backfill",
+    "note": "2026-12-03: Foreign Affairs paywall, only the opening is public"
   }
 ]

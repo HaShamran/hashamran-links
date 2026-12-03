@@ -843,3 +843,14 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   ״מדיניות״. "rupture" = ״שבירת כלים״, not ״קרע״. "the pound" (Hague 2001) = ״המאבק על הליש״ט (מול האירו)״.
 - Title: the first draft stated the "move right" that the essay calls the easy, partial description; the title now
   carries the essay's point, ״ממשלת הצללים של בדנוק: ימינה במדיניות, רחבה במינויים״ (״בהרכבה״ was dropped: it reads as הַרְכָּבָה, assembly).
+
+### 2026-12-03 · 2026-11-29-kahloon-donald-trump-foreign-policy-intellectual
+- Idrees Kahloon (The Atlantic, via a NatCon PDF), 13 paragraphs. Page furniture and an "October issue" link dropped.
+- Pass 2 (3 major, 23 minor): a subtitle keeps the hedge ("more likely, if elected" ≠ ״יהפוך״) and the tense ("will leave"
+  ≠ ״הותיר״). "blaming his party's performance on X" ≠ ״תלה את הישגי מפלגתו ב־X״ (credit, the reverse) → ״תלה את מפלת
+  מפלגתו ב־X״. "rooted in" ≠ ״שורשית״ (radical). "as much as allies might hope, X" is a concession, not ״ככל ש...״ (the
+  more). "self-reliance" ≠ ״עצמאות״. "did for Leninism" = ״עשה בלניניזם״, not ״ללניניזם״ (did to). Calques: ״רגשות
+  שהוחזקו״ (sentiments held), ״במסלולה של המפלגה״ (in the orbit). Two verbs sharing one object must take the same
+  preposition: ״לשמר ולהרחיב את״, not ״לשמור ולהרחיב את״.
+- Kept ״סנאטור״ (Hebrew Wikipedia, השילוח) although US-POLITICS.md lists ״סנטור״; the table needs checking.
+- Primacists / prioritizers / restrainers = ״מצדדי הבכורה / מצדדי סדרי העדיפויות / מצדדי הריסון״.

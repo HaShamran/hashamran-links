@@ -230,12 +230,14 @@
   "https://rupakchattopadhyay.substack.com/p/indian-foundations-of-british-imperial": {
     "title": "Indian Foundations of British Imperial Power",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-03T03:43:54+00:00"
   },
   "https://foreignaffairs.com/united-states/new-rights-grand-strategy-after-trump": {
     "title": "The New Right’s Grand Strategy After Trump",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-03T03:43:54+00:00"
   },
   "https://providencemag.com/2026/08/chinese-grand-strategy-cannot-be-understood-apart-from-communism": {
     "title": "Chinese Grand Strategy Cannot be Understood Apart From Communism",
@@ -13515,6 +13517,11 @@
   "https://industrialpolicyus.substack.com/p/is-us-manufacturing-recovering-the": {
     "title": "Is US Manufacturing Recovering? The Midterm Scorecard",
     "first_seen": "2026-11-27T03:45:22+00:00",
+    "status": "queued"
+  },
+  "https://nationalconservatism.org/wp-content/uploads/2026/12/Donald-Trump-Foreign-Policy-Intellectual-The-Atlantic.pdf": {
+    "title": "Donald Trump, Foreign-Policy Intellectual",
+    "first_seen": "2026-12-03T03:43:54+00:00",
     "status": "queued"
   }
 }
