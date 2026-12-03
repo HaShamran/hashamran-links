@@ -8,6 +8,7 @@ This repo is also the GitHub Pages site for the relay links (`hashamran.github.i
 | --- | --- | --- | --- |
 | Claude cloud scheduled task | daily 05:30 | detect (Firecrawl), extract, translate, choose tweet quotes, mark ready | `RUNBOOK.md`, `pipeline/` |
 | Python on dud (Task Scheduler) | every 30 min, 06–22 | publish due posts to Substack, web only, 1–2 a day | `dud/publisher.py` |
+| GitHub Actions | daily + on push | NatCon 6 speaker posts for @NatConTalk via Buffer, 3 a day (9/13/18 ET) | `.github/workflows/natcon6.yml`, `pipeline/natcon6.py`, `natcon6/` |
 | GitHub Actions | every 15 min | relay pages, tweets via Buffer at ~11/16/21, alerts as issues | `.github/workflows/social.yml`, `pipeline/social.py` |
 
 Claude never clicks Publish or Post: public steps are plain scripts and official APIs.

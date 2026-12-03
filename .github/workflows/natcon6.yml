@@ -1,0 +1,110 @@
+# NatCon 6 speaker announcements for @NatConTalk via Buffer. Daily, plus whenever speakers or cards change.
+# Each run tops up Buffer's queue (up to 9 waiting posts), so a late or skipped run never misses a slot.
+# Rules: pipeline/natcon6.py. Secrets: BUFFER_API_KEY (the same one the social workflow uses), and for WhatsApp
+# alerts TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID and/or WHATSAPP_PHONE + CALLMEBOT_APIKEY.
+name: natcon6
+
+on:
+  schedule:
+    - cron: "17 11 * * *"
+    # Shortly after each slot (9:00, 13:00, 18:00 ET = 14, 18, 23 UTC in winter): tell Hadar (Telegram/WhatsApp) what went live.
+    - cron: "12 14,18,23 * * *"
+    - cron: "42 14,18,23 * * *"
+  push:
+    branches: [main]
+    paths: ["natcon6/speakers.csv", "natcon6/config.json", "natcon6/cards/**", "natcon6/headshots/**", "natcon6/card.html"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Decide but schedule nothing"
+        type: boolean
+        default: true
+      check:
+        description: "Only check the Buffer key, the @NatConTalk channel, the card URLs, and send a test alert"
+        type: boolean
+        default: false
+
+concurrency:
+  group: natcon6
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  natcon6:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests tzdata playwright && python -m playwright install --with-deps chromium
+      - name: Render missing cards
+        run: python pipeline/natcon6_cards.py
+      - name: Publish new cards first (Buffer fetches them from GitHub Pages)
+        run: |
+          git config user.name "hashamran-bot"
+          git config user.email "hashamran-bot@users.noreply.github.com"
+          git add natcon6/cards
+          if ! git diff --cached --quiet; then
+            git commit -q -m "natcon6: cards"
+            for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*3)); done
+            sleep 120  # let GitHub Pages deploy them
+          fi
+      - name: Schedule posts
+        id: run
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ inputs.check }}" = "true" ]; then
+            python pipeline/natcon6.py --check
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            python pipeline/natcon6.py --dry-run
+          else
+            python pipeline/natcon6.py
+          fi
+      - name: Save state
+        if: always()
+        run: |
+          git add natcon6/scheduled.json natcon6/status.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "natcon6: $(date -u +%FT%RZ)"
+            for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*3)); done
+          fi
+      - name: Raise alerts as an issue (GitHub emails the owner)
+        if: always() && inputs.check != true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_OUTCOME: ${{ steps.run.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          if os.environ["RUN_OUTCOME"] == "success":
+              try:
+                  alerts = json.load(open("natcon6/status.json")).get("alerts") or []
+              except FileNotFoundError:
+                  alerts = []
+          else:
+              alerts = [f"The NatCon 6 run failed: {os.environ['RUN_URL']}"]
+          title = "NatCon 6 posts alert"
+          found = subprocess.run(["gh", "issue", "list", "--state", "open", "--search", f"in:title {title}",
+                                  "--json", "number,body"], capture_output=True, text=True, check=True)
+          issues = json.loads(found.stdout or "[]")
+          if not alerts:
+              for i in issues:
+                  subprocess.run(["gh", "issue", "close", str(i["number"]), "--comment", "All clear."], check=True)
+              raise SystemExit
+          body = "\n".join(f"- {a}" for a in alerts)
+          if not issues:
+              subprocess.run(["gh", "issue", "create", "--title", title, "--body", body], check=True)
+          elif issues[0]["body"].strip() != body.strip():
+              subprocess.run(["gh", "issue", "edit", str(issues[0]["number"]), "--body", body], check=True)
+          PY

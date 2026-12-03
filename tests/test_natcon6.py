@@ -1,0 +1,145 @@
+import datetime as dt
+from zoneinfo import ZoneInfo
+
+import natcon6
+from common import iso
+
+CFG = {"handle": "NatConTalk", "timezone": "America/New_York", "slots": ["09:00", "13:00", "18:00"],
+       "first_day": "2026-12-04", "last_day": "2027-01-10", "queue_ahead": 9, "link": "",
+       "template": "ANNOUNCING: {name}{handle}{title} will address NatCon 6."}
+ET = ZoneInfo("America/New_York")
+SP = [{"id": f"s{i}", "name": f"Speaker {i}", "title": "Senator"} for i in range(20)]
+
+
+def et(day, h, m=0, month=12, year=2026):
+    return dt.datetime(year, month, day, h, m, tzinfo=ET).astimezone(dt.timezone.utc)
+
+
+def test_slots_are_eastern_and_skip_the_past():
+    got = list(natcon6.slots(CFG, et(4, 10)))
+    assert got[0] == et(4, 13) and got[1] == et(4, 18) and got[2] == et(5, 9)
+    assert got[-1] == et(10, 18, month=1, year=2027)
+
+
+def test_plan_fills_queue_in_order_and_never_repeats(tmp_path, monkeypatch):
+    monkeypatch.setattr(natcon6, "CARDS", tmp_path)
+    for s in SP:
+        (tmp_path / f"{s['id']}.png").write_bytes(b"x")
+    first = natcon6.plan(SP, [], CFG, et(3, 12))
+    assert [s["id"] for s, _ in first] == [f"s{i}" for i in range(9)]
+    assert first[0][1] == et(4, 9)  # CFG starts Dec 4
+    log = [{"id": s["id"], "due": iso(at)} for s, at in first]
+    assert natcon6.plan(SP, log, CFG, et(3, 20)) == []  # queue is full
+    nxt = natcon6.plan(SP, log, CFG, et(5, 10))  # 4 posts have gone out since
+    assert [s["id"] for s, _ in nxt] == ["s9", "s10", "s11", "s12"]
+    assert nxt[0][1] == et(7, 9)
+
+
+def test_status_warns_when_speakers_outnumber_slots():
+    many = [{"id": f"x{i}", "name": "N", "title": "T"} for i in range(200)]
+    st = natcon6.status(many, [], CFG, et(3, 12))
+    assert any("won't be posted" in a for a in st["alerts"])
+
+
+def test_one_fixed_template_only_names_titles_handles_change():
+    assert natcon6.compose({"name": "A", "title": "B", "handle": "@ab"}, CFG) == "ANNOUNCING: A (@ab), B, will address NatCon 6."
+    assert natcon6.compose({"name": "A", "title": "", "handle": ""}, CFG) == "ANNOUNCING: A will address NatCon 6."
+    assert natcon6.compose({"name": "A", "text": "anything else"}, CFG) == "ANNOUNCING: A will address NatCon 6."
+
+
+def test_do_not_post_list_is_never_scheduled(tmp_path, monkeypatch):
+    monkeypatch.setattr(natcon6, "CARDS", tmp_path)
+    for s in SP:
+        (tmp_path / f"{s['id']}.png").write_bytes(b"x")
+    f = tmp_path / "dnp.csv"
+    f.write_text("id,name,reason\ns0,,hold\n,Speaker 2,hold\n")
+    blocked = natcon6.load_blocked(f)
+    got = [s["id"] for s, _ in natcon6.plan(SP, [], CFG, et(3, 12), blocked)]
+    assert "s0" not in got and "s2" not in got and got[:2] == ["s1", "s3"]
+    assert natcon6.status(SP, [], CFG, et(3, 12), blocked)["do_not_post"] == ["Speaker 0", "Speaker 2"]
+
+
+def test_nothing_posts_when_list_is_empty():
+    assert natcon6.plan([], [], CFG, et(3, 12)) == []
+
+
+def test_speaker_without_card_keeps_place_and_others_go(tmp_path, monkeypatch):
+    monkeypatch.setattr(natcon6, "CARDS", tmp_path)
+    for s in SP[1:]:
+        (tmp_path / f"{s['id']}.png").write_bytes(b"x")
+    got = [s["id"] for s, _ in natcon6.plan(SP, [], CFG, et(3, 12))]
+    assert got[0] == "s1" and "s0" not in got
+
+
+def test_run_dry_does_not_touch_buffer(tmp_path, monkeypatch):
+    monkeypatch.setattr(natcon6, "DIR", tmp_path)
+    monkeypatch.setattr(natcon6, "CARDS", tmp_path / "cards")
+    monkeypatch.setattr(natcon6, "STATE_FILE", tmp_path / "scheduled.json")
+    monkeypatch.setattr(natcon6, "STATUS_FILE", tmp_path / "status.json")
+    (tmp_path / "cards").mkdir()
+    import json
+    (tmp_path / "config.json").write_text(json.dumps(CFG))
+    (tmp_path / "speakers.csv").write_text("id,name,title,handle,image\na,Ann,Judge,,\nb,Bob,Author,,\n")
+    (tmp_path / "cards" / "a.png").write_bytes(b"x")
+    (tmp_path / "cards" / "b.png").write_bytes(b"x")
+
+    class Fake:
+        def __init__(self):
+            self.calls = []
+
+        def x_channel_id(self, handle):
+            assert handle == "NatConTalk"
+            return "ch"
+
+        def schedule(self, ch, text, due, image):
+            self.calls.append((text, due, image))
+            return f"id{len(self.calls)}"
+
+    fake = Fake()
+    sent, st = natcon6.run(dry_run=True, now=et(3, 12), buffer=fake, is_up=lambda s: True)
+    assert sent == [] and fake.calls == []
+    sent, st = natcon6.run(now=et(3, 12), buffer=fake, is_up=lambda s: True)
+    assert [e["id"] for e in sent] == ["a", "b"]
+    assert fake.calls[0][2].endswith("/natcon6/cards/a.png")
+    sent, st = natcon6.run(now=et(3, 13), buffer=fake, is_up=lambda s: True)
+    assert sent == []  # never twice
+    assert any("Add more speakers" in a for a in st["alerts"]) is False  # still waiting in Buffer
+
+
+def test_missing_card_holds_the_line(tmp_path, monkeypatch):
+    monkeypatch.setattr(natcon6, "CARDS", tmp_path)
+    (tmp_path / "s1.png").write_bytes(b"x")
+    st = natcon6.status(SP[:2], [], CFG, et(3, 12))
+    assert any("s0.png" in a for a in st["alerts"])
+
+
+def test_whatsapp_once_per_post_when_live_or_failed():
+    class B:
+        st = {"p1": {"status": "sent", "externalLink": "https://x.com/NatConTalk/status/1", "sentAt": "t"},
+              "p2": {"status": "sending"}, "p3": {"status": "error", "error": {"message": "media"}}}
+
+        def post_status(self, i):
+            return self.st[i]
+
+    log = [{"name": "A", "buffer_id": "p1"}, {"name": "B", "buffer_id": "p2"}, {"name": "C", "buffer_id": "p3"}]
+    got = []
+    natcon6.notify_live(log, B(), send=lambda m: got.append(m) or True)
+    assert got == ["Live on @NatConTalk: A\nhttps://x.com/NatConTalk/status/1", "NatCon 6 post FAILED: C (media)"]
+    got.clear()
+    natcon6.notify_live(log, B(), send=lambda m: got.append(m) or True)
+    assert got == []  # never twice; B is still sending
+
+
+def test_whatsapp_needs_secrets(monkeypatch):
+    monkeypatch.delenv("WHATSAPP_PHONE", raising=False)
+    monkeypatch.delenv("CALLMEBOT_APIKEY", raising=False)
+    assert natcon6.whatsapp("hi") is False
+
+
+def test_telegram_needs_secrets(monkeypatch):
+    monkeypatch.delenv("TELEGRAM_BOT_TOKEN", raising=False)
+    monkeypatch.delenv("TELEGRAM_CHAT_ID", raising=False)
+    monkeypatch.delenv("WHATSAPP_PHONE", raising=False)
+    monkeypatch.delenv("CALLMEBOT_APIKEY", raising=False)
+    assert natcon6.telegram("hi") is False
+    assert natcon6.alert("hi") is False

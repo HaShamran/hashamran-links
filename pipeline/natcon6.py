@@ -1,0 +1,287 @@
+"""NatCon 6 speaker announcements for @NatConTalk: three a day, each with the speaker's card, until the conference
+(Washington, DC, January 11–13, 2027). Runs daily in GitHub Actions (.github/workflows/natcon6.yml).
+
+Each run keeps Buffer's queue topped up: it schedules the next speakers, in speakers.csv order, into the next free
+slots (9:00, 13:00, 18:00 Eastern by default) until `queue_ahead` posts are waiting. Buffer's free plan holds 10
+scheduled posts per channel, and Buffer publishes them on time even if this workflow runs late or not at all for
+up to three days. A speaker is never scheduled twice: natcon6/scheduled.json records every post sent to Buffer.
+
+Usage:
+    python pipeline/natcon6.py              # schedule (needs BUFFER_API_KEY)
+    python pipeline/natcon6.py --dry-run    # decide and print, send nothing
+    python pipeline/natcon6.py --check      # check the Buffer key, the channel, every card URL; send a test alert
+
+Inputs in natcon6/: config.json (times, dates, text template), speakers.csv (id,name,title,handle,image; a `text` column
+is ignored: every post uses the one template; `image` is a file in natcon6/cards/, default <id>.png) and
+do_not_post.csv (id or name; never posted while listed). Nothing is posted when no listed speaker is ready. Cards are served by GitHub Pages
+at PAGES_URL/natcon6/cards/<file>, which is where Buffer fetches them.
+"""
+import argparse
+import csv
+import datetime as dt
+import json
+import os
+import sys
+from zoneinfo import ZoneInfo
+
+import requests
+
+import tweets
+from common import PAGES_URL, ROOT, iso, load_json, parse_iso, save_json, utcnow
+
+DIR = ROOT / "natcon6"
+CARDS = DIR / "cards"
+STATE_FILE = DIR / "scheduled.json"
+STATUS_FILE = DIR / "status.json"
+LEAD = dt.timedelta(minutes=20)  # never schedule a post sooner than this
+
+
+def load_config():
+    return load_json(DIR / "config.json")
+
+
+def load_speakers(path=None):
+    with open(path or DIR / "speakers.csv", encoding="utf-8-sig", newline="") as f:
+        rows = [{k.strip(): (v or "").strip() for k, v in r.items() if k} for r in csv.DictReader(f)]
+    rows = [r for r in rows if r.get("id") and r.get("name")]
+    ids = [r["id"] for r in rows]
+    dupes = sorted({i for i in ids if ids.count(i) > 1})
+    if dupes:
+        raise ValueError(f"speakers.csv has duplicate ids: {dupes}")
+    return rows
+
+
+def card_file(sp):
+    return sp.get("image") or f"{sp['id']}.png"
+
+
+def card_url(sp):
+    return f"{PAGES_URL}/natcon6/cards/{card_file(sp)}"
+
+
+def load_blocked(path=None):
+    """Names and ids in do_not_post.csv, lowercased. A speaker here is never scheduled, even if listed."""
+    try:
+        with open(path or DIR / "do_not_post.csv", encoding="utf-8-sig", newline="") as f:
+            rows = list(csv.DictReader(f))
+    except FileNotFoundError:
+        return set()
+    return {(r.get(k) or "").strip().lower() for r in rows for k in ("id", "name")} - {""}
+
+
+def is_blocked(sp, blocked):
+    return sp["id"].lower() in blocked or sp["name"].lower() in blocked
+
+
+def compose(sp, cfg):
+    """The one fixed post text (config.json `template`); only the name, title and X handle change."""
+    title = f", {sp['title']}," if sp.get("title") else ""
+    handle = sp.get("handle", "").lstrip("@")
+    text = cfg["template"].format(name=sp["name"], title=title, handle=f" (@{handle})" if handle else "")
+    return text.strip()
+
+
+def ready(sp, cfg, blocked):
+    return (not is_blocked(sp, blocked) and (CARDS / card_file(sp)).exists()
+            and tweets.tweet_weight(compose(sp, cfg)) <= tweets.MAX_WEIGHT)
+
+
+def slots(cfg, start_after):
+    """Every posting slot after `start_after` up to last_day, as aware UTC datetimes, in order."""
+    tz = ZoneInfo(cfg["timezone"])
+    day = dt.date.fromisoformat(cfg["first_day"])
+    last = dt.date.fromisoformat(cfg["last_day"])
+    times = [dt.time.fromisoformat(t) for t in cfg["slots"]]
+    while day <= last:
+        for t in times:
+            at = dt.datetime.combine(day, t, tzinfo=tz).astimezone(dt.timezone.utc)
+            if at > start_after:
+                yield at
+        day += dt.timedelta(days=1)
+
+
+def plan(speakers, log, cfg, now, blocked=frozenset()):
+    """The (speaker, due time) pairs to schedule now: the next listed speakers that are not on the do-not-post
+    list and have a card, in list order. A speaker without a card yet keeps its place and goes once it has one."""
+    done = {e["id"] for e in log}
+    taken = {e["due"] for e in log}
+    waiting = sum(1 for e in log if parse_iso(e["due"]) > now)
+    todo = [s for s in speakers if s["id"] not in done and ready(s, cfg, blocked)]
+    out = []
+    room = max(0, cfg["queue_ahead"] - waiting)
+    free = (s for s in slots(cfg, now + LEAD) if iso(s) not in taken)
+    for sp, at in zip(todo, free):
+        if len(out) >= room:
+            break
+        out.append((sp, at))
+    return out
+
+
+def status(speakers, log, cfg, now, blocked=frozenset()):
+    """Plain-English warnings (empty when all is well), plus counts for natcon6/status.json."""
+    done = {e["id"] for e in log}
+    held = [s["name"] for s in speakers if s["id"] not in done and is_blocked(s, blocked)]
+    left = [s for s in speakers if s["id"] not in done and not is_blocked(s, blocked)]
+    open_slots = [s for s in slots(cfg, now + LEAD) if iso(s) not in {e["due"] for e in log}]
+    waiting = [e for e in log if parse_iso(e["due"]) > now]
+    alerts = []
+    if len(left) > len(open_slots):
+        alerts.append(f"{len(left)} speakers are still to be scheduled but only {len(open_slots)} slots are left "
+                      f"before {cfg['last_day']}. The last {len(left) - len(open_slots)} in speakers.csv won't be posted.")
+    if not speakers:
+        alerts.append("natcon6/speakers.csv has no speakers yet.")
+    elif not left and not waiting and len(open_slots) > 0:
+        alerts.append("Every speaker in speakers.csv has been posted. Add more speakers to keep posting.")
+    for s in left:
+        if tweets.tweet_weight(compose(s, cfg)) > tweets.MAX_WEIGHT:
+            alerts.append(f"The post for {s['name']} ({s['id']}) is longer than 280 characters.")
+        if not (CARDS / card_file(s)).exists():
+            alerts.append(f"No card for {s['name']}: add natcon6/cards/{card_file(s)}.")
+    return {"checked_at": iso(now), "speakers": len(speakers), "do_not_post": held, "scheduled": len(log), "waiting_in_buffer":
+            len(waiting), "left": len(left), "open_slots": len(open_slots), "alerts": alerts}
+
+
+def card_is_up(sp):
+    try:
+        r = requests.head(card_url(sp), timeout=30, allow_redirects=True)
+        return r.ok and r.headers.get("content-type", "").startswith("image/")
+    except requests.RequestException:
+        return False
+
+
+def run(dry_run=False, now=None, buffer=None, is_up=card_is_up):
+    cfg = load_config()
+    now = now or utcnow()
+    speakers = load_speakers()
+    log = load_json(STATE_FILE, [])
+    blocked = load_blocked()
+    todo = plan(speakers, log, cfg, now, blocked)
+    sent, skipped = [], []
+    channel = None
+    for sp, at in todo:
+        text = compose(sp, cfg)
+        entry = {"id": sp["id"], "name": sp["name"], "due": iso(at), "text": text, "image": card_url(sp)}
+        if not is_up(sp):
+            skipped.append(sp["id"])
+            continue  # its card isn't on GitHub Pages yet; the next run tries again
+        if dry_run:
+            print(json.dumps({"would_schedule": entry}, ensure_ascii=False))
+            continue
+        if channel is None:
+            buffer = buffer or tweets.Buffer()
+            channel = buffer.x_channel_id(cfg["handle"])
+        entry["buffer_id"] = buffer.schedule(channel, text, entry["due"], entry["image"])
+        entry["scheduled_at"] = iso(now)
+        log.append(entry)
+        save_json(STATE_FILE, log)  # after every post, so a later failure never causes a repeat
+        sent.append(entry)
+        print(json.dumps({"scheduled": entry}, ensure_ascii=False))
+    st = status(speakers, log, cfg, now, blocked)
+    if skipped and not st["alerts"]:
+        st["alerts"].append(f"The card for {skipped[0]} is not reachable at {PAGES_URL}/natcon6/cards/ yet.")
+    if not dry_run and any(not e.get("reported") and parse_iso(e["due"]) <= now for e in log):
+        buffer = buffer or tweets.Buffer()
+        for msg in notify_live([e for e in log if parse_iso(e["due"]) <= now], buffer):
+            print(json.dumps({"whatsapp": msg}, ensure_ascii=False))
+        save_json(STATE_FILE, log)
+    if not dry_run:
+        save_json(STATUS_FILE, st)
+    print(json.dumps(st, ensure_ascii=False, indent=2))
+    return sent, st
+
+
+def whatsapp(text, phone=None, key=None):
+    """Sends Hadar a WhatsApp message through CallMeBot's free API. Needs the WHATSAPP_PHONE and
+    CALLMEBOT_APIKEY secrets; without them it does nothing. Returns True when sent."""
+    phone = phone or os.environ.get("WHATSAPP_PHONE", "").strip()
+    key = key or os.environ.get("CALLMEBOT_APIKEY", "").strip()
+    if not (phone and key):
+        return False
+    try:
+        r = requests.get("https://api.callmebot.com/whatsapp.php",
+                         params={"phone": phone, "apikey": key, "text": text}, timeout=60)
+        return r.ok
+    except requests.RequestException:
+        return False
+
+
+def telegram(text, token=None, chat=None):
+    """Sends the alert through a Telegram bot (free). Needs the TELEGRAM_BOT_TOKEN secret; TELEGRAM_CHAT_ID is
+    optional (else the last chat that messaged the bot). Without a token it does nothing. Returns True when sent."""
+    token = token or os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    chat = chat or os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not token:
+        return False
+    try:
+        if not chat:  # no chat id set: use whoever last messaged the bot (Hadar sends it "hi" once)
+            ups = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=60).json().get("result", [])
+            chats = [u["message"]["chat"]["id"] for u in ups if "message" in u]
+            if not chats:
+                return False
+            chat = chats[-1]
+        r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                          data={"chat_id": chat, "text": text}, timeout=60)
+        return r.ok
+    except requests.RequestException:
+        return False
+
+
+def alert(text):
+    """Sends the alert on every channel that has its secrets set (Telegram, WhatsApp). True if any got it."""
+    return any([telegram(text), whatsapp(text)])
+
+
+def notify_live(log, buffer, send=alert):
+    """For every post whose time has come and that has not been reported yet, asks Buffer whether it went out and
+    sends a WhatsApp: a link when it is live, the reason when it failed. Posts still sending wait for the next run.
+    Returns the messages sent."""
+    sent = []
+    for e in log:
+        if e.get("reported") or not e.get("buffer_id"):
+            continue
+        st = buffer.post_status(e["buffer_id"])
+        status = str(st.get("status") or "").lower()
+        if status == "sent":
+            msg = f"Live on @NatConTalk: {e['name']}\n{st.get('externalLink') or ''}".strip()
+        elif status == "error":
+            msg = f"NatCon 6 post FAILED: {e['name']} ({(st.get('error') or {}).get('message', 'no reason given')})"
+        else:
+            continue
+        if send(msg):
+            e["reported"] = status
+            e["live_at"] = st.get("sentAt")
+            sent.append(msg)
+    return sent
+
+
+def check():
+    cfg = load_config()
+    speakers = load_speakers()
+    out = {"speakers": len(speakers)}
+    try:
+        out["channel_id"] = tweets.Buffer().x_channel_id(cfg["handle"])
+    except tweets.BufferError as e:
+        out["buffer_error"] = str(e)
+    out["cards_missing_online"] = [s["id"] for s in speakers if not card_is_up(s)]
+    out["test_alert_sent"] = alert("NatCon 6 poster check: live alerts for @NatConTalk will arrive here.")
+    print(json.dumps(out, ensure_ascii=False, indent=2))
+    return 0 if "channel_id" in out else 1
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--check", action="store_true")
+    args = ap.parse_args(argv)
+    if args.check:
+        return check()
+    try:
+        run(dry_run=args.dry_run)
+    except tweets.BufferError as e:
+        print(f"Buffer: {e}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
