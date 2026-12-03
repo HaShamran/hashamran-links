@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-03T12:16:30+00:00",
+  "speakers": 41,
+  "do_not_post": [
+    "Senator Jim Banks",
+    "Rep. Jim Jordan",
+    "Brendan Carr",
+    "Michael Knowles"
+  ],
+  "scheduled": 0,
+  "waiting_in_buffer": 0,
+  "left": 37,
+  "open_slots": 117,
+  "alerts": [
+    "No card for John Doyle: add natcon6/cards/doyle.jpg.",
+    "No card for Joe Lonsdale: add natcon6/cards/lonsdale.jpg.",
+    "No card for Helen Andrews: add natcon6/cards/andrews.jpg.",
+    "No card for Elle Bernstein: add natcon6/cards/bernstein.jpg.",
+    "No card for Chase Davis: add natcon6/cards/davis.jpg.",
+    "No card for David Deavel: add natcon6/cards/deavel.jpg.",
+    "No card for William Fry: add natcon6/cards/fry.jpg.",
+    "No card for Jennifer Galardi: add natcon6/cards/galardi.jpg.",
+    "No card for Russ Greene: add natcon6/cards/greene.jpg.",
+    "No card for Devon Kurtz: add natcon6/cards/kurtz.jpg.",
+    "No card for Hannah Spier: add natcon6/cards/spier.jpg."
+  ]
+}
