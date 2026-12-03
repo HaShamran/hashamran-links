@@ -74,9 +74,9 @@ def is_blocked(sp, blocked):
 
 def compose(sp, cfg):
     """The one fixed post text (config.json `template`); only the name, title and X handle change."""
-    title = f", {sp['title']}" if sp.get("title") else ""
+    title = f", {sp['title']}," if sp.get("title") else ""
     handle = sp.get("handle", "").lstrip("@")
-    text = cfg["template"].format(name=sp["name"], title=title, handle=f" @{handle}" if handle else "")
+    text = cfg["template"].format(name=sp["name"], title=title, handle=f" (@{handle})" if handle else "")
     return text.strip()
 
 

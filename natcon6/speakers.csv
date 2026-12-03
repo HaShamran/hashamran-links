@@ -1,33 +1,42 @@
 id,name,title,handle,image
-lee,Mike Lee,U.S. Senator from Utah,BasedMikeLee,lee.jpg
-deace,Steve Deace,host of The Steve Deace Show,SteveDeaceShow,deace.jpg
-colby,Elbridge Colby,Under Secretary of Defense for Policy,ElbridgeColby,colby.jpg
-doyle,Doyle,,,doyle.jpg
-lonsdale,Lonsdale,,,lonsdale.jpg
-banks,Jim Banks,U.S. Senator from Indiana,,banks.jpg
-schmitt,Eric Schmitt,U.S. Senator from Missouri,Eric_Schmitt,schmitt.jpg
-jordan,Jim Jordan,U.S. Representative from Ohio,,jordan.jpg
-carr,Brendan Carr,Chairman of the FCC,,carr.jpg
-gottfried,Paul Gottfried,,,gottfried.jpg
-bovard,Rachel Bovard,,rachelbovard,bovard.jpg
-burmawi,Danny Burmawi,,,burmawi.jpg
-chamberlain,Will Chamberlain,,willchamberlain,chamberlain.jpg
-cuccinelli,Ken Cuccinelli,,KenCuccinelli,cuccinelli.jpg
+lee,Senator Mike Lee,,SenMikeLee,lee.jpg
+deace,Steve Deace,host of The Steve Deace Show on BlazeTV,SteveDeaceShow,deace.jpg
+colby,Elbridge Colby,Under Secretary of War for Policy,ElbridgeColby,colby.jpg
+doyle,John Doyle,host of The John Doyle Show on Blaze Media,JohnDoyle,doyle.jpg
+lonsdale,Joe Lonsdale,Founder and Managing Partner at 8VC,JTLonsdale,lonsdale.jpg
+banks,Senator Jim Banks,,SenatorBanks,banks.jpg
+schmitt,Senator Eric Schmitt,,SenEricSchmitt,schmitt.jpg
+jordan,Rep. Jim Jordan,,,jordan.jpg
+carr,Brendan Carr,Chairman of the Federal Communications Commission,,carr.jpg
+gottfried,Paul Gottfried,editor-in-chief of Chronicles,,gottfried.jpg
+andrews,Helen Andrews,,herandrews,andrews.jpg
+bovard,Rachel Bovard,Vice President of Programs at the Conservative Partnership Institute,rachelbovard,bovard.jpg
+burmawi,Danny Burmawi,founder of the Ideological Defense Institute,,burmawi.jpg
+bernstein,Elle Bernstein,,,bernstein.jpg
+chamberlain,Will Chamberlain,Vice President for External Affairs at the Edmund Burke Foundation,willchamberlain,chamberlain.jpg
+cuccinelli,Ken Cuccinelli,Senior Fellow at the Center for Renewing America,KenCuccinelli,cuccinelli.jpg
+davis,Chase Davis,"Lead Pastor of The Well Church in Boulder, CO",,davis.jpg
+deavel,David Deavel,Associate Professor of Theology at the University of St. Thomas,,deavel.jpg
 demuth,Christopher DeMuth,,,demuth.jpg
+fry,William Fry,,,fry.jpg
+galardi,Jennifer Galardi,Senior Policy Analyst at The Heritage Foundation,,galardi.jpg
+greene,Russ Greene,Executive Director of the Prime Mover Institute,,greene.jpg
 hazony,Yoram Hazony,Chairman of the Edmund Burke Foundation,yhazony,hazony.jpg
-kiely,Fr. Benedict Kiely,,,kiely.jpg
-klingenstein,Tom Klingenstein,,,klingenstein.jpg
+kiely,Fr. Benedict Kiely,founder of Nasarean.org,,kiely.jpg
+klingenstein,Tom Klingenstein,Chairman of the Claremont Institute,,klingenstein.jpg
 knowles,Michael Knowles,,,knowles.jpg
-mccarthy,Daniel McCarthy,Editor of Modern Age,ToryAnarchist,mccarthy.jpg
-milius,Amanda Milius,,,milius.jpg
+kurtz,Devon Kurtz,,,kurtz.jpg
+mccarthy,Daniel McCarthy,editor of Modern Age,ToryAnarchist,mccarthy.jpg
+milius,Amanda Milius,,AmandaMilius,milius.jpg
 miller,Wade Miller,,,miller.jpg
-peterson,Matthew Peterson,,,peterson.jpg
-pinkoski,Nathan Pinkoski,,,pinkoski.jpg
-reno,R.R. Reno,Editor of First Things,,reno.jpg
+peterson,Matthew Peterson,Editor-in-Chief of Blaze Media,docMJP,peterson.jpg
+pinkoski,Nathan Pinkoski,Senior Fellow at the Center for Renewing America,,pinkoski.jpg
+reno,R.R. Reno,editor of First Things,,reno.jpg
 roberts,Kevin Roberts,President of The Heritage Foundation,KevinRobertsTX,roberts.jpg
 shubow,Justin Shubow,President of the National Civic Art Society,JustinShubow,shubow.jpg
-stepman,Inez Stepman,,InezFeltscher,stepman.jpg
-waggoner,Kristen Waggoner,CEO of Alliance Defending Freedom,,waggoner.jpg
-wellisz,Anna Wellisz,,,wellisz.jpg
-yenor,Scott Yenor,,,yenor.jpg
-simms,Luma Simms,,,simms.jpg
+spier,Hannah Spier,,,spier.jpg
+stepman,Inez Stepman,senior policy and legal analyst at Independent Women's Forum,InezFeltscher,stepman.jpg
+waggoner,Kristen Waggoner,CEO of Alliance Defending Freedom,KristenWaggoner,waggoner.jpg
+wellisz,Anna Wellisz,President of the Edmund Burke Foundation,Anna_unbound,wellisz.jpg
+yenor,Scott Yenor,,scottyenor,yenor.jpg
+simms,Luma Simms,Fellow at the Ethics and Public Policy Center,,simms.jpg

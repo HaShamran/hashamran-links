@@ -13,8 +13,11 @@ Only speakers on this list are posted, top to bottom. If no listed speaker is re
 | name, title, handle | the only parts of the post that change (title and handle may be empty) |
 | image | the speaker's banner in `cards/` (default `<id>.png`). A speaker without a banner keeps their place and is posted once it is added. |
 
-Every post uses the one template in `config.json`:
-`Confirmed speaker for #NatCon6: {name}, {title} @{handle}` / `Washington, DC · January 11–13, 2027` / `Tickets: natcon.org`
+Every post uses the one template in `config.json`, worded like @NatConTalk's NatCon 5 announcements:
+`ANNOUNCING: {name} (@{handle}), {title}, will address NatCon 6 in Washington, DC, January 11-13.`
+`Don't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/`
+
+Names and titles follow nationalconservatism.org/natcon-6-2027; handles were checked on X.
 
 ## Not to post (`do_not_post.csv`)
 Anyone here (by id or name) is never posted, even if they are on the speaker list, until their row is deleted.

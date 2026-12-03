@@ -6,7 +6,7 @@ from common import iso
 
 CFG = {"handle": "NatConTalk", "timezone": "America/New_York", "slots": ["09:00", "13:00", "18:00"],
        "first_day": "2026-12-04", "last_day": "2027-01-10", "queue_ahead": 9, "link": "",
-       "template": "Confirmed speaker: {name}{title}{handle}"}
+       "template": "ANNOUNCING: {name}{handle}{title} will address NatCon 6."}
 ET = ZoneInfo("America/New_York")
 SP = [{"id": f"s{i}", "name": f"Speaker {i}", "title": "Senator"} for i in range(20)]
 
@@ -42,9 +42,9 @@ def test_status_warns_when_speakers_outnumber_slots():
 
 
 def test_one_fixed_template_only_names_titles_handles_change():
-    assert natcon6.compose({"name": "A", "title": "B", "handle": "@ab"}, CFG) == "Confirmed speaker: A, B @ab"
-    assert natcon6.compose({"name": "A", "title": "", "handle": ""}, CFG) == "Confirmed speaker: A"
-    assert natcon6.compose({"name": "A", "text": "anything else"}, CFG) == "Confirmed speaker: A"
+    assert natcon6.compose({"name": "A", "title": "B", "handle": "@ab"}, CFG) == "ANNOUNCING: A (@ab), B, will address NatCon 6."
+    assert natcon6.compose({"name": "A", "title": "", "handle": ""}, CFG) == "ANNOUNCING: A will address NatCon 6."
+    assert natcon6.compose({"name": "A", "text": "anything else"}, CFG) == "ANNOUNCING: A will address NatCon 6."
 
 
 def test_do_not_post_list_is_never_scheduled(tmp_path, monkeypatch):
