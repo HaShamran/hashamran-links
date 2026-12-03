@@ -1,0 +1,196 @@
+"""NatCon 6 speaker announcements for @NatConTalk: three a day, each with the speaker's card, until the conference
+(Washington, DC, January 11, 2027). Runs daily in GitHub Actions (.github/workflows/natcon6.yml).
+
+Each run keeps Buffer's queue topped up: it schedules the next speakers, in speakers.csv order, into the next free
+slots (9:00, 13:00, 18:00 Eastern by default) until `queue_ahead` posts are waiting. Buffer's free plan holds 10
+scheduled posts per channel, and Buffer publishes them on time even if this workflow runs late or not at all for
+up to three days. A speaker is never scheduled twice: natcon6/scheduled.json records every post sent to Buffer.
+
+Usage:
+    python pipeline/natcon6.py              # schedule (needs BUFFER_API_KEY)
+    python pipeline/natcon6.py --dry-run    # decide and print, send nothing
+    python pipeline/natcon6.py --check      # check the Buffer key, the channel, and every card URL
+
+Inputs in natcon6/: config.json (times, dates, text template), speakers.csv (id,name,title,text,image; `text`
+overrides the template, `image` is a file in natcon6/cards/, default <id>.png). Cards are served by GitHub Pages
+at PAGES_URL/natcon6/cards/<file>, which is where Buffer fetches them.
+"""
+import argparse
+import csv
+import datetime as dt
+import json
+import sys
+from zoneinfo import ZoneInfo
+
+import requests
+
+import tweets
+from common import PAGES_URL, ROOT, iso, load_json, parse_iso, save_json, utcnow
+
+DIR = ROOT / "natcon6"
+CARDS = DIR / "cards"
+STATE_FILE = DIR / "scheduled.json"
+STATUS_FILE = DIR / "status.json"
+LEAD = dt.timedelta(minutes=20)  # never schedule a post sooner than this
+
+
+def load_config():
+    return load_json(DIR / "config.json")
+
+
+def load_speakers(path=None):
+    with open(path or DIR / "speakers.csv", encoding="utf-8-sig", newline="") as f:
+        rows = [{k.strip(): (v or "").strip() for k, v in r.items() if k} for r in csv.DictReader(f)]
+    rows = [r for r in rows if r.get("id") and r.get("name")]
+    ids = [r["id"] for r in rows]
+    dupes = sorted({i for i in ids if ids.count(i) > 1})
+    if dupes:
+        raise ValueError(f"speakers.csv has duplicate ids: {dupes}")
+    return rows
+
+
+def card_file(sp):
+    return sp.get("image") or f"{sp['id']}.png"
+
+
+def card_url(sp):
+    return f"{PAGES_URL}/natcon6/cards/{card_file(sp)}"
+
+
+def compose(sp, cfg):
+    text = sp.get("text") or cfg["template"].format(name=sp["name"], title=sp.get("title", ""))
+    text = text.replace("\\n", "\n").strip()
+    if cfg.get("link"):
+        text += "\n\n" + cfg["link"]
+    return text
+
+
+def slots(cfg, start_after):
+    """Every posting slot after `start_after` up to last_day, as aware UTC datetimes, in order."""
+    tz = ZoneInfo(cfg["timezone"])
+    day = dt.date.fromisoformat(cfg["first_day"])
+    last = dt.date.fromisoformat(cfg["last_day"])
+    times = [dt.time.fromisoformat(t) for t in cfg["slots"]]
+    while day <= last:
+        for t in times:
+            at = dt.datetime.combine(day, t, tzinfo=tz).astimezone(dt.timezone.utc)
+            if at > start_after:
+                yield at
+        day += dt.timedelta(days=1)
+
+
+def plan(speakers, log, cfg, now):
+    """The (speaker, due time) pairs to schedule now."""
+    done = {e["id"] for e in log}
+    taken = {e["due"] for e in log}
+    waiting = sum(1 for e in log if parse_iso(e["due"]) > now)
+    todo = [s for s in speakers if s["id"] not in done]
+    out = []
+    room = max(0, cfg["queue_ahead"] - waiting)
+    free = (s for s in slots(cfg, now + LEAD) if iso(s) not in taken)
+    for sp, at in zip(todo, free):
+        if len(out) >= room:
+            break
+        out.append((sp, at))
+    return out
+
+
+def status(speakers, log, cfg, now):
+    """Plain-English warnings (empty when all is well), plus counts for natcon6/status.json."""
+    done = {e["id"] for e in log}
+    left = [s for s in speakers if s["id"] not in done]
+    open_slots = [s for s in slots(cfg, now + LEAD) if iso(s) not in {e["due"] for e in log}]
+    waiting = [e for e in log if parse_iso(e["due"]) > now]
+    alerts = []
+    if len(left) > len(open_slots):
+        alerts.append(f"{len(left)} speakers are still to be scheduled but only {len(open_slots)} slots are left "
+                      f"before {cfg['last_day']}. The last {len(left) - len(open_slots)} in speakers.csv won't be posted.")
+    if not speakers:
+        alerts.append("natcon6/speakers.csv has no speakers yet.")
+    elif not left and not waiting and len(open_slots) > 0:
+        alerts.append("Every speaker in speakers.csv has been posted. Add more speakers to keep posting.")
+    for s in left:
+        if tweets.tweet_weight(compose(s, cfg)) > tweets.MAX_WEIGHT:
+            alerts.append(f"The post for {s['name']} ({s['id']}) is longer than 280 characters.")
+        if not (CARDS / card_file(s)).exists():
+            alerts.append(f"No card for {s['name']}: add natcon6/cards/{card_file(s)}.")
+    return {"checked_at": iso(now), "speakers": len(speakers), "scheduled": len(log), "waiting_in_buffer":
+            len(waiting), "left": len(left), "open_slots": len(open_slots), "alerts": alerts}
+
+
+def card_is_up(sp):
+    try:
+        r = requests.head(card_url(sp), timeout=30, allow_redirects=True)
+        return r.ok and r.headers.get("content-type", "").startswith("image/")
+    except requests.RequestException:
+        return False
+
+
+def run(dry_run=False, now=None, buffer=None, is_up=card_is_up):
+    cfg = load_config()
+    now = now or utcnow()
+    speakers = load_speakers()
+    log = load_json(STATE_FILE, [])
+    todo = plan(speakers, log, cfg, now)
+    sent, skipped = [], []
+    channel = None
+    for sp, at in todo:
+        text = compose(sp, cfg)
+        entry = {"id": sp["id"], "name": sp["name"], "due": iso(at), "text": text, "image": card_url(sp)}
+        if tweets.tweet_weight(text) > tweets.MAX_WEIGHT or not (CARDS / card_file(sp)).exists():
+            skipped.append(sp["id"])
+            break  # keep the order: hold this speaker and everyone after until it's fixed
+        if not is_up(sp):
+            skipped.append(sp["id"])
+            break
+        if dry_run:
+            print(json.dumps({"would_schedule": entry}, ensure_ascii=False))
+            continue
+        if channel is None:
+            buffer = buffer or tweets.Buffer()
+            channel = buffer.x_channel_id(cfg["handle"])
+        entry["buffer_id"] = buffer.schedule(channel, text, entry["due"], entry["image"])
+        entry["scheduled_at"] = iso(now)
+        log.append(entry)
+        save_json(STATE_FILE, log)  # after every post, so a later failure never causes a repeat
+        sent.append(entry)
+        print(json.dumps({"scheduled": entry}, ensure_ascii=False))
+    st = status(speakers, log, cfg, now)
+    if skipped and not st["alerts"]:
+        st["alerts"].append(f"The card for {skipped[0]} is not reachable at {PAGES_URL}/natcon6/cards/ yet.")
+    if not dry_run:
+        save_json(STATUS_FILE, st)
+    print(json.dumps(st, ensure_ascii=False, indent=2))
+    return sent, st
+
+
+def check():
+    cfg = load_config()
+    speakers = load_speakers()
+    out = {"speakers": len(speakers)}
+    try:
+        out["channel_id"] = tweets.Buffer().x_channel_id(cfg["handle"])
+    except tweets.BufferError as e:
+        out["buffer_error"] = str(e)
+    out["cards_missing_online"] = [s["id"] for s in speakers if not card_is_up(s)]
+    print(json.dumps(out, ensure_ascii=False, indent=2))
+    return 0 if "channel_id" in out else 1
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--check", action="store_true")
+    args = ap.parse_args(argv)
+    if args.check:
+        return check()
+    try:
+        run(dry_run=args.dry_run)
+    except tweets.BufferError as e:
+        print(f"Buffer: {e}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

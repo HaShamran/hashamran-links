@@ -69,18 +69,18 @@ class Buffer:
             raise BufferError("Buffer error: " + "; ".join(e.get("message", "") for e in data["errors"])[:300])
         return data["data"]
 
-    def x_channel_id(self):
-        """The id of the one X channel named @HaShamran1948; refuses anything else."""
+    def x_channel_id(self, handle=X_HANDLE):
+        """The id of the one X channel named @handle (default @HaShamran1948); refuses anything else."""
         orgs = self._q("query { account { organizations { id } } }")["account"]["organizations"]
         everything = []
         for org in orgs:
             everything += self._q("query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name service } }",
                                   {"o": org["id"]})["channels"]
         found = [c for c in everything if str(c["service"]).lower() in ("twitter", "x")]
-        mine = [c for c in found if c["name"].lstrip("@").lower() == X_HANDLE.lower()]
+        mine = [c for c in found if c["name"].lstrip("@").lower() == handle.lower()]
         if not mine:
             seen = [f"{c['service']}:{c['name']}" for c in everything]
-            raise BufferError(f"No X channel @{X_HANDLE} in Buffer ({len(orgs)} organizations; channels: {seen})")
+            raise BufferError(f"No X channel @{handle} in Buffer ({len(orgs)} organizations; channels: {seen})")
         return mine[0]["id"]
 
     def post_now(self, channel_id, text):
@@ -89,6 +89,21 @@ class Buffer:
                  ... on MutationError { message } } }"""
         res = self._q(q, {"input": {"channelId": channel_id, "text": text,
                                     "schedulingType": "automatic", "mode": "shareNow"}})["createPost"]
+        if not res.get("post"):
+            raise BufferError(f"Buffer refused the post: {res.get('message')}")
+        return res["post"]["id"]
+
+    def schedule(self, channel_id, text, due_at, image_url=None):
+        """Schedules a post at due_at (an ISO 8601 UTC string). Buffer fetches image_url when it publishes, so the
+        image must stay public until then. Returns Buffer's post id."""
+        q = """mutation($input: CreatePostInput!) { createPost(input: $input) {
+                 ... on PostActionSuccess { post { id dueAt } }
+                 ... on MutationError { message } } }"""
+        inp = {"channelId": channel_id, "text": text, "schedulingType": "automatic", "mode": "customScheduled",
+               "dueAt": due_at}
+        if image_url:
+            inp["assets"] = [{"image": {"url": image_url}}]
+        res = self._q(q, {"input": inp})["createPost"]
         if not res.get("post"):
             raise BufferError(f"Buffer refused the post: {res.get('message')}")
         return res["post"]["id"]
