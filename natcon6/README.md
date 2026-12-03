@@ -4,15 +4,21 @@ Three posts a day (9:00, 13:00, 18:00 Eastern) until NatCon 6, Washington, DC, J
 speaker's card. GitHub Actions (`natcon6.yml`) runs daily and whenever this folder changes; each run schedules the
 next speakers in Buffer so up to 9 posts are always waiting. Buffer publishes them on time.
 
-## Add speakers
-Add rows to `speakers.csv`, in posting order:
+## Speaker list (`speakers.csv`)
+Only speakers on this list are posted, top to bottom. If no listed speaker is ready, nothing is posted.
 
 | column | |
 |---|---|
-| id | short unique id, e.g. `vance`. Never change it once posted. |
-| name, title | used in the post text and on the card |
-| text | optional: the full post text, overriding the template in `config.json` (`\n` for a new line) |
-| image | optional: a ready-made graphic in `cards/`. Leave empty to render `cards/<id>.png` from `card.html` with `headshots/<id>.jpg` |
+| id | short unique id, e.g. `lee`. Never change it once posted. |
+| name, title, handle | the only parts of the post that change (title and handle may be empty) |
+| image | the speaker's banner in `cards/` (default `<id>.png`). A speaker without a banner keeps their place and is posted once it is added. |
+
+Every post uses the one template in `config.json`:
+`Confirmed speaker for #NatCon6: {name}, {title} @{handle}` / `Washington, DC · January 11–13, 2027` / `Tickets: natcon.org`
+
+## Not to post (`do_not_post.csv`)
+Anyone here (by id or name) is never posted, even if they are on the speaker list, until their row is deleted.
+Currently: Banks, Carr, Knowles, Jim Jordan.
 
 ## Files
 - `config.json`: times, time zone, first/last day, queue size, template, optional link.

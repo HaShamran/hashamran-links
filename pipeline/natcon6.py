@@ -11,8 +11,9 @@ Usage:
     python pipeline/natcon6.py --dry-run    # decide and print, send nothing
     python pipeline/natcon6.py --check      # check the Buffer key, the channel, and every card URL
 
-Inputs in natcon6/: config.json (times, dates, text template), speakers.csv (id,name,title,text,image; `text`
-overrides the template, `image` is a file in natcon6/cards/, default <id>.png). Cards are served by GitHub Pages
+Inputs in natcon6/: config.json (times, dates, text template), speakers.csv (id,name,title,handle,image; a `text` column
+is ignored: every post uses the one template; `image` is a file in natcon6/cards/, default <id>.png) and
+do_not_post.csv (id or name; never posted while listed). Nothing is posted when no listed speaker is ready. Cards are served by GitHub Pages
 at PAGES_URL/natcon6/cards/<file>, which is where Buffer fetches them.
 """
 import argparse
@@ -57,12 +58,31 @@ def card_url(sp):
     return f"{PAGES_URL}/natcon6/cards/{card_file(sp)}"
 
 
+def load_blocked(path=None):
+    """Names and ids in do_not_post.csv, lowercased. A speaker here is never scheduled, even if listed."""
+    try:
+        with open(path or DIR / "do_not_post.csv", encoding="utf-8-sig", newline="") as f:
+            rows = list(csv.DictReader(f))
+    except FileNotFoundError:
+        return set()
+    return {(r.get(k) or "").strip().lower() for r in rows for k in ("id", "name")} - {""}
+
+
+def is_blocked(sp, blocked):
+    return sp["id"].lower() in blocked or sp["name"].lower() in blocked
+
+
 def compose(sp, cfg):
-    text = sp.get("text") or cfg["template"].format(name=sp["name"], title=sp.get("title", ""))
-    text = text.replace("\\n", "\n").strip()
-    if cfg.get("link"):
-        text += "\n\n" + cfg["link"]
-    return text
+    """The one fixed post text (config.json `template`); only the name, title and X handle change."""
+    title = f", {sp['title']}" if sp.get("title") else ""
+    handle = sp.get("handle", "").lstrip("@")
+    text = cfg["template"].format(name=sp["name"], title=title, handle=f" @{handle}" if handle else "")
+    return text.strip()
+
+
+def ready(sp, cfg, blocked):
+    return (not is_blocked(sp, blocked) and (CARDS / card_file(sp)).exists()
+            and tweets.tweet_weight(compose(sp, cfg)) <= tweets.MAX_WEIGHT)
 
 
 def slots(cfg, start_after):
@@ -79,12 +99,13 @@ def slots(cfg, start_after):
         day += dt.timedelta(days=1)
 
 
-def plan(speakers, log, cfg, now):
-    """The (speaker, due time) pairs to schedule now."""
+def plan(speakers, log, cfg, now, blocked=frozenset()):
+    """The (speaker, due time) pairs to schedule now: the next listed speakers that are not on the do-not-post
+    list and have a card, in list order. A speaker without a card yet keeps its place and goes once it has one."""
     done = {e["id"] for e in log}
     taken = {e["due"] for e in log}
     waiting = sum(1 for e in log if parse_iso(e["due"]) > now)
-    todo = [s for s in speakers if s["id"] not in done]
+    todo = [s for s in speakers if s["id"] not in done and ready(s, cfg, blocked)]
     out = []
     room = max(0, cfg["queue_ahead"] - waiting)
     free = (s for s in slots(cfg, now + LEAD) if iso(s) not in taken)
@@ -95,10 +116,11 @@ def plan(speakers, log, cfg, now):
     return out
 
 
-def status(speakers, log, cfg, now):
+def status(speakers, log, cfg, now, blocked=frozenset()):
     """Plain-English warnings (empty when all is well), plus counts for natcon6/status.json."""
     done = {e["id"] for e in log}
-    left = [s for s in speakers if s["id"] not in done]
+    held = [s["name"] for s in speakers if s["id"] not in done and is_blocked(s, blocked)]
+    left = [s for s in speakers if s["id"] not in done and not is_blocked(s, blocked)]
     open_slots = [s for s in slots(cfg, now + LEAD) if iso(s) not in {e["due"] for e in log}]
     waiting = [e for e in log if parse_iso(e["due"]) > now]
     alerts = []
@@ -114,7 +136,7 @@ def status(speakers, log, cfg, now):
             alerts.append(f"The post for {s['name']} ({s['id']}) is longer than 280 characters.")
         if not (CARDS / card_file(s)).exists():
             alerts.append(f"No card for {s['name']}: add natcon6/cards/{card_file(s)}.")
-    return {"checked_at": iso(now), "speakers": len(speakers), "scheduled": len(log), "waiting_in_buffer":
+    return {"checked_at": iso(now), "speakers": len(speakers), "do_not_post": held, "scheduled": len(log), "waiting_in_buffer":
             len(waiting), "left": len(left), "open_slots": len(open_slots), "alerts": alerts}
 
 
@@ -131,18 +153,16 @@ def run(dry_run=False, now=None, buffer=None, is_up=card_is_up):
     now = now or utcnow()
     speakers = load_speakers()
     log = load_json(STATE_FILE, [])
-    todo = plan(speakers, log, cfg, now)
+    blocked = load_blocked()
+    todo = plan(speakers, log, cfg, now, blocked)
     sent, skipped = [], []
     channel = None
     for sp, at in todo:
         text = compose(sp, cfg)
         entry = {"id": sp["id"], "name": sp["name"], "due": iso(at), "text": text, "image": card_url(sp)}
-        if tweets.tweet_weight(text) > tweets.MAX_WEIGHT or not (CARDS / card_file(sp)).exists():
-            skipped.append(sp["id"])
-            break  # keep the order: hold this speaker and everyone after until it's fixed
         if not is_up(sp):
             skipped.append(sp["id"])
-            break
+            continue  # its card isn't on GitHub Pages yet; the next run tries again
         if dry_run:
             print(json.dumps({"would_schedule": entry}, ensure_ascii=False))
             continue
@@ -155,7 +175,7 @@ def run(dry_run=False, now=None, buffer=None, is_up=card_is_up):
         save_json(STATE_FILE, log)  # after every post, so a later failure never causes a repeat
         sent.append(entry)
         print(json.dumps({"scheduled": entry}, ensure_ascii=False))
-    st = status(speakers, log, cfg, now)
+    st = status(speakers, log, cfg, now, blocked)
     if skipped and not st["alerts"]:
         st["alerts"].append(f"The card for {skipped[0]} is not reachable at {PAGES_URL}/natcon6/cards/ yet.")
     if not dry_run:

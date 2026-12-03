@@ -1,31 +1,33 @@
-id,name,title,text,image
-colby,Elbridge Colby,,,colby.jpg
-banks,Sen. Jim Banks,,,banks.jpg
-lee,Sen. Mike Lee,,,lee.jpg
-schmitt,Sen. Eric Schmitt,,,schmitt.jpg
-jordan,Rep. Jim Jordan,,,jordan.jpg
-carr,Hon. Brendan Carr,,,carr.jpg
+id,name,title,handle,image
+lee,Mike Lee,U.S. Senator from Utah,BasedMikeLee,lee.jpg
+deace,Steve Deace,host of The Steve Deace Show,SteveDeaceShow,deace.jpg
+colby,Elbridge Colby,Under Secretary of Defense for Policy,ElbridgeColby,colby.jpg
+doyle,Doyle,,,doyle.jpg
+lonsdale,Lonsdale,,,lonsdale.jpg
+banks,Jim Banks,U.S. Senator from Indiana,,banks.jpg
+schmitt,Eric Schmitt,U.S. Senator from Missouri,Eric_Schmitt,schmitt.jpg
+jordan,Jim Jordan,U.S. Representative from Ohio,,jordan.jpg
+carr,Brendan Carr,Chairman of the FCC,,carr.jpg
 gottfried,Paul Gottfried,,,gottfried.jpg
-bovard,Rachel Bovard,,,bovard.jpg
+bovard,Rachel Bovard,,rachelbovard,bovard.jpg
 burmawi,Danny Burmawi,,,burmawi.jpg
-chamberlain,Will Chamberlain,,,chamberlain.jpg
-cuccinelli,Ken Cuccinelli,,,cuccinelli.jpg
-deace,Steve Deace,,,deace.jpg
+chamberlain,Will Chamberlain,,willchamberlain,chamberlain.jpg
+cuccinelli,Ken Cuccinelli,,KenCuccinelli,cuccinelli.jpg
 demuth,Christopher DeMuth,,,demuth.jpg
-hazony,Yoram Hazony,,,hazony.jpg
+hazony,Yoram Hazony,Chairman of the Edmund Burke Foundation,yhazony,hazony.jpg
 kiely,Fr. Benedict Kiely,,,kiely.jpg
 klingenstein,Tom Klingenstein,,,klingenstein.jpg
 knowles,Michael Knowles,,,knowles.jpg
-mccarthy,Daniel McCarthy,,,mccarthy.jpg
+mccarthy,Daniel McCarthy,Editor of Modern Age,ToryAnarchist,mccarthy.jpg
 milius,Amanda Milius,,,milius.jpg
 miller,Wade Miller,,,miller.jpg
 peterson,Matthew Peterson,,,peterson.jpg
 pinkoski,Nathan Pinkoski,,,pinkoski.jpg
-reno,R.R. Reno,,,reno.jpg
-roberts,Kevin Roberts,,,roberts.jpg
-shubow,Justin Shubow,,,shubow.jpg
-stepman,Inez Stepman,,,stepman.jpg
-waggoner,Kristen Waggoner,,,waggoner.jpg
+reno,R.R. Reno,Editor of First Things,,reno.jpg
+roberts,Kevin Roberts,President of The Heritage Foundation,KevinRobertsTX,roberts.jpg
+shubow,Justin Shubow,President of the National Civic Art Society,JustinShubow,shubow.jpg
+stepman,Inez Stepman,,InezFeltscher,stepman.jpg
+waggoner,Kristen Waggoner,CEO of Alliance Defending Freedom,,waggoner.jpg
 wellisz,Anna Wellisz,,,wellisz.jpg
 yenor,Scott Yenor,,,yenor.jpg
 simms,Luma Simms,,,simms.jpg

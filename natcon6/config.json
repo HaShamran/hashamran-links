@@ -10,5 +10,5 @@
   "last_day": "2027-01-10",
   "queue_ahead": 9,
   "link": "",
-  "template": "Confirmed speaker for #NatCon6: {name}\n\nWashington, DC · January 11–13, 2027\nTickets: natcon.org"
+  "template": "Confirmed speaker for #NatCon6: {name}{title}{handle}\n\nWashington, DC · January 11–13, 2027\nTickets: natcon.org"
 }

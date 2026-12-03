@@ -6,7 +6,7 @@ from common import iso
 
 CFG = {"handle": "NatConTalk", "timezone": "America/New_York", "slots": ["09:00", "13:00", "18:00"],
        "first_day": "2026-12-04", "last_day": "2027-01-10", "queue_ahead": 9, "link": "",
-       "template": "Meet {name}, {title}."}
+       "template": "Confirmed speaker: {name}{title}{handle}"}
 ET = ZoneInfo("America/New_York")
 SP = [{"id": f"s{i}", "name": f"Speaker {i}", "title": "Senator"} for i in range(20)]
 
@@ -21,10 +21,13 @@ def test_slots_are_eastern_and_skip_the_past():
     assert got[-1] == et(10, 18, month=1, year=2027)
 
 
-def test_plan_fills_queue_in_order_and_never_repeats():
+def test_plan_fills_queue_in_order_and_never_repeats(tmp_path, monkeypatch):
+    monkeypatch.setattr(natcon6, "CARDS", tmp_path)
+    for s in SP:
+        (tmp_path / f"{s['id']}.png").write_bytes(b"x")
     first = natcon6.plan(SP, [], CFG, et(3, 12))
     assert [s["id"] for s, _ in first] == [f"s{i}" for i in range(9)]
-    assert first[0][1] == et(4, 9)
+    assert first[0][1] == et(4, 9)  # CFG starts Dec 4
     log = [{"id": s["id"], "due": iso(at)} for s, at in first]
     assert natcon6.plan(SP, log, CFG, et(3, 20)) == []  # queue is full
     nxt = natcon6.plan(SP, log, CFG, et(5, 10))  # 4 posts have gone out since
@@ -38,10 +41,34 @@ def test_status_warns_when_speakers_outnumber_slots():
     assert any("won't be posted" in a for a in st["alerts"])
 
 
-def test_compose_uses_override_and_link():
-    cfg = dict(CFG, link="https://example.org/r")
-    assert natcon6.compose({"name": "A", "title": "B"}, cfg) == "Meet A, B.\n\nhttps://example.org/r"
-    assert natcon6.compose({"name": "A", "title": "B", "text": "Custom\\nline"}, CFG) == "Custom\nline"
+def test_one_fixed_template_only_names_titles_handles_change():
+    assert natcon6.compose({"name": "A", "title": "B", "handle": "@ab"}, CFG) == "Confirmed speaker: A, B @ab"
+    assert natcon6.compose({"name": "A", "title": "", "handle": ""}, CFG) == "Confirmed speaker: A"
+    assert natcon6.compose({"name": "A", "text": "anything else"}, CFG) == "Confirmed speaker: A"
+
+
+def test_do_not_post_list_is_never_scheduled(tmp_path, monkeypatch):
+    monkeypatch.setattr(natcon6, "CARDS", tmp_path)
+    for s in SP:
+        (tmp_path / f"{s['id']}.png").write_bytes(b"x")
+    f = tmp_path / "dnp.csv"
+    f.write_text("id,name,reason\ns0,,hold\n,Speaker 2,hold\n")
+    blocked = natcon6.load_blocked(f)
+    got = [s["id"] for s, _ in natcon6.plan(SP, [], CFG, et(3, 12), blocked)]
+    assert "s0" not in got and "s2" not in got and got[:2] == ["s1", "s3"]
+    assert natcon6.status(SP, [], CFG, et(3, 12), blocked)["do_not_post"] == ["Speaker 0", "Speaker 2"]
+
+
+def test_nothing_posts_when_list_is_empty():
+    assert natcon6.plan([], [], CFG, et(3, 12)) == []
+
+
+def test_speaker_without_card_keeps_place_and_others_go(tmp_path, monkeypatch):
+    monkeypatch.setattr(natcon6, "CARDS", tmp_path)
+    for s in SP[1:]:
+        (tmp_path / f"{s['id']}.png").write_bytes(b"x")
+    got = [s["id"] for s, _ in natcon6.plan(SP, [], CFG, et(3, 12))]
+    assert got[0] == "s1" and "s0" not in got
 
 
 def test_run_dry_does_not_touch_buffer(tmp_path, monkeypatch):
@@ -52,7 +79,7 @@ def test_run_dry_does_not_touch_buffer(tmp_path, monkeypatch):
     (tmp_path / "cards").mkdir()
     import json
     (tmp_path / "config.json").write_text(json.dumps(CFG))
-    (tmp_path / "speakers.csv").write_text("id,name,title,text,image\na,Ann,Judge,,\nb,Bob,Author,,\n")
+    (tmp_path / "speakers.csv").write_text("id,name,title,handle,image\na,Ann,Judge,,\nb,Bob,Author,,\n")
     (tmp_path / "cards" / "a.png").write_bytes(b"x")
     (tmp_path / "cards" / "b.png").write_bytes(b"x")
 
