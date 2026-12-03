@@ -1,6 +1,6 @@
 # NatCon 6 speaker announcements (@NatConTalk)
 
-Three posts a day (9:00, 13:00, 18:00 Eastern) until NatCon 6, Washington, DC, January 11, 2027, each with the
+Three posts a day (9:00, 13:00, 18:00 Eastern) until NatCon 6, Washington, DC, January 11–13, 2027, each with the
 speaker's card. GitHub Actions (`natcon6.yml`) runs daily and whenever this folder changes; each run schedules the
 next speakers in Buffer so up to 9 posts are always waiting. Buffer publishes them on time.
 

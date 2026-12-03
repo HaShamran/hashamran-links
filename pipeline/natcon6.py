@@ -1,5 +1,5 @@
 """NatCon 6 speaker announcements for @NatConTalk: three a day, each with the speaker's card, until the conference
-(Washington, DC, January 11, 2027). Runs daily in GitHub Actions (.github/workflows/natcon6.yml).
+(Washington, DC, January 11–13, 2027). Runs daily in GitHub Actions (.github/workflows/natcon6.yml).
 
 Each run keeps Buffer's queue topped up: it schedules the next speakers, in speakers.csv order, into the next free
 slots (9:00, 13:00, 18:00 Eastern by default) until `queue_ahead` posts are waiting. Buffer's free plan holds 10

@@ -1,10 +1,14 @@
 {
   "handle": "NatConTalk",
   "timezone": "America/New_York",
-  "slots": ["09:00", "13:00", "18:00"],
-  "first_day": "2026-12-04",
+  "slots": [
+    "09:00",
+    "13:00",
+    "18:00"
+  ],
+  "first_day": "2026-12-03",
   "last_day": "2027-01-10",
   "queue_ahead": 9,
   "link": "",
-  "template": "Meet {name}, {title}.\n\n{name} will speak at #NatCon6 in Washington, DC on January 11, 2027."
+  "template": "Confirmed speaker for #NatCon6: {name}\n\nWashington, DC · January 11–13, 2027\nTickets: natcon.org"
 }
