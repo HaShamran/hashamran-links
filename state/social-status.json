@@ -1,10 +1,18 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-12-03#0",
+    "slug": "2026-09-10-joseph-the-exile-of-pater-edmund",
+    "quote": 0,
+    "text": "״נזיר שהושפל בפומבי מודה למבקריו ומבטיח ללמוד מהם.״ ט. ב. ג׳וזף על פרשת האב אדמונד ולדשטיין.\n\nhttps://hashamran.github.io/hashamran-links/2026-09-10-joseph-the-exile-of-pater-edmund.html",
+    "at": "2026-12-03T09:05:21+00:00",
+    "buffer_id": "6b1130d2e4c8a096b45b1fb1"
+  },
   "alerts": [
-    "2026-09-01-harris-the-right-without-roots has waited 2d 4h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-09-01-harris-the-right-without-roots has waited 2d 5h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-09-01-schwarz-badenoch-keeps-her-options-open-in-tory-reshuffle has waited 1d 4h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-09-08-herman-did-america-win-the-war-on-terror has waited 1d 4h to be published: check that dud is on and signed in to Substack (run login.cmd)"
-  ]
+    "2026-09-08-herman-did-america-win-the-war-on-terror has waited 1d 5h to be published: check that dud is on and signed in to Substack (run login.cmd)"
+  ],
+  "substack_unreachable": true
 }
