@@ -1,1 +1,83 @@
-[]
+[
+  {
+    "id": "lee",
+    "name": "Senator Mike Lee",
+    "due": "2026-12-03T14:00:00+00:00",
+    "text": "We are excited to announce: Senator Mike Lee (@SenMikeLee) will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/lee.jpg",
+    "buffer_id": "6b115fee2cb063da83e2a4f1",
+    "scheduled_at": "2026-12-03T12:26:21+00:00"
+  },
+  {
+    "id": "deace",
+    "name": "Steve Deace",
+    "due": "2026-12-03T18:00:00+00:00",
+    "text": "We are excited to announce: Steve Deace (@SteveDeaceShow), host of The Steve Deace Show on BlazeTV, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/deace.jpg",
+    "buffer_id": "6b115fef6d9f9c8fbe0ac711",
+    "scheduled_at": "2026-12-03T12:26:21+00:00"
+  },
+  {
+    "id": "colby",
+    "name": "Elbridge Colby",
+    "due": "2026-12-03T23:00:00+00:00",
+    "text": "We are excited to announce: Elbridge Colby (@ElbridgeColby), Under Secretary of War for Policy, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/colby.jpg",
+    "buffer_id": "6b115fef29e4b8cede481beb",
+    "scheduled_at": "2026-12-03T12:26:21+00:00"
+  },
+  {
+    "id": "schmitt",
+    "name": "Senator Eric Schmitt",
+    "due": "2026-12-04T14:00:00+00:00",
+    "text": "We are excited to announce: Senator Eric Schmitt (@SenEricSchmitt) will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/schmitt.jpg",
+    "buffer_id": "6b115ff02cb063da83e2a57f",
+    "scheduled_at": "2026-12-03T12:26:21+00:00"
+  },
+  {
+    "id": "gottfried",
+    "name": "Paul Gottfried",
+    "due": "2026-12-04T18:00:00+00:00",
+    "text": "We are excited to announce: Paul Gottfried, editor-in-chief of Chronicles, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/gottfried.jpg",
+    "buffer_id": "6b115ff16d9f9c8fbe0ac78e",
+    "scheduled_at": "2026-12-03T12:26:21+00:00"
+  },
+  {
+    "id": "bovard",
+    "name": "Rachel Bovard",
+    "due": "2026-12-04T23:00:00+00:00",
+    "text": "We are excited to announce: Rachel Bovard (@rachelbovard), Vice President of Programs at the Conservative Partnership Institute, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/bovard.jpg",
+    "buffer_id": "6b115ff16d9f9c8fbe0ac802",
+    "scheduled_at": "2026-12-03T12:26:21+00:00"
+  },
+  {
+    "id": "burmawi",
+    "name": "Danny Burmawi",
+    "due": "2026-12-05T14:00:00+00:00",
+    "text": "We are excited to announce: Danny Burmawi, founder of the Ideological Defense Institute, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/burmawi.jpg",
+    "buffer_id": "6b115ff26d9f9c8fbe0ac847",
+    "scheduled_at": "2026-12-03T12:26:21+00:00"
+  },
+  {
+    "id": "chamberlain",
+    "name": "Will Chamberlain",
+    "due": "2026-12-05T18:00:00+00:00",
+    "text": "We are excited to announce: Will Chamberlain (@willchamberlain), Vice President for External Affairs at the Edmund Burke Foundation, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/chamberlain.jpg",
+    "buffer_id": "6b115ff22981d89f6ce7c0ee",
+    "scheduled_at": "2026-12-03T12:26:21+00:00"
+  },
+  {
+    "id": "cuccinelli",
+    "name": "Ken Cuccinelli",
+    "due": "2026-12-05T23:00:00+00:00",
+    "text": "We are excited to announce: Ken Cuccinelli (@KenCuccinelli), Senior Fellow at the Center for Renewing America, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/cuccinelli.jpg",
+    "buffer_id": "6b115ff3a852863982b2fd31",
+    "scheduled_at": "2026-12-03T12:26:21+00:00"
+  }
+]

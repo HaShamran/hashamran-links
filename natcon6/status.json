@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T12:16:30+00:00",
+  "checked_at": "2026-12-03T12:26:21+00:00",
   "speakers": 41,
   "do_not_post": [
     "Senator Jim Banks",
@@ -7,10 +7,10 @@
     "Brendan Carr",
     "Michael Knowles"
   ],
-  "scheduled": 0,
-  "waiting_in_buffer": 0,
-  "left": 37,
-  "open_slots": 117,
+  "scheduled": 9,
+  "waiting_in_buffer": 9,
+  "left": 28,
+  "open_slots": 108,
   "alerts": [
     "No card for John Doyle: add natcon6/cards/doyle.jpg.",
     "No card for Joe Lonsdale: add natcon6/cards/lonsdale.jpg.",
