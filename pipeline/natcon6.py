@@ -214,15 +214,22 @@ def telegram(text, token=None, chat=None):
         return False
     try:
         if not chat:  # no chat id set: use whoever last messaged the bot (Hadar sends it "hi" once)
-            ups = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=60).json().get("result", [])
-            chats = [u["message"]["chat"]["id"] for u in ups if "message" in u]
+            up = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=60).json()
+            if not up.get("ok"):
+                print(f"Telegram getUpdates: {up.get('description')}", file=sys.stderr)
+                return False
+            chats = [u[k]["chat"]["id"] for u in up.get("result", []) for k in ("message", "my_chat_member") if k in u]
             if not chats:
+                print("Telegram: nobody has messaged the bot yet (send it 'hi')", file=sys.stderr)
                 return False
             chat = chats[-1]
         r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
                           data={"chat_id": chat, "text": text}, timeout=60)
+        if not r.ok:
+            print(f"Telegram sendMessage: {r.status_code} {r.text[:200]}", file=sys.stderr)
         return r.ok
-    except requests.RequestException:
+    except (requests.RequestException, ValueError) as e:
+        print(f"Telegram: {type(e).__name__}", file=sys.stderr)
         return False
 
 
