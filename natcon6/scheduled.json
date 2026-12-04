@@ -6,7 +6,9 @@
     "text": "We are excited to announce: Senator Mike Lee (@SenMikeLee) will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/lee.jpg",
     "buffer_id": "6b115fee2cb063da83e2a4f1",
-    "scheduled_at": "2026-12-03T12:26:21+00:00"
+    "scheduled_at": "2026-12-03T12:26:21+00:00",
+    "reported": "sent",
+    "live_at": "2026-12-03T14:00:34.949Z"
   },
   {
     "id": "deace",
@@ -15,7 +17,9 @@
     "text": "We are excited to announce: Steve Deace (@SteveDeaceShow), host of The Steve Deace Show on BlazeTV, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/deace.jpg",
     "buffer_id": "6b115fef6d9f9c8fbe0ac711",
-    "scheduled_at": "2026-12-03T12:26:21+00:00"
+    "scheduled_at": "2026-12-03T12:26:21+00:00",
+    "reported": "sent",
+    "live_at": "2026-12-03T18:01:55.107Z"
   },
   {
     "id": "colby",
@@ -24,7 +28,9 @@
     "text": "We are excited to announce: Elbridge Colby (@ElbridgeColby), Under Secretary of War for Policy, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/colby.jpg",
     "buffer_id": "6b115fef29e4b8cede481beb",
-    "scheduled_at": "2026-12-03T12:26:21+00:00"
+    "scheduled_at": "2026-12-03T12:26:21+00:00",
+    "reported": "sent",
+    "live_at": "2026-12-03T23:01:17.706Z"
   },
   {
     "id": "schmitt",
@@ -79,5 +85,32 @@
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/cuccinelli.jpg",
     "buffer_id": "6b115ff3a852863982b2fd31",
     "scheduled_at": "2026-12-03T12:26:21+00:00"
+  },
+  {
+    "id": "milius",
+    "name": "Amanda Milius",
+    "due": "2026-12-06T14:00:00+00:00",
+    "text": "We are excited to announce: Amanda Milius (@AmandaMilius) will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/milius.jpg",
+    "buffer_id": "6b127b4abfab66921bd9a79b",
+    "scheduled_at": "2026-12-04T08:35:21+00:00"
+  },
+  {
+    "id": "roberts",
+    "name": "Kevin Roberts",
+    "due": "2026-12-06T18:00:00+00:00",
+    "text": "We are excited to announce: Kevin Roberts (@KevinRobertsTX), President of The Heritage Foundation, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/roberts.jpg",
+    "buffer_id": "6b127b4bd629580522a04910",
+    "scheduled_at": "2026-12-04T08:35:21+00:00"
+  },
+  {
+    "id": "stepman",
+    "name": "Inez Stepman",
+    "due": "2026-12-06T23:00:00+00:00",
+    "text": "We are excited to announce: Inez Stepman (@InezFeltscher), senior policy and legal analyst at Independent Women's Forum, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/stepman.jpg",
+    "buffer_id": "6b127b4bbfab66921bd9a857",
+    "scheduled_at": "2026-12-04T08:35:21+00:00"
   }
 ]
