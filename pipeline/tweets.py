@@ -108,6 +108,15 @@ class Buffer:
             raise BufferError(f"Buffer refused the post: {res.get('message')}")
         return res["post"]["id"]
 
+    def delete_post(self, post_id):
+        """Deletes a scheduled post so it never goes out. Raises BufferError if Buffer refuses."""
+        q = """mutation($input: DeletePostInput!) { deletePost(input: $input) {
+                 __typename ... on MutationError { message } } }"""
+        res = self._q(q, {"input": {"id": post_id}})["deletePost"]
+        if res.get("message"):
+            raise BufferError(f"Buffer refused to delete {post_id}: {res['message']}")
+        return True
+
     def post_status(self, post_id):
         """{status, sentAt, externalLink, error} for one post. status is scheduled, sending, sent or error."""
         q = """query($id: PostId!) { post(input: {id: $id}) { id status sentAt externalLink error { message } } }"""

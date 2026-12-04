@@ -21,6 +21,7 @@ import csv
 import datetime as dt
 import json
 import os
+import re
 import sys
 from zoneinfo import ZoneInfo
 
@@ -69,8 +70,21 @@ def load_blocked(path=None):
     return {(r.get(k) or "").strip().lower() for r in rows for k in ("id", "name")} - {""}
 
 
+# Hadar, 2026-12-04: never post a sitting senator or member of Congress unless Hadar approved that person
+# (approved column in speakers.csv set to "yes").
+OFFICIAL = re.compile(r"\b(senator|sen\.|rep\.|representative|congressman|congresswoman|member of congress)", re.I)
+
+
+def is_official(sp):
+    return bool(OFFICIAL.search(f"{sp.get('name', '')} {sp.get('title', '')}"))
+
+
+def needs_approval(sp):
+    return is_official(sp) and sp.get("approved", "").strip().lower() != "yes"
+
+
 def is_blocked(sp, blocked):
-    return sp["id"].lower() in blocked or sp["name"].lower() in blocked
+    return sp["id"].lower() in blocked or sp["name"].lower() in blocked or needs_approval(sp)
 
 
 def compose(sp, cfg):
@@ -137,7 +151,9 @@ def status(speakers, log, cfg, now, blocked=frozenset()):
             alerts.append(f"The post for {s['name']} ({s['id']}) is longer than 280 characters.")
         if not (CARDS / card_file(s)).exists():
             alerts.append(f"No card for {s['name']}: add natcon6/cards/{card_file(s)}.")
-    return {"checked_at": iso(now), "speakers": len(speakers), "do_not_post": held, "scheduled": len(log), "waiting_in_buffer":
+    held_officials = [s["name"] for s in speakers if s["id"] not in done and needs_approval(s)]
+    return {"checked_at": iso(now), "speakers": len(speakers), "do_not_post": held,
+            "held_until_hadar_approves": held_officials, "scheduled": len(log), "waiting_in_buffer":
             len(waiting), "left": len(left), "open_slots": len(open_slots), "alerts": alerts}
 
 
@@ -155,6 +171,23 @@ def run(dry_run=False, now=None, buffer=None, is_up=card_is_up):
     speakers = load_speakers()
     log = load_json(STATE_FILE, [])
     blocked = load_blocked()
+    by_id = {s["id"]: s for s in speakers}
+    cancelled, cancel_failed = [], []
+    for e in list(log):  # a speaker put on hold after being queued: take the post back out of Buffer
+        sp = by_id.get(e["id"], {"id": e["id"], "name": e.get("name", "")})
+        if parse_iso(e["due"]) > now + dt.timedelta(minutes=2) and e.get("buffer_id") and is_blocked(sp, blocked):
+            if dry_run:
+                print(json.dumps({"would_cancel": e["id"]}))
+                continue
+            try:
+                buffer = buffer or tweets.Buffer()
+                buffer.delete_post(e["buffer_id"])
+                log.remove(e)
+                save_json(STATE_FILE, log)
+                cancelled.append(e["name"])
+                print(json.dumps({"cancelled": e["id"]}))
+            except tweets.BufferError as err:
+                cancel_failed.append(f"{e['name']} ({err})")
     todo = plan(speakers, log, cfg, now, blocked)
     sent, skipped = [], []
     channel = None
@@ -177,6 +210,11 @@ def run(dry_run=False, now=None, buffer=None, is_up=card_is_up):
         sent.append(entry)
         print(json.dumps({"scheduled": entry}, ensure_ascii=False))
     st = status(speakers, log, cfg, now, blocked)
+    st["cancelled_in_buffer"] = cancelled
+    for c in cancel_failed:
+        st["alerts"].insert(0, f"Could not remove the queued post for {c} from Buffer. Delete it in Buffer by hand.")
+    if cancelled:
+        alert("NatCon 6 poster removed queued posts for: " + ", ".join(cancelled))
     if skipped and not st["alerts"]:
         st["alerts"].append(f"The card for {skipped[0]} is not reachable at {PAGES_URL}/natcon6/cards/ yet.")
     if not dry_run and any(not e.get("reported") and parse_iso(e["due"]) <= now for e in log):
