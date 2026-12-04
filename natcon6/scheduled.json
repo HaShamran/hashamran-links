@@ -112,5 +112,23 @@
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/stepman.jpg",
     "buffer_id": "6b127b4bbfab66921bd9a857",
     "scheduled_at": "2026-12-04T08:35:21+00:00"
+  },
+  {
+    "id": "peterson",
+    "name": "Matthew Peterson",
+    "due": "2026-12-07T14:00:00+00:00",
+    "text": "We are excited to announce: Matthew Peterson (@docMJP), Editor-in-Chief of Blaze Media, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/peterson.jpg",
+    "buffer_id": "6b1318a58375ebce2d79c9aa",
+    "scheduled_at": "2026-12-04T19:46:44+00:00"
+  },
+  {
+    "id": "klingenstein",
+    "name": "Tom Klingenstein",
+    "due": "2026-12-07T18:00:00+00:00",
+    "text": "We are excited to announce: Tom Klingenstein (@TomKlingenstein), Chairman of the Claremont Institute, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/klingenstein.jpg",
+    "buffer_id": "6b1318a6eeb274c85c025570",
+    "scheduled_at": "2026-12-04T19:46:44+00:00"
   }
 ]
