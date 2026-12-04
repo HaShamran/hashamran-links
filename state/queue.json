@@ -777,5 +777,28 @@
     "status": "paywalled",
     "source": "backfill",
     "note": "2026-12-03: Foreign Affairs paywall, only the opening is public"
+  },
+  {
+    "url": "https://providencemag.com/2026/08/chinese-grand-strategy-cannot-be-understood-apart-from-communism",
+    "title": "Chinese Grand Strategy Cannot be Understood Apart From Communism",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-08-26-patterson-chinese-grand-strategy-cannot-be-understood-apart-from-communism/post.json"
+  },
+  {
+    "url": "https://americanmind.org/salvo/the-40-trillion-hole",
+    "title": "The $40 Trillion Hole",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-08-24-eastman-the-40-trillion-hole/post.json"
+  },
+  {
+    "url": "https://americanmind.org/salvo/the-meritocracy-machine",
+    "title": "The Meritocracy Machine",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "queued",
+    "source": "backfill"
   }
 ]

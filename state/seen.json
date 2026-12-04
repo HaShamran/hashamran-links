@@ -242,17 +242,20 @@
   "https://providencemag.com/2026/08/chinese-grand-strategy-cannot-be-understood-apart-from-communism": {
     "title": "Chinese Grand Strategy Cannot be Understood Apart From Communism",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-04T03:43:52+00:00"
   },
   "https://americanmind.org/salvo/the-40-trillion-hole": {
     "title": "The $40 Trillion Hole",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-04T03:43:52+00:00"
   },
   "https://americanmind.org/salvo/the-meritocracy-machine": {
     "title": "The Meritocracy Machine",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-04T03:43:52+00:00"
   },
   "https://firstthings.com/the-douthat-decade": {
     "title": "The Douthat Decade",

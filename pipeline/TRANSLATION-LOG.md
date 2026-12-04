@@ -866,3 +866,29 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   ≠ ״עשה את״ → ״הקים את״. Bushire and Bushehr are one Hebrew spelling, so no "(today Bushehr)".
 - qc style warnings left on purpose: the essay is past-tense history (past negation is ״לא״, so ״אין/אינו״ stays low),
   and the author's own academic sentences are even; the reviewer's merges were applied where they fit.
+
+### 2026-12-04 · 2026-08-26-patterson-chinese-grand-strategy-cannot-be-understood-apart-from-communism
+- Eric Patterson (the page byline; the page metadata named the site's web editor), about 1,500 words. Bold run-in
+  headings became ####; the bio is the page's own.
+- Pass 2 (2 major, 18 minor): the first title, ״…אינה מובנת בלי הקומוניזם״, reads as "is incomprehensible" or as China
+  "without communism" → ״אי אפשר להבין את האסטרטגיה של סין בלי הקומוניזם״. "how they radically diverge from" ≠
+  ״במידה שבה הם רחוקים״ (drops "radically" and hedges a flat claim). "benign" ≠ ״נוח״. "militantly atheistic" is one
+  idea (militant atheism), not ״האתאיסטית והמיליטנטית״. "intelligentized warfare" (PRC term for AI-enabled war) ≠
+  ״אינטליגנטית״ (clever). "at home and abroad" ≠ ״בבית ובחוץ״ (calque) → ״בפנים ובחוץ״. "iron fist" = ״יד הברזל״.
+  ״צבא עם שמציית״ reads as צבא עִם; ״מי ש־״ is for people, not an ideology. Keep a Hebrew prefix inside the italics
+  (*ונשלטת*, not ו*נשלטת*).
+- Fix-checks caught a cognate-object calque (״שגויות שגיאה חמורה״ → ״הן טעות חמורה״) and a run-on list of future
+  verbs after ״כך ש״ (each item now its own ש־ clause).
+
+### 2026-12-04 · 2026-08-24-eastman-the-40-trillion-hole
+- John C. Eastman (The American Mind), about 1,860 words. Teaser line, H1, disclaimer and related images dropped; the
+  CBO debt chart (1790–2030) is kept with a Hebrew caption. Bio and photo are the page's own.
+- Pass 2 (9 major, 20 minor): a title with ״ששכחנו״ makes the Israeli reader the "we" whose constitution it is →
+  ״והחוקה שנשכחה״. "project" ≠ ״מפעל״ (reads as factory, also in pull quotes) → ״מיזם״ throughout. "across the
+  country" in a US essay ≠ ״ברחבי המדינה״ (reads as the state; in one sentence it reversed the argument) → ״בכל רחבי
+  ארצות הברית״. "treated that limitation with extraordinary deference" means the Court deferred to Congress, not that it
+  respected the limit. Revolutionary War = ״מלחמת העצמאות האמריקנית״. "paid it down" ≠ ״פרעו״ (paid off). A vetoed bill
+  is a ״הצעת חוק״ (and the verb after it turns feminine). Social Security = ״הביטוח הלאומי האמריקני״; Administrative
+  Procedure Act ≠ ״חוק סדרי המינהל״ (sounds Israeli). ״להלאים״ means nationalizing property. Claremont = ״קלרמונט״.
+  A subtitle should not repeat the title's figure. Quote attributions must say what "it" is.
+- Fix-checks: ״מאז ומתמיד״ overstates "traditionally"; ״הממשלים שבאו אחריו״ had no clear antecedent.

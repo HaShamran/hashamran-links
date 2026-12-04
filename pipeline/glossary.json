@@ -1767,5 +1767,47 @@
   "he": "ממשלת הודו",
   "avoid": [],
   "note": "Chattopadhyay 2026-12-03"
+ },
+ {
+  "en": "Xi Jinping Thought",
+  "he": "מחשבת שי ג׳ינפינג",
+  "avoid": [],
+  "note": "Patterson 2026-12-04"
+ },
+ {
+  "en": "chauvinistic nationalism",
+  "he": "לאומיות שוביניסטית",
+  "avoid": [
+   "לאומנות"
+  ],
+  "note": "Patterson 2026-12-04: never לאומנות (house rule)"
+ },
+ {
+  "en": "Spending Clause",
+  "he": "סעיף ההוצאה",
+  "avoid": [],
+  "note": "Eastman 2026-12-04"
+ },
+ {
+  "en": "general Welfare (Constitution)",
+  "he": "הרווחה הכללית",
+  "avoid": [],
+  "note": "Eastman 2026-12-04: keep the echo in later sentences (״הרווחה שהם מביאים מקומית ולא כללית״)"
+ },
+ {
+  "en": "Administrative Procedure Act",
+  "he": "החוק הפדרלי בדבר ההליך המינהלי (APA)",
+  "avoid": [
+   "חוק סדרי המינהל"
+  ],
+  "note": "Eastman 2026-12-04: חוק סדרי המינהל sounds like the Israeli law"
+ },
+ {
+  "en": "project (public works)",
+  "he": "מיזם",
+  "avoid": [
+   "מפעל"
+  ],
+  "note": "Eastman 2026-12-04: מפעל out of context reads as factory"
  }
 ]
