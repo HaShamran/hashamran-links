@@ -798,7 +798,50 @@
     "url": "https://americanmind.org/salvo/the-meritocracy-machine",
     "title": "The Meritocracy Machine",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "queued",
-    "source": "backfill"
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-08-21-greene-the-meritocracy-machine/post.json"
+  },
+  {
+    "url": "https://mattgoodwin.org/p/why-spain-moved-right",
+    "title": "Why Spain Moved Right",
+    "author": "Matt Goodwin",
+    "publication": "Matt Goodwin",
+    "date": "“Why Spain Moved Right” Matt Goodwin , November 30, 2026",
+    "context": "Matt Goodwin, “Why Spain Moved Right” Matt Goodwin , November 30, 2026",
+    "first_seen": "2026-12-05T03:44:04+00:00",
+    "status": "paywalled",
+    "note": "2026-12-05: paid-subscribers-only Substack post (audience only_paid; free preview ends mid-essay). No bypass."
+  },
+  {
+    "url": "https://nationalconservatism.org/wp-content/uploads/2026/12/Rubio-and-the-NeverVance-coalition-_-The-Spectator.pdf",
+    "title": "Rubio and the NeverVance coalition",
+    "author": "Daniel McCarthy",
+    "publication": "The Spectator",
+    "date": "November 30, 2026",
+    "context": "Daniel McCarthy, “Rubio and the NeverVance coalition” The Spectator , November 30, 2026",
+    "first_seen": "2026-12-05T03:44:04+00:00",
+    "status": "translated",
+    "post": "posts/2026-11-30-mccarthy-rubio-and-the-nevervance-coalition/post.json"
+  },
+  {
+    "url": "https://nationalconservatism.org/wp-content/uploads/2026/12/How-Foreign-Adversaries-Use-Tucker-Carlson-to-Advance-Their-Agendas.pdf",
+    "title": "How Foreign Adversaries Use Tucker Carlson to Advance Their Agendas",
+    "author": "Eli Lake",
+    "publication": "The Free Press",
+    "date": "December 3, 2026",
+    "context": "Eli Lake, “How Foreign Adversaries Use Tucker Carlson to Advance Their Agendas” The Free Press , December 3, 2026",
+    "first_seen": "2026-12-05T03:44:04+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://mag.commonplace.org/p/vocational-education-for-all",
+    "title": "Vocational Education for All",
+    "author": "Chris Griswold",
+    "publication": "Common Place",
+    "date": "November 27. 2026",
+    "context": "Chris Griswold, “Vocational Education for All” Common Place , November 27. 2026",
+    "first_seen": "2026-12-05T03:44:04+00:00",
+    "status": "queued"
   }
 ]

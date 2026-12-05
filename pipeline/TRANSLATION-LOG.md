@@ -892,3 +892,29 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   Procedure Act ≠ ״חוק סדרי המינהל״ (sounds Israeli). ״להלאים״ means nationalizing property. Claremont = ״קלרמונט״.
   A subtitle should not repeat the title's figure. Quote attributions must say what "it" is.
 - Fix-checks: ״מאז ומתמיד״ overstates "traditionally"; ״הממשלים שבאו אחריו״ had no clear antecedent.
+
+### 2026-12-05 · 2026-11-30-mccarthy-rubio-and-the-nevervance-coalition
+- Daniel McCarthy (The Spectator, via a NatCon PDF), about 1,000 words. Site chrome, a pull quote and a sidebar of
+  other articles that the PDF had dropped into the middle of P9 were removed; no lead image (brand cover).
+- NeverTrump / NeverVance = ״רק לא טראמפ / רק לא ואנס״: it keeps the parallel and an Israeli reader hears ״רק לא
+  ביבי״. Title ״רוביו ומחנה ״רק לא ואנס״״.
+- Pass 2 (17 minor, 0 major): "another election in which war weighed heavily" ≠ ״המלחמה העיבה על הכול״ (overstated,
+  and the definite ״המלחמה״ read as the Iran war). "enormously unpopular" ≠ ״שאינה פופולרית בעליל״. "turns on" ≠
+  ״יפנה עורף״ (softer). "Frankenstein-like fusion" = ״מיזוג״, which keeps the link to fusionists; fusionists and
+  uniparty need a short gloss. Secretary of State takes its US-POLITICS.md first-use gloss. A comparative adjective
+  for a person (״קלינטון, ההתערבותית יותר״) → a clause. Names: ״ג׳יי. די. ואנס״ (glossary), ״ג׳ורג׳ ווקר בוש״.
+- Fix-check: ״ולו הפסיד גם״ is archaic and ambiguous → ״ולאובמה הפסיד גם״.
+
+### 2026-12-05 · 2026-08-21-greene-the-meritocracy-machine
+- Russ Greene (The American Mind), about 2,500 words. Teaser line, H1, disclaimer, publisher blurb and related images
+  dropped; the standfirst became the subtitle source; bold run-in headings became ####. Bio and photo from the page.
+- Key terms kept fixed: meritocracy ״מריטוקרטיה״, merit ״מעלה״ (also in quotations: Kett's "essential merit" and
+  Hayek's "merit", so the echo of ״אנשי המעלה״ holds), desert ״הגמול הראוי״, prudence ״התבונה המעשית״, natural
+  aptitude ״כישרון טבעי״ (one spelling throughout).
+- Pass 2 (1 major, 27 minor): a subtitle that says only ״הימין״ reads as the Israeli right → ״הימין האמריקני״. Adams's
+  "I would trust one as soon as the other with unlimited Power" means he trusts neither; ״הייתי מפקיד כוח... בידי
+  האחד באותה מידה״ says he would hand power to both. "laborer theory of value" needs ״ולא של העבודה״ for the pun to
+  land. "does little" ≠ ״אין בו כדי״ and "nor can there be" ≠ ״אין״ (both stronger). "bright spots" ≠ ״נקודות
+  שהאירו״ → ״נקודות האור״. ״מחברת פלנטיר״ reads as "author of Palantir" → ״איש חברת פלנטיר״. Hebrew Wikipedia:
+  ת״ס אליוט, ורגיליוס, *אינאיס*. Progressivism = ״פרוגרסיביזם״; the administrative state = ״המדינה המנהלית״.
+- Title: ״מכונת המריטוקרטיה״ was accurate but said nothing of the argument → ״מה רע במריטוקרטיה?״.

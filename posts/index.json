@@ -48,6 +48,14 @@
     "substack_draft_id": null
   },
   {
+    "slug": "2026-08-21-greene-the-meritocracy-machine",
+    "title_he": "מה רע במריטוקרטיה?",
+    "status": "ready",
+    "ready_at": "2026-12-05T04:00:22+00:00",
+    "substack_slug": "greene-the-meritocracy-machine",
+    "substack_draft_id": null
+  },
+  {
     "slug": "2026-08-24-eastman-the-40-trillion-hole",
     "title_he": "חוב של 40 טריליון דולר והחוקה שנשכחה",
     "status": "ready",
@@ -437,6 +445,14 @@
     "status": "ready",
     "ready_at": "2026-12-03T04:02:17+00:00",
     "substack_slug": "kahloon-donald-trump-foreign-policy-intellectual",
+    "substack_draft_id": null
+  },
+  {
+    "slug": "2026-11-30-mccarthy-rubio-and-the-nevervance-coalition",
+    "title_he": "רוביו ומחנה ״רק לא ואנס״",
+    "status": "ready",
+    "ready_at": "2026-12-05T03:55:47+00:00",
+    "substack_slug": "mccarthy-rubio-and-the-nevervance-coalition",
     "substack_draft_id": null
   }
 ]
