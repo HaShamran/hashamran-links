@@ -166,5 +166,23 @@
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/wellisz.jpg",
     "buffer_id": "6b14dc7a917a597feb860eb1",
     "scheduled_at": "2026-12-06T03:54:34+00:00"
+  },
+  {
+    "id": "shubow",
+    "name": "Justin Shubow",
+    "due": "2026-12-09T14:00:00+00:00",
+    "text": "We are excited to announce: Justin Shubow (@JustinShubow), President of the National Civic Art Society, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/shubow.jpg",
+    "buffer_id": "6b15b5fa1c3199c0f2c5e485",
+    "scheduled_at": "2026-12-06T19:22:33+00:00"
+  },
+  {
+    "id": "yenor",
+    "name": "Scott Yenor",
+    "due": "2026-12-09T18:00:00+00:00",
+    "text": "We are excited to announce: Scott Yenor (@scottyenor) will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/yenor.jpg",
+    "buffer_id": "6b15b5fad2f760b7339a937f",
+    "scheduled_at": "2026-12-06T19:22:33+00:00"
   }
 ]
