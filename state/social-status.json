@@ -1,9 +1,16 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-12-06#2",
+    "slug": "2026-08-24-eastman-the-40-trillion-hole",
+    "quote": 1,
+    "text": "״אולי זה מיזם נפלא. אבל מדוע צריכים שרברב באלבמה, חוואי בוויומינג או מלצרית בפלורידה ללוות כסף דרך משרד האוצר כדי לבנות אותו?״ ג׳ון איסטמן על שביל האופניים באלבקרקי.\n\nhttps://hashamran.github.io/hashamran-links/2026-08-24-eastman-the-40-trillion-hole.html",
+    "at": "2026-12-06T19:05:20+00:00",
+    "buffer_id": "6b15b1f1d2f760b7339853c1"
+  },
   "alerts": [
-    "2026-08-21-greene-the-meritocracy-machine has waited 1d 14h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-21-greene-the-meritocracy-machine has waited 1d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-11-30-mccarthy-rubio-and-the-nevervance-coalition has waited 1d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)"
   ],
   "substack_unreachable": true
