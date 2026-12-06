@@ -1,14 +1,7 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": {
-    "slot": "2026-12-06#1",
-    "slug": "2026-08-24-eastman-the-40-trillion-hole",
-    "quote": 0,
-    "text": "״[...] הממשל הפדרלי מוציא סכומי עתק על דברים שהחוקה מעולם לא הסמיכה אותו לממן.״ ג׳ון איסטמן על החוב האמריקני.\n\nhttps://hashamran.github.io/hashamran-links/2026-08-24-eastman-the-40-trillion-hole.html",
-    "at": "2026-12-06T14:05:22+00:00",
-    "buffer_id": "6b156ba38f3fff7d72fc748e"
-  },
+  "tweet": null,
   "alerts": [
     "2026-08-21-greene-the-meritocracy-machine has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-11-30-mccarthy-rubio-and-the-nevervance-coalition has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)"
