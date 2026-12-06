@@ -260,7 +260,8 @@
   "https://firstthings.com/the-douthat-decade": {
     "title": "The Douthat Decade",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-06T03:43:37+00:00"
   },
   "https://nypost.com/2026/08/15/opinion/how-frances-far-left-radicals-infiltrated-american-schools": {
     "title": "How the Far-Left French Radicals of the 1960s Destroyed Their Nation and Infiltrated American Politics and Schools",

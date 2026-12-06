@@ -440,6 +440,14 @@
     "substack_draft_id": null
   },
   {
+    "slug": "2026-11-27-griswold-vocational-education-for-all",
+    "title_he": "חינוך מקצועי לכולם",
+    "status": "ready",
+    "ready_at": "2026-12-06T03:56:39+00:00",
+    "substack_slug": "griswold-vocational-education-for-all",
+    "substack_draft_id": null
+  },
+  {
     "slug": "2026-11-29-kahloon-donald-trump-foreign-policy-intellectual",
     "title_he": "טראמפ, הוגה של מדיניות חוץ",
     "status": "ready",
@@ -453,6 +461,14 @@
     "status": "ready",
     "ready_at": "2026-12-05T03:55:47+00:00",
     "substack_slug": "mccarthy-rubio-and-the-nevervance-coalition",
+    "substack_draft_id": null
+  },
+  {
+    "slug": "2026-12-03-lake-how-foreign-adversaries-use-tucker-carlson",
+    "title_he": "כך משתמשות יריבות אמריקה בטאקר קרלסון",
+    "status": "ready",
+    "ready_at": "2026-12-06T03:54:16+00:00",
+    "substack_slug": "lake-how-foreign-adversaries-use-tucker-carlson",
     "substack_draft_id": null
   }
 ]

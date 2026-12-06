@@ -1805,10 +1805,8 @@
  {
   "en": "project (public works)",
   "he": "מיזם",
-  "avoid": [
-   "מפעל"
-  ],
-  "note": "Eastman 2026-12-04: מפעל out of context reads as factory"
+  "avoid": [],
+  "note": "Eastman 2026-12-04: מפעל out of context reads as factory. No avoid-list: qc then blocked factory itself (Griswold 2026-12-05); write ״בית חרושת״ for factory where it could be confused."
  },
  {
   "en": "meritocracy",
@@ -1845,5 +1843,37 @@
   "he": "״המפלגה האחת״",
   "avoid": [],
   "note": "McCarthy 2026-12-05: gloss on first use"
+ },
+ {
+  "en": "vocational education / CTE",
+  "he": "חינוך מקצועי / חינוך מקצועי וטכנולוגי (CTE)",
+  "avoid": [],
+  "note": "Griswold 2026-12-06"
+ },
+ {
+  "en": "high school diploma / degree (US)",
+  "he": "תעודת סיום תיכון / השכלה תיכונית",
+  "avoid": [
+   "תעודת בגרות"
+  ],
+  "note": "Griswold 2026-12-06: בגרות is the Israeli matriculation exam"
+ },
+ {
+  "en": "agency (sense of being able to act)",
+  "he": "יכולת פעולה",
+  "avoid": [],
+  "note": "Griswold 2026-12-06"
+ },
+ {
+  "en": "audience capture",
+  "he": "לכידת קהל",
+  "avoid": [],
+  "note": "Lake 2026-12-06: Hebrew Wikipedia"
+ },
+ {
+  "en": "National Security Council (US)",
+  "he": "המועצה לביטחון לאומי של ארצות הברית",
+  "avoid": [],
+  "note": "Lake 2026-12-06: full form at first mention; Israel has a body of the same name"
  }
 ]

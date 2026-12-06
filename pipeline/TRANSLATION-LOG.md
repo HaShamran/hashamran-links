@@ -918,3 +918,26 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   שהאירו״ → ״נקודות האור״. ״מחברת פלנטיר״ reads as "author of Palantir" → ״איש חברת פלנטיר״. Hebrew Wikipedia:
   ת״ס אליוט, ורגיליוס, *אינאיס*. Progressivism = ״פרוגרסיביזם״; the administrative state = ״המדינה המנהלית״.
 - Title: ״מכונת המריטוקרטיה״ was accurate but said nothing of the argument → ״מה רע במריטוקרטיה?״.
+
+### 2026-12-06 · 2026-12-03-lake-how-foreign-adversaries-use-tucker-carlson
+- Eli Lake (The Free Press, via a NatCon PDF), about 1,600 words. Page chrome, a gift-subscription ad, a tips box, tags,
+  reader comments and the sidebar dropped; PDF line breaks joined. No lead image (brand cover). Bio from the page.
+- Pass 2 (3 major, 22 minor): "Carlson accounted for 22.1 percent of the foreign amplification" ≠ ״היה קרלסון אחראי
+  ל־...״ (reads as if he did the amplifying) → ״היו תכניו של קרלסון...״. ״מגבירות את עבודתו״ reads as "increase his
+  workload" (it was also a pull quote) → ״מגבירות את תפוצת עבודתו״. At first mention the NSC is ״המועצה לביטחון
+  לאומי של ארצות הברית״ (Israel has a body by that name). "picked up the story" ≠ ״אספו״ → ״הרימו״. "has not been
+  charged" = ״לא הוגש כתב אישום״, not ״לא הואשם״. "correlates" ≠ ״משפיע על״. "Estimates can vary" ≠ ״עשויות
+  להשתנות״. "parroting" ≠ ״שינון״. "audience capture" = ״לכידת קהל״. Megyn Kelly = ״מגין קלי״ (Hebrew Wikipedia).
+- lookup.py maps Benny Johnson to ״בן ג׳ונסון״ (another person); kept ״בני ג׳ונסון״.
+
+### 2026-12-06 · 2026-11-27-griswold-vocational-education-for-all
+- Chris Griswold (Common Place, first published at American Compass), about 4,300 words with six long block
+  quotations kept in italics. The editor's note and reader comments were dropped. Lead image kept; the bio is the page's own.
+- Pass 2 (7 major, 22 minor): "So what if a student becomes a carpenter" is dismissive; ״ומה אם...״ is a worried "what if"
+  → ״ומה בכך ש...״ (it was also a pull quote). "high school degree" ≠ ״תעודת בגרות״ (the Israeli matriculation
+  certificate) → ״השכלה תיכונית״. "mental agency" ≠ ״היכולת השכלית״ → ״יכולת הפעולה השכלית״ (agency = ״יכולת
+  פעולה״ throughout). A subtitle pronoun (״מעמדו״) attached itself to the wrong noun. ״לבנים״ in "Institute for Boys
+  and Men" reads as "for whites" → ״לנערים ולגברים״. Cicero's "mother of all the others" ≠ ״אלא אם כולן״ (reads as
+  "unless"). "trade associations" ≠ ״איגודים מקצועיים״ (unions) → ״התאחדויות מקצועיות״. Department of Labor needs
+  ״האמריקני״. "We should indeed want" ≠ ״היינו צריכים לרצות״ (should have wanted).
+- Glossary: the 4 Dec avoid-rule on ״מפעל״ also blocked "factory"; it is now a note only.

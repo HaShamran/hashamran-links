@@ -832,7 +832,8 @@
     "date": "December 3, 2026",
     "context": "Eli Lake, “How Foreign Adversaries Use Tucker Carlson to Advance Their Agendas” The Free Press , December 3, 2026",
     "first_seen": "2026-12-05T03:44:04+00:00",
-    "status": "queued"
+    "status": "translated",
+    "post": "posts/2026-12-03-lake-how-foreign-adversaries-use-tucker-carlson/post.json"
   },
   {
     "url": "https://mag.commonplace.org/p/vocational-education-for-all",
@@ -842,6 +843,14 @@
     "date": "November 27. 2026",
     "context": "Chris Griswold, “Vocational Education for All” Common Place , November 27. 2026",
     "first_seen": "2026-12-05T03:44:04+00:00",
-    "status": "queued"
+    "status": "translated",
+    "post": "posts/2026-11-27-griswold-vocational-education-for-all/post.json"
+  },
+  {
+    "url": "https://firstthings.com/the-douthat-decade",
+    "title": "The Douthat Decade",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "queued",
+    "source": "backfill"
   }
 ]
