@@ -40,3 +40,9 @@ channel whose secrets are set:
   `TELEGRAM_CHAT_ID` is optional; without it alerts go to the last chat that messaged the bot.
 - WhatsApp via CallMeBot (free, but its bot was full in Dec 2026): `WHATSAPP_PHONE` and `CALLMEBOT_APIKEY`.
 Without any of them, posting works and alerts are skipped.
+
+## Senators and members of Congress
+Hadar (2026-12-04): never post a sitting senator or member of Congress without Hadar's explicit approval. Any speaker
+whose name or title says Senator, Sen., Rep., Representative, Congressman or Congresswoman is held automatically. To post
+one, Hadar approves that person and their `approved` column in speakers.csv is set to `yes`. If someone is put on hold
+after their post was queued, the next run deletes that post from Buffer.
