@@ -8,7 +8,7 @@ CFG = {"handle": "NatConTalk", "timezone": "America/New_York", "slots": ["09:00"
        "first_day": "2026-12-04", "last_day": "2027-01-10", "queue_ahead": 9, "link": "",
        "template": "ANNOUNCING: {name}{handle}{title} will address NatCon 6."}
 ET = ZoneInfo("America/New_York")
-SP = [{"id": f"s{i}", "name": f"Speaker {i}", "title": "Senator"} for i in range(20)]
+SP = [{"id": f"s{i}", "name": f"Speaker {i}", "title": "Professor"} for i in range(20)]
 
 
 def et(day, h, m=0, month=12, year=2026):
@@ -166,3 +166,37 @@ def test_status_is_recorded_without_any_alert_channel():
     natcon6.notify_live(log, B(), send=lambda m: False)
     assert log[0]["status"] == "sent" and log[0]["link"] == "L" and log[0]["reported"] == "sent"
     assert log[1]["failed"] == "unknown"
+
+def test_senators_and_congressmen_wait_for_approval(tmp_path, monkeypatch):
+    monkeypatch.setattr(natcon6, "CARDS", tmp_path)
+    sp = [{"id": "a", "name": "Senator Mike Lee"}, {"id": "b", "name": "Rep. Jim Jordan"},
+          {"id": "c", "name": "Joe Lonsdale", "title": "Founder at 8VC"},
+          {"id": "d", "name": "Senator Eric Schmitt", "approved": "yes"}]
+    for s in sp:
+        (tmp_path / f"{s['id']}.png").write_bytes(b"x")
+    got = [s["id"] for s, _ in natcon6.plan(sp, [], CFG, et(3, 12))]
+    assert got == ["c", "d"]
+    assert natcon6.status(sp, [], CFG, et(3, 12))["held_until_hadar_approves"] == ["Senator Mike Lee", "Rep. Jim Jordan"]
+
+
+def test_queued_post_of_held_speaker_is_removed_from_buffer(tmp_path, monkeypatch):
+    monkeypatch.setattr(natcon6, "STATE_FILE", tmp_path / "s.json")
+    monkeypatch.setattr(natcon6, "STATUS_FILE", tmp_path / "st.json")
+    monkeypatch.setattr(natcon6, "CARDS", tmp_path)
+    monkeypatch.setattr(natcon6, "load_config", lambda: CFG)
+    monkeypatch.setattr(natcon6, "load_speakers", lambda: [{"id": "sen", "name": "Senator X"}, {"id": "ok", "name": "Y"}])
+    monkeypatch.setattr(natcon6, "load_blocked", lambda: set())
+    monkeypatch.setattr(natcon6, "alert", lambda m: True)
+    natcon6.save_json(natcon6.STATE_FILE, [{"id": "sen", "name": "Senator X", "due": iso(et(5, 9)), "buffer_id": "p1"},
+                                          {"id": "ok", "name": "Y", "due": iso(et(5, 13)), "buffer_id": "p2"}])
+
+    class B:
+        deleted = []
+
+        def delete_post(self, i):
+            self.deleted.append(i)
+
+    b = B()
+    _, st = natcon6.run(now=et(4, 12), buffer=b, is_up=lambda s: True)
+    assert b.deleted == ["p1"] and st["cancelled_in_buffer"] == ["Senator X"]
+    assert [e["id"] for e in natcon6.load_json(natcon6.STATE_FILE, [])] == ["ok"]
