@@ -114,10 +114,23 @@ def slots(cfg, start_after):
         day += dt.timedelta(days=1)
 
 
+MAX_TRIES = 3  # a post X refused is requeued into the next free slot, up to this many attempts in all
+
+
+def posted_ids(log):
+    """Speakers that are scheduled or posted. A speaker whose post failed goes back into the queue, unless it
+    already failed MAX_TRIES times."""
+    fails = {}
+    for e in log:
+        if e.get("failed"):
+            fails[e["id"]] = fails.get(e["id"], 0) + 1
+    return {e["id"] for e in log if not e.get("failed")} | {i for i, n in fails.items() if n >= MAX_TRIES}
+
+
 def plan(speakers, log, cfg, now, blocked=frozenset()):
     """The (speaker, due time) pairs to schedule now: the next listed speakers that are not on the do-not-post
     list and have a card, in list order. A speaker without a card yet keeps its place and goes once it has one."""
-    done = {e["id"] for e in log}
+    done = posted_ids(log)
     taken = {e["due"] for e in log}
     waiting = sum(1 for e in log if parse_iso(e["due"]) > now)
     todo = [s for s in speakers if s["id"] not in done and ready(s, cfg, blocked)]
@@ -133,7 +146,7 @@ def plan(speakers, log, cfg, now, blocked=frozenset()):
 
 def status(speakers, log, cfg, now, blocked=frozenset()):
     """Plain-English warnings (empty when all is well), plus counts for natcon6/status.json."""
-    done = {e["id"] for e in log}
+    done = posted_ids(log)
     held = [s["name"] for s in speakers if s["id"] not in done and is_blocked(s, blocked)]
     left = [s for s in speakers if s["id"] not in done and not is_blocked(s, blocked)]
     open_slots = [s for s in slots(cfg, now + LEAD) if iso(s) not in {e["due"] for e in log}]
@@ -153,7 +166,9 @@ def status(speakers, log, cfg, now, blocked=frozenset()):
             alerts.append(f"No card for {s['name']}: add natcon6/cards/{card_file(s)}.")
     held_officials = [s["name"] for s in speakers if s["id"] not in done and needs_approval(s)]
     return {"checked_at": iso(now), "speakers": len(speakers), "do_not_post": held,
-            "held_until_hadar_approves": held_officials, "scheduled": len(log), "waiting_in_buffer":
+            "held_until_hadar_approves": held_officials,
+            "posted": [f"{e['name']}: {e.get('link') or e.get('live_at')}" for e in log if e.get("status") == "sent"],
+            "failed": [f"{e['name']} at {e['due']}: {e['failed']}" for e in log if e.get("failed")], "scheduled": len(log), "waiting_in_buffer":
             len(waiting), "left": len(left), "open_slots": len(open_slots), "alerts": alerts}
 
 
@@ -284,18 +299,23 @@ def notify_live(log, buffer, send=alert):
     for e in log:
         if e.get("reported") or not e.get("buffer_id"):
             continue
-        st = buffer.post_status(e["buffer_id"])
+        try:
+            st = buffer.post_status(e["buffer_id"])
+        except tweets.BufferError:
+            continue
         status = str(st.get("status") or "").lower()
         if status == "sent":
+            e["status"], e["live_at"], e["link"] = "sent", st.get("sentAt"), st.get("externalLink")
             msg = f"Live on @NatConTalk: {e['name']}\n{st.get('externalLink') or ''}".strip()
         elif status == "error":
-            msg = f"NatCon 6 post FAILED: {e['name']} ({(st.get('error') or {}).get('message', 'no reason given')})"
+            reason = (st.get("error") or {}).get("message", "no reason given")
+            e["status"], e["failed"] = "error", reason  # posted_ids() puts this speaker back in the queue
+            msg = f"NatCon 6 post FAILED: {e['name']} ({reason}). It will be retried in the next free slot."
         else:
             continue
         if send(msg):
-            e["reported"] = status
-            e["live_at"] = st.get("sentAt")
             sent.append(msg)
+        e["reported"] = status  # recorded even when no alert channel is set up, so status.json shows it
     return sent
 
 
