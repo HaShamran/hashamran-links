@@ -184,5 +184,14 @@
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/yenor.jpg",
     "buffer_id": "6b15b5fad2f760b7339a937f",
     "scheduled_at": "2026-12-06T19:22:33+00:00"
+  },
+  {
+    "id": "demuth",
+    "name": "Christopher DeMuth",
+    "due": "2026-12-09T23:00:00+00:00",
+    "text": "We are excited to announce: Christopher DeMuth will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/demuth.jpg",
+    "buffer_id": "6b163253c54b0ff2c982db85",
+    "scheduled_at": "2026-12-07T04:13:06+00:00"
   }
 ]

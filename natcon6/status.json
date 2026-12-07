@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T22:02:30+00:00",
+  "checked_at": "2026-12-07T04:13:06+00:00",
   "speakers": 41,
   "do_not_post": [
     "Yoram Hazony",
@@ -8,10 +8,10 @@
     "Brendan Carr",
     "Michael Knowles"
   ],
-  "scheduled": 20,
+  "scheduled": 21,
   "waiting_in_buffer": 9,
-  "left": 16,
-  "open_slots": 97,
+  "left": 15,
+  "open_slots": 96,
   "alerts": [
     "No card for Joe Lonsdale: add natcon6/cards/lonsdale.jpg.",
     "No card for John Doyle: add natcon6/cards/doyle.jpg.",
