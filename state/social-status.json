@@ -1,16 +1,10 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": {
-    "slot": "2026-12-07#2",
-    "slug": "2026-08-21-greene-the-meritocracy-machine",
-    "quote": 1,
-    "text": "״מי שמקבל את הנחות היסוד של השמאל, ההיגיון מוביל אותו לכיוון אחד בלבד.״ ראס גרין על המריטוקרטיה.\n\nhttps://hashamran.github.io/hashamran-links/2026-08-21-greene-the-meritocracy-machine.html",
-    "at": "2026-12-07T19:05:29+00:00",
-    "buffer_id": "6b17037935962ff45d4fcd06"
-  },
+  "tweet": null,
   "alerts": [
     "2026-11-27-griswold-vocational-education-for-all has waited 1d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-12-03-lake-how-foreign-adversaries-use-tucker-carlson has waited 1d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)"
-  ]
+  ],
+  "substack_unreachable": true
 }
