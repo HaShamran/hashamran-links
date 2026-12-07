@@ -124,7 +124,7 @@ def test_whatsapp_once_per_post_when_live_or_failed():
     log = [{"name": "A", "buffer_id": "p1"}, {"name": "B", "buffer_id": "p2"}, {"name": "C", "buffer_id": "p3"}]
     got = []
     natcon6.notify_live(log, B(), send=lambda m: got.append(m) or True)
-    assert got == ["Live on @NatConTalk: A\nhttps://x.com/NatConTalk/status/1", "NatCon 6 post FAILED: C (media)"]
+    assert got == ["Live on @NatConTalk: A\nhttps://x.com/NatConTalk/status/1", "NatCon 6 post FAILED: C (media). It will be retried in the next free slot."]
     got.clear()
     natcon6.notify_live(log, B(), send=lambda m: got.append(m) or True)
     assert got == []  # never twice; B is still sending
@@ -143,3 +143,26 @@ def test_telegram_needs_secrets(monkeypatch):
     monkeypatch.delenv("CALLMEBOT_APIKEY", raising=False)
     assert natcon6.telegram("hi") is False
     assert natcon6.alert("hi") is False
+
+
+def test_failed_post_is_requeued_up_to_three_times(tmp_path, monkeypatch):
+    monkeypatch.setattr(natcon6, "CARDS", tmp_path)
+    for s in SP[:3]:
+        (tmp_path / f"{s['id']}.png").write_bytes(b"x")
+    log = [{"id": "s0", "due": iso(et(4, 9)), "failed": "unknown"}, {"id": "s1", "due": iso(et(4, 13))}]
+    got = [s["id"] for s, _ in natcon6.plan(SP[:3], log, CFG, et(4, 14))]
+    assert got == ["s0", "s2"]  # s0 failed, so it goes again first
+    log += [{"id": "s0", "due": iso(et(4, 18)), "failed": "x"}, {"id": "s0", "due": iso(et(5, 9)), "failed": "x"}]
+    assert [s["id"] for s, _ in natcon6.plan(SP[:3], log, CFG, et(5, 10))] == ["s2"]  # gave up after 3
+
+
+def test_status_is_recorded_without_any_alert_channel():
+    class B:
+        def post_status(self, i):
+            return {"p1": {"status": "sent", "sentAt": "t", "externalLink": "L"},
+                    "p2": {"status": "error", "error": {"message": "unknown"}}}[i]
+
+    log = [{"name": "A", "buffer_id": "p1"}, {"name": "C", "buffer_id": "p2"}]
+    natcon6.notify_live(log, B(), send=lambda m: False)
+    assert log[0]["status"] == "sent" and log[0]["link"] == "L" and log[0]["reported"] == "sent"
+    assert log[1]["failed"] == "unknown"
