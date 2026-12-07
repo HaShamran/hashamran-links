@@ -183,7 +183,7 @@
   "en": "assimilation",
   "he": "התבוללות",
   "avoid": [],
-  "note": "as in תכלת (azure corpus)"
+  "note": "as in תכלת (azure corpus); Douthat 2026-12-07 confirmed for immigration too"
  },
  {
   "en": "the Bible, biblical",
@@ -1875,5 +1875,31 @@
   "he": "המועצה לביטחון לאומי של ארצות הברית",
   "avoid": [],
   "note": "Lake 2026-12-06: full form at first mention; Israel has a body of the same name"
+ },
+ {
+  "en": "conviction (belief)",
+  "he": "אמונה / השקפה",
+  "avoid": [
+   "הרשעה"
+  ],
+  "note": "Mahoney 2026-12-07: הרשעה is only a criminal conviction"
+ },
+ {
+  "en": "illiberal",
+  "he": "לא־ליברלי",
+  "avoid": [],
+  "note": "Mahoney 2026-12-07: not אנטי־ליברלי"
+ },
+ {
+  "en": "Ummah",
+  "he": "האומה (הקהילה המוסלמית הכלל־עולמית)",
+  "avoid": [],
+  "note": "Mahoney 2026-12-07: gloss on first use"
+ },
+ {
+  "en": "native-born (vs immigrants)",
+  "he": "ילידי המקום",
+  "avoid": [],
+  "note": "Douthat 2026-12-07: ״הילידים״ reads as indigenous peoples"
  }
 ]

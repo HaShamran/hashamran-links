@@ -266,12 +266,14 @@
   "https://nypost.com/2026/08/15/opinion/how-frances-far-left-radicals-infiltrated-american-schools": {
     "title": "How the Far-Left French Radicals of the 1960s Destroyed Their Nation and Infiltrated American Politics and Schools",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-07T03:43:59+00:00"
   },
   "https://x.com/jonschweppe/status/2088264039533076868?s=48": {
     "title": "The Unwritten Rule a Former White House Staffer Forgot",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-07T03:43:59+00:00"
   },
   "https://weingarten.substack.com/p/how-hamas-oct-7-massacre-helped-unite": {
     "title": "How Hamas’ Oct. 7 Massacre Helped Unite Muslim-Americans and the Radical Left",

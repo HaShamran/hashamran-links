@@ -941,3 +941,27 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   "unless"). "trade associations" ≠ ״איגודים מקצועיים״ (unions) → ״התאחדויות מקצועיות״. Department of Labor needs
   ״האמריקני״. "We should indeed want" ≠ ״היינו צריכים לרצות״ (should have wanted).
 - Glossary: the 4 Dec avoid-rule on ״מפעל״ also blocked "factory"; it is now a note only.
+
+### 2026-12-07 · 2026-08-20-hitchens-the-douthat-decade
+- Dan Hitchens (First Things), about 1,100 words; image credit dropped; the page has no bio. Two Douthat block
+  quotations kept in italics.
+- Pass 2 (3 major, 17 minor): "native backlash" ≠ ״תגובת הנגד של הילידים״ (reads as indigenous peoples, or to an Israeli
+  reader as Arabs or sabras) → ״ילידי המקום״. A pull quote that opens with an imperative (״הציגו״) reads as past tense
+  out of context; start the quote one sentence earlier so the advice reads as advice. "a reach" ≠ ״מתיחה״ (prank) →
+  ״דחוק״. "assimilation" = ״התבוללות״ (glossary), also for immigrants. "Church teaching" = ״משנתה של הכנסייה״.
+  "kicked around like footballs" ≠ ״כמו כדורגל״ (the game). "annoyingly reasonable" ≠ ״עד כדי עצבנות״. Gloss the pope
+  emeritus (Benedict XVI) and Athanasius for the Israeli reader. Keep the emphasis of an italic imperative in the body.
+- qc caught sentences averaging over 30 words after the fixes; two long periodic sentences were split.
+
+### 2026-12-07 · 2026-08-15-mahoney-how-frances-far-left-radicals-infiltrated-american-schools
+- Daniel J. Mahoney (New York Post), review of Zemmour's "The Suicide of France", about 1,300 words. Site prompts and
+  "Advertisement" lines dropped, plus a book-cover image whose file did not match its alt text. The extractor flagged
+  a paywall marker, but the text was complete (it ended with the author's bio). Captions were written from the alt text.
+- Pass 2 (2 major, 26 minor): "anticolonial convictions" ≠ ״הרשעה״ (only a criminal conviction) → ״אמונה״. ״נהגים
+  רודניים״ reads as "drivers" unvocalized (also in a pull quote) → ״שיטות רודניות״. "discredited" ≠ ״מוכפשת״
+  (slandered, which flips the irony). "transgressive" ≠ ״חתרנית״ (subversive) → ״פורצת גבולות״. "republican values"
+  (French) → ״ערכי הרפובליקה״, so it is not read as the US party. Ummah needs a gloss (״לאומה״ reads as "to the
+  nation"). "corrupted" ≠ ״משחית״. "illiberal" = ״לא־ליברלי״, not ״אנטי־ליברלי״. A book name in a title takes
+  quotation marks so it does not read as a flat claim.
+- Kept the qc even-sentence warning, as the reviewer allowed: the joins it suggested were applied, and the review's
+  short declarative style stays.

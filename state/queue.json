@@ -850,6 +850,22 @@
     "url": "https://firstthings.com/the-douthat-decade",
     "title": "The Douthat Decade",
     "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-08-20-hitchens-the-douthat-decade/post.json"
+  },
+  {
+    "url": "https://nypost.com/2026/08/15/opinion/how-frances-far-left-radicals-infiltrated-american-schools",
+    "title": "How the Far-Left French Radicals of the 1960s Destroyed Their Nation and Infiltrated American Politics and Schools",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-08-15-mahoney-how-frances-far-left-radicals-infiltrated-american-schools/post.json"
+  },
+  {
+    "url": "https://x.com/jonschweppe/status/2088264039533076868?s=48",
+    "title": "The Unwritten Rule a Former White House Staffer Forgot",
+    "first_seen": "2026-10-21T23:06:44+00:00",
     "status": "queued",
     "source": "backfill"
   }
