@@ -1,10 +1,17 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-12-08#1",
+    "slug": "2026-11-27-griswold-vocational-education-for-all",
+    "quote": 0,
+    "text": "״מדינות ארצות הברית ומערכות החינוך המקומיות [...] צריכות להפוך את החינוך המקצועי לחובה לכל התלמידים, כתנאי לסיום הלימודים.״ כריס גריסוולד ב־Common Place.\n\nhttps://hashamran.github.io/hashamran-links/2026-11-27-griswold-vocational-education-for-all.html",
+    "at": "2026-12-08T14:05:23+00:00",
+    "buffer_id": "6b180ea5a39d9b66e4758c4b"
+  },
   "alerts": [
-    "2026-08-15-mahoney-how-frances-far-left-radicals-infiltrated-american-schools has waited 1d 9h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-08-20-hitchens-the-douthat-decade has waited 1d 9h to be published: check that dud is on and signed in to Substack (run login.cmd)"
+    "2026-08-15-mahoney-how-frances-far-left-radicals-infiltrated-american-schools has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-20-hitchens-the-douthat-decade has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)"
   ],
   "substack_unreachable": true
 }
