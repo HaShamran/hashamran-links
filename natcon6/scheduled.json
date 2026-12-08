@@ -194,7 +194,11 @@
     "text": "We are excited to announce: Wade Miller (@WadeMiller), Executive Director of the Center for Renewing America, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/miller.jpg",
     "buffer_id": "6b1464571835e1e9e9dac4f6",
-    "scheduled_at": "2026-12-05T19:21:58+00:00"
+    "scheduled_at": "2026-12-05T19:21:58+00:00",
+    "status": "sent",
+    "live_at": "2026-12-08T14:03:36.912Z",
+    "link": "https://x.com/1304347141222039554/status/2130302277210525746",
+    "reported": "sent"
   },
   {
     "id": "mccarthy",
@@ -203,7 +207,11 @@
     "text": "We are excited to announce: Daniel McCarthy (@ToryAnarchist), editor of Modern Age, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/mccarthy.jpg",
     "buffer_id": "6b1464576f7991d6c5d596fc",
-    "scheduled_at": "2026-12-05T19:21:58+00:00"
+    "scheduled_at": "2026-12-05T19:21:58+00:00",
+    "status": "sent",
+    "live_at": "2026-12-08T18:05:54.002Z",
+    "link": "https://x.com/1304347141222039554/status/2130363250088837186",
+    "reported": "sent"
   },
   {
     "id": "wellisz",
@@ -267,5 +275,23 @@
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/reno.jpg",
     "buffer_id": "6b1750c8b97aa26dc90cebf9",
     "scheduled_at": "2026-12-08T00:35:18+00:00"
+  },
+  {
+    "id": "peterson",
+    "name": "Matthew Peterson",
+    "due": "2026-12-11T14:00:00+00:00",
+    "text": "We are excited to announce: Matthew Peterson (@docMJP), Editor-in-Chief of Blaze Media, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/peterson.jpg",
+    "buffer_id": "6b1884530ab8b19f261bc15b",
+    "scheduled_at": "2026-12-08T22:27:30+00:00"
+  },
+  {
+    "id": "simms",
+    "name": "Luma Simms",
+    "due": "2026-12-11T18:00:00+00:00",
+    "text": "We are excited to announce: Luma Simms, Fellow at the Ethics and Public Policy Center, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/simms.jpg",
+    "buffer_id": "6b1884536176b6b8641674ef",
+    "scheduled_at": "2026-12-08T22:27:30+00:00"
   }
 ]
