@@ -278,12 +278,14 @@
   "https://weingarten.substack.com/p/how-hamas-oct-7-massacre-helped-unite": {
     "title": "How Hamas’ Oct. 7 Massacre Helped Unite Muslim-Americans and the Radical Left",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-08T03:44:08+00:00"
   },
   "https://nationalreview.com/2024/10/foreign-policy-restraint-is-now-inevitable": {
     "title": "Foreign-Policy Restraint is Now Inevitable",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-08T03:44:08+00:00"
   },
   "https://nationalconservatism.org/wp-content/uploads/2026/08/The-Catholic-Church-Must-Learn-to-Speak-to-Americas-Hebraic-Spirit-_-Tikvah-Ideas.pdf": {
     "title": "The Catholic Church Must Learn to Speak to America’s Hebraic Spirit",

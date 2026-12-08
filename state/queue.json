@@ -866,7 +866,24 @@
     "url": "https://x.com/jonschweppe/status/2088264039533076868?s=48",
     "title": "The Unwritten Rule a Former White House Staffer Forgot",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "queued",
-    "source": "backfill"
+    "status": "skipped",
+    "source": "backfill",
+    "note": "X post, not an essay or article"
+  },
+  {
+    "url": "https://weingarten.substack.com/p/how-hamas-oct-7-massacre-helped-unite",
+    "title": "How Hamas’ Oct. 7 Massacre Helped Unite Muslim-Americans and the Radical Left",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "skipped",
+    "source": "backfill",
+    "note": "600-word teaser for a RealClearInvestigations report and a book plug, not a standalone essay"
+  },
+  {
+    "url": "https://nationalreview.com/2024/10/foreign-policy-restraint-is-now-inevitable",
+    "title": "Foreign-Policy Restraint is Now Inevitable",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "paywalled",
+    "source": "backfill",
+    "note": "National Review sign-in wall after 2 paragraphs (extract.py missed the marker); no bypass"
   }
 ]
