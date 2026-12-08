@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T04:33:45+00:00",
+  "checked_at": "2026-12-08T00:35:18+00:00",
   "speakers": 41,
   "do_not_post": [
     "Yoram Hazony",
@@ -8,10 +8,16 @@
     "Brendan Carr",
     "Michael Knowles"
   ],
-  "scheduled": 21,
+  "held_until_hadar_approves": [
+    "Senator Jim Banks",
+    "Rep. Jim Jordan"
+  ],
+  "posted": [],
+  "failed": [],
+  "scheduled": 24,
   "waiting_in_buffer": 9,
-  "left": 15,
-  "open_slots": 96,
+  "left": 12,
+  "open_slots": 93,
   "alerts": [
     "No card for Joe Lonsdale: add natcon6/cards/lonsdale.jpg.",
     "No card for John Doyle: add natcon6/cards/doyle.jpg.",
@@ -24,5 +30,6 @@
     "No card for Russ Greene: add natcon6/cards/greene.jpg.",
     "No card for Devon Kurtz: add natcon6/cards/kurtz.jpg.",
     "No card for Hannah Spier: add natcon6/cards/spier.jpg."
-  ]
+  ],
+  "cancelled_in_buffer": []
 }
