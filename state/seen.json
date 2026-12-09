@@ -290,17 +290,20 @@
   "https://nationalconservatism.org/wp-content/uploads/2026/08/The-Catholic-Church-Must-Learn-to-Speak-to-Americas-Hebraic-Spirit-_-Tikvah-Ideas.pdf": {
     "title": "The Catholic Church Must Learn to Speak to America’s Hebraic Spirit",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-09T03:43:51+00:00"
   },
   "https://providencemag.com/2026/08/syria-is-not-yet-safe-for-christians-under-al-sharaa": {
     "title": "Syria is Not Yet Safe for Christians Under al-Sharaa",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-09T03:43:51+00:00"
   },
   "https://dailywire.com/news/never-vancers-disgraceful-groyper-gambit": {
     "title": "Never Vancers’ Disgraceful Groyper Gambit",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-09T03:43:51+00:00"
   },
   "https://city-journal.org/article/gender-identity-the-career-of-a-category-rogers-brubaker": {
     "title": "Where Did Gender Identity Come From?",

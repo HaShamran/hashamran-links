@@ -1901,5 +1901,67 @@
   "he": "ילידי המקום",
   "avoid": [],
   "note": "Douthat 2026-12-07: ״הילידים״ reads as indigenous peoples"
+ },
+ {
+  "en": "Secretary of State (US)",
+  "he": "מזכיר המדינה",
+  "avoid": [
+   "שר החוץ מרקו רוביו"
+  ],
+  "note": "Bovard 2026-12-09: gloss at first use (שר החוץ האמריקני)"
+ },
+ {
+  "en": "Never Vancers",
+  "he": "מתנגדי ואנס המושבעים",
+  "avoid": [],
+  "note": "Bovard 2026-12-09: keeps the 'never', like מתנגדי טראמפ המושבעים"
+ },
+ {
+  "en": "white nationalist",
+  "he": "גזען לבן",
+  "avoid": [
+   "לאומן לבן"
+  ],
+  "note": "never לאומן (Hadar 2026-11-08)"
+ },
+ {
+  "en": "Fall of man (theology)",
+  "he": "נפילת האדם",
+  "avoid": [],
+  "note": "Simms 2026-12-09: keep one term throughout; החטא הקדמון only as a gloss"
+ },
+ {
+  "en": "Reformed churches (Calvinist)",
+  "he": "הכנסיות הקלוויניסטיות",
+  "avoid": [
+   "הכנסיות הרפורמיות"
+  ],
+  "note": "reads as Reform Judaism"
+ },
+ {
+  "en": "Mainline Protestantism",
+  "he": "הפרוטסטנטיות הוותיקה (״מיינליין״)",
+  "avoid": [],
+  "note": "Simms 2026-12-09"
+ },
+ {
+  "en": "Old Covenant (vs Old Testament)",
+  "he": "הברית שנכרתה עם ישראל",
+  "avoid": [],
+  "note": "Old Testament = הברית הישנה; keep them apart"
+ },
+ {
+  "en": "Transitional Authority (Syria)",
+  "he": "רשות המעבר",
+  "avoid": [
+   "הרשות הזמנית"
+  ],
+  "note": "Fricke 2026-12-09"
+ },
+ {
+  "en": "Hayat Tahrir al-Sham (HTS)",
+  "he": "היאת תחריר א־שאם (HTS)",
+  "avoid": [],
+  "note": "Hebrew Wikipedia"
  }
 ]

@@ -965,3 +965,36 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   quotation marks so it does not read as a flat claim.
 - Kept the qc even-sentence warning, as the reviewer allowed: the joins it suggested were applied, and the review's
   short declarative style stays.
+
+### 2026-12-09 · 2026-08-10-bovard-never-vancers-disgraceful-groyper-gambit
+- Rachel Bovard (The Daily Wire), about 900 words; the closing bio line moved to `author_bio_he`. Title ״התכסיס המביש
+  של מתנגדי ואנס המושבעים״: the reviewer added ״המושבעים״ so "Never Vancers" keeps its "never" (the glossary's form for
+  Never Trumpers); plain ״מתנגדי ואנס״ would cover any critic, and the essay says disagreeing with Vance is fine.
+- Pass 2 (3 major, 14 minor): a closing quote mark put the author's own word ("conservatives") inside a Politico quote.
+  "and a cowardly one, at that" ≠ ״לכל הדעות״ (adds a consensus claim); the first fix ״ולא סתם שקר, אלא...״ then
+  contradicted ״פשוט שקר״ and the fix-checker caught it → ״ועוד שקר פחדני״. Secretary of State = ״מזכיר המדינה״ with
+  the gloss, never ״שר החוץ״. ״כוכב לאומי״ reads as "nationalist star". "infestation" ≠ ״שרץ״ (the vermin itself).
+  White nationalist = ״גזען לבן״ (never ״לאומן״). A pull quote cannot open with ״״: start it so it is verbatim.
+- qc: ״של״ at 4.36 per 100 words on the first draft; construct forms and ב־ phrases brought it to 3.1.
+
+### 2026-12-09 · 2026-08-07-fricke-syria-is-not-yet-safe-for-christians-under-al-sharaa
+- Lauren Fricke (Providence), about 1,650 words. extract.py gave the WordPress uploader as author; the visible byline
+  is Lauren Fricke. Bio from the page.
+- Pass 2 (2 major, 13 minor): both majors made the thesis stronger than the English ("restricts" ≠ ״חוסם כל״,
+  "inhibits" ≠ ״מונעים כל״). A reported attack, not a report, caused the massacre. "a source / the only source" of
+  law: use one noun (״מקור ... למשפט״) both times, or the contrast blurs. Transitional Authority = ״רשות המעבר״. A
+  constitution issued by decree ״כוננה״, not ״נחקקה״. "waived sections" = ״השעה סעיפים״. No added pun (״לא תחזור
+  לסורה״). qc ״בני מיעוטים״ glossary hit (US minority students) does not fit religious minorities → ״אנשים מן המיעוטים״.
+- Kept the qc even-sentence warning: P8 is a run of short factual sentences, as in the source.
+
+### 2026-12-09 · 2026-08-06-simms-the-catholic-church-must-learn-to-speak-to-americas-hebraic-spirit
+- Luma Simms (Tikvah Ideas, reprinted as a PDF on the NatCon site), about 2,300 words; PDF line breaks joined; the
+  photo caption had no image and was dropped; brand cover. Title ״״שובו בתשובה״: מה חסר לקתולים באמריקה״: the first
+  choice, ״הרגע הקתולי שהוחמץ״, echoed a book title Israelis do not know and made the miss sound final.
+- Pass 2 (2 major, 23 minor): Fall of man = ״נפילת האדם״ throughout, not ״החטא הקדמון״ in one place and ״תורת החטא״
+  in the subtitle. Reformed churches ≠ ״הכנסיות הרפורמיות״ (reads as Reform Judaism) → ״הקלוויניסטיות״. "Hebraic
+  culture" ≠ ״התרבות העברית״ (modern Hebrew culture). Old Testament = ״הברית הישנה״, Old Covenant = ״הברית שנכרתה עם
+  ישראל״. "depravity" = ״השחתה״, not ״שחיתות״ (corruption). Book titles: Hebrew plus the English title at first use.
+  "talk past" ≠ ״לדבר מעל לראשה״ (condescension) → ״לדבר בלי לפגוש את״. ״כאומה״ dangling after ״נעשתה אמריקה״ was
+  read as "policeman among nations".
+- Own catch before review: ״בני ארצם האמריקנים״ (the ״הארץ״ rule) → ״שאר האמריקנים״.
