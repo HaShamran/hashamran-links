@@ -1,10 +1,17 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-12-09#0",
+    "slug": "2026-11-27-griswold-vocational-education-for-all",
+    "quote": 2,
+    "text": "״ומה בכך שתלמיד יהיה נגר ולא פרופסור?״ כריס גריסוולד על חינוך מקצועי לכולם.\n\nhttps://hashamran.github.io/hashamran-links/2026-11-27-griswold-vocational-education-for-all.html",
+    "at": "2026-12-09T14:18:46+00:00",
+    "buffer_id": "6b1963473d4cbb6b7bdc3462"
+  },
   "alerts": [
-    "2026-08-15-mahoney-how-frances-far-left-radicals-infiltrated-american-schools has waited 2d 0h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-08-20-hitchens-the-douthat-decade has waited 2d 0h to be published: check that dud is on and signed in to Substack (run login.cmd)"
+    "2026-08-15-mahoney-how-frances-far-left-radicals-infiltrated-american-schools has waited 2d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-20-hitchens-the-douthat-decade has waited 2d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)"
   ],
   "substack_unreachable": true
 }
