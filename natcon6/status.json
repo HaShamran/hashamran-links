@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-09T00:57:36+00:00",
-  "speakers": 41,
+  "checked_at": "2026-12-09T14:14:31+00:00",
+  "speakers": 44,
   "do_not_post": [
     "Yoram Hazony",
     "Senator Jim Banks",
@@ -31,22 +31,10 @@
   "failed": [
     "Matthew Peterson at 2026-12-07T14:00:00+00:00: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
   ],
-  "scheduled": 26,
-  "waiting_in_buffer": 8,
-  "left": 11,
-  "open_slots": 91,
-  "alerts": [
-    "No card for Joe Lonsdale: add natcon6/cards/lonsdale.jpg.",
-    "No card for John Doyle: add natcon6/cards/doyle.jpg.",
-    "No card for Helen Andrews: add natcon6/cards/andrews.jpg.",
-    "No card for Elle Bernstein: add natcon6/cards/bernstein.jpg.",
-    "No card for Chase Davis: add natcon6/cards/davis.jpg.",
-    "No card for David Deavel: add natcon6/cards/deavel.jpg.",
-    "No card for William Fry: add natcon6/cards/fry.jpg.",
-    "No card for Jennifer Galardi: add natcon6/cards/galardi.jpg.",
-    "No card for Russ Greene: add natcon6/cards/greene.jpg.",
-    "No card for Devon Kurtz: add natcon6/cards/kurtz.jpg.",
-    "No card for Hannah Spier: add natcon6/cards/spier.jpg."
-  ],
+  "scheduled": 28,
+  "waiting_in_buffer": 9,
+  "left": 12,
+  "open_slots": 89,
+  "alerts": [],
   "cancelled_in_buffer": []
 }
