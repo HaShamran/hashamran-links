@@ -1,9 +1,17 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-12-09#2",
+    "slug": "2026-08-10-bovard-never-vancers-disgraceful-groyper-gambit",
+    "quote": 0,
+    "text": "״הסיפור האמיתי כאן אינו נוגע כלל לשמרנים הצעירים. עניינו הוא נקמנותם של מומחי מדיניות מלאי חשיבות עצמית, שהשמרנים הצעירים כבר אינם מקשיבים להם.״ רייצ׳ל בובארד ב־The Daily Wire.\n\nhttps://hashamran.github.io/hashamran-links/2026-08-10-bovard-never-vancers-disgraceful-groyper-gambit.html",
+    "at": "2026-12-09T19:05:21+00:00",
+    "buffer_id": "6b19a6723c728527582c6747"
+  },
   "alerts": [
-    "2026-08-15-mahoney-how-frances-far-left-radicals-infiltrated-american-schools has waited 2d 14h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-15-mahoney-how-frances-far-left-radicals-infiltrated-american-schools has waited 2d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-08-15-mahoney-how-frances-far-left-radicals-infiltrated-american-schools is held on dud, not published: an image would not download, it may be a chart: https://nypost.com/wp-content/uploads/sites/2/2026/08/frances-far-right-ideologue-eric-137197975.jpg?w=1024 (SSLError)"
-  ]
+  ],
+  "substack_unreachable": true
 }
