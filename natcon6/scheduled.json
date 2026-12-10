@@ -246,7 +246,11 @@
     "text": "We are excited to announce: Scott Yenor (@scottyenor) will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/yenor.jpg",
     "buffer_id": "6b15b5fad2f760b7339a937f",
-    "scheduled_at": "2026-12-06T19:22:33+00:00"
+    "scheduled_at": "2026-12-06T19:22:33+00:00",
+    "status": "sent",
+    "live_at": "2026-12-09T18:06:54.221Z",
+    "link": "https://x.com/1304347141222039554/status/2130725890011078953",
+    "reported": "sent"
   },
   {
     "id": "demuth",
@@ -255,7 +259,11 @@
     "text": "We are excited to announce: Christopher DeMuth will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/demuth.jpg",
     "buffer_id": "6b163253c54b0ff2c982db85",
-    "scheduled_at": "2026-12-07T04:13:06+00:00"
+    "scheduled_at": "2026-12-07T04:13:06+00:00",
+    "status": "sent",
+    "live_at": "2026-12-09T23:02:29.711Z",
+    "link": "https://x.com/1304347141222039554/status/2130800278697877624",
+    "reported": "sent"
   },
   {
     "id": "kiely",
@@ -319,5 +327,23 @@
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/means.jpg",
     "buffer_id": "6b1962493d4cbb6b7bdb5784",
     "scheduled_at": "2026-12-09T14:14:31+00:00"
+  },
+  {
+    "id": "lonsdale",
+    "name": "Joe Lonsdale",
+    "due": "2026-12-12T18:00:00+00:00",
+    "text": "We are excited to announce: Joe Lonsdale (@JTLonsdale), Founder and Managing Partner at 8VC, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/lonsdale.jpg",
+    "buffer_id": "6b1a01ab59e95c301961d739",
+    "scheduled_at": "2026-12-10T01:34:33+00:00"
+  },
+  {
+    "id": "doyle",
+    "name": "John Doyle",
+    "due": "2026-12-12T23:00:00+00:00",
+    "text": "We are excited to announce: John Doyle (@JohnDoyle), host of The John Doyle Show on Blaze Media, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/doyle.jpg",
+    "buffer_id": "6b1a01aca087e453d724b2f4",
+    "scheduled_at": "2026-12-10T01:34:33+00:00"
   }
 ]
