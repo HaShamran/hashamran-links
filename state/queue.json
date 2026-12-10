@@ -909,5 +909,29 @@
     "status": "translated",
     "source": "backfill",
     "post": "posts/2026-08-10-bovard-never-vancers-disgraceful-groyper-gambit/post.json"
+  },
+  {
+    "url": "https://city-journal.org/article/gender-identity-the-career-of-a-category-rogers-brubaker",
+    "title": "Where Did Gender Identity Come From?",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-08-07-sapir-where-did-gender-identity-come-from/post.json"
+  },
+  {
+    "url": "https://reason.com/2026/08/07/trump-says-he-took-venezuelas-oil-heres-what-actually-happened",
+    "title": "Trump Says he Took Venezuela’s Oil. Here’s What Actually Happened.",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-08-07-petti-trump-says-he-took-venezuelas-oil-heres-what-actually-happened/post.json"
+  },
+  {
+    "url": "https://amgreatness.com/2026/08/05/the-fall-of-a-dei-darling-reveals-why-universities-wont-reform-themselves",
+    "title": "The Fall of a DEI Darling Reveals Why Universities Won’t Reform Themselves",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-08-05-stepman-the-fall-of-a-dei-darling-reveals-why-universities-wont-reform-themselves/post.json"
   }
 ]

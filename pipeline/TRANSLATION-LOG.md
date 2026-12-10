@@ -998,3 +998,31 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   "talk past" ≠ ״לדבר מעל לראשה״ (condescension) → ״לדבר בלי לפגוש את״. ״כאומה״ dangling after ״נעשתה אמריקה״ was
   read as "policeman among nations".
 - Own catch before review: ״בני ארצם האמריקנים״ (the ״הארץ״ rule) → ״שאר האמריקנים״.
+
+### 2026-12-10 · 2026-08-07-petti-trump-says-he-took-venezuelas-oil-heres-what-actually-happened
+- Matthew Petti (Reason), about 1,000 words; bio from the page. Title ״הנפט של ונצואלה: מה קרה באמת?״ (the close
+  option ran to 10 words; "To the victor belong the spoils" was kept out of the title as a copied idiom).
+- Pass 2 (2 major, 17 minor): ״על הנייר הכסף״ out of context reads as ״נייר הכסף״ (tinfoil); a comma after ״על הנייר״.
+  A subtitle that says "no one knows" overstates the essay: officials know, the public does not. "deal" one word
+  throughout (עסקה). Restrictive vs non-restrictive commas changed who supported the operation. "privately" =
+  ״בשיחות סגורות״, not ״בחשאי״. Quote 3 swapped from a flat line to ״גורלו של הכסף הזה הוא סוד מדינה״.
+- qc: ״להחרים חשבון״ hit the glossary (excommunicate) → ״לתפוס״. Fix-checker wrongly called ״הכוח הבוטה״ a gender
+  error (בּוֹטֶה is masculine); rejected and noted in review.not_fixed.
+
+### 2026-12-10 · 2026-08-05-stepman-the-fall-of-a-dei-darling-reveals-why-universities-wont-reform-themselves
+- Jarrett Stepman (American Greatness, reprinted from The Daily Signal); extractor misspelled the author; reprint
+  line dropped, origin noted in the byline. Kaufmann's X post rendered as an italic quote with an attribution line.
+  Arday is a public figure accused of plagiarism and fabrication; every "accused" hedge kept.
+- Pass 2 (4 major, 11 minor): after ״השינוי באווירה״, ״הוא אינו נעלם״ read as the vibe shift, not DEI: name the
+  subject. "merit" lost in ״הצטיינות ולמצוינות״ (near synonyms) → ״כשירות ומצוינות״. "the idea of you" ≠ ״הרעיון
+  שלך״ → ״הדימוי שלך״. ״המוסדות״ is masculine (עליהם, not עליהן). "it's still 2020" needs ״השנה היא״. A construct
+  form cannot take ״שלה״ (״פרופסור הכוכב שלה״ → ״הפרופסור הכוכב שלה״).
+- prepare.py dropped the one-line paragraph "This wasn't possible." from the section file; check the src markdown.
+
+### 2026-12-10 · 2026-08-07-sapir-where-did-gender-identity-come-from
+- Leor Sapir (City Journal), book review of Brubaker, about 1,800 words; newsletter prompt and comments dropped;
+  bio from the page. Gender terms settled (see glossary).
+- Pass 2 (3 major, 18 minor): ״המחיר שווה את התמורה״ is the idiom backwards (״התמורה שווה את המחיר״). "arguably"
+  dropped made a hedge a flat claim. A pull quote that paraphrases the advocates' logic reads, alone in a tweet, as
+  the author's own demand: pick quotes that are the author's view. Italic asterisks show literally in a tweet:
+  choose a quote without emphasis. David Cameron = ״דייוויד קמרון״ (Hebrew Wikipedia). ״זה פשוט לא הוגן״ → ״אינו״.

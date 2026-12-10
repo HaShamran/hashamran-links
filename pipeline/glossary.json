@@ -1963,5 +1963,63 @@
   "he": "היאת תחריר א־שאם (HTS)",
   "avoid": [],
   "note": "Hebrew Wikipedia"
+ },
+ {
+  "en": "gender identity",
+  "he": "זהות מגדרית",
+  "avoid": [],
+  "note": "Sapir 2026-12-10"
+ },
+ {
+  "en": "gender-affirming care",
+  "he": "טיפול מאשר מגדר",
+  "avoid": [],
+  "note": "in quotation marks when the author distances himself"
+ },
+ {
+  "en": "nonbinary",
+  "he": "א־בינארי",
+  "avoid": [],
+  "note": ""
+ },
+ {
+  "en": "cisgender",
+  "he": "סיסג׳נדר",
+  "avoid": [],
+  "note": ""
+ },
+ {
+  "en": "assigned (sex) at birth",
+  "he": "(המין) שיוחס בלידה",
+  "avoid": [],
+  "note": "keep the author's scare quotes"
+ },
+ {
+  "en": "gender self-ID",
+  "he": "הזדהות מגדרית עצמית",
+  "avoid": [],
+  "note": ""
+ },
+ {
+  "en": "pediatric gender medicine",
+  "he": "רפואה מגדרית לילדים",
+  "avoid": [],
+  "note": ""
+ },
+ {
+  "en": "privately (threatened, told)",
+  "he": "בשיחות סגורות",
+  "avoid": [
+   "בחשאי"
+  ],
+  "note": "Petti 2026-12-10: בחשאי = covertly"
+ },
+ {
+  "en": "merit (vs identity)",
+  "he": "כשירות / ראויות",
+  "avoid": [
+   "הצטיינות ומצוינות"
+  ],
+  "note": "Stepman 2026-12-10: keep merit distinct from excellence"
  }
 ]

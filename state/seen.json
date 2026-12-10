@@ -308,17 +308,20 @@
   "https://city-journal.org/article/gender-identity-the-career-of-a-category-rogers-brubaker": {
     "title": "Where Did Gender Identity Come From?",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-10T03:43:57+00:00"
   },
   "https://reason.com/2026/08/07/trump-says-he-took-venezuelas-oil-heres-what-actually-happened": {
     "title": "Trump Says he Took Venezuela’s Oil. Here’s What Actually Happened.",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-10T03:43:57+00:00"
   },
   "https://amgreatness.com/2026/08/05/the-fall-of-a-dei-darling-reveals-why-universities-wont-reform-themselves": {
     "title": "The Fall of a DEI Darling Reveals Why Universities Won’t Reform Themselves",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-10T03:43:57+00:00"
   },
   "https://restoringthewest.com/p/oxford-is-shaping-britains-future": {
     "title": "Oxford is Shaping Britain’s Future. That Should Worry Everyone.",
