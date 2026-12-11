@@ -51,5 +51,5 @@ after their post was queued, the next run deletes that post from Buffer.
 
 Every run reads the Confirmed Speakers list at https://nationalconservatism.org/natcon-6-2027/ (Hadar, 2026-12-11).
 Anyone in speakers.csv who isn't on it, including session chairs, is held, and a post already queued in Buffer for
-them is taken back out. If the page can't be read, nothing new is scheduled until it can; posts already in Buffer
-still go out. status.json lists the held people under `not_listed_as_speaker`.
+them is taken back out. If the page can't be read from GitHub Actions, the saved copy in site_speakers.txt is used
+instead (refresh it when speakers are added); if neither is available, nothing new is scheduled. status.json lists the held people under `not_listed_as_speaker`.

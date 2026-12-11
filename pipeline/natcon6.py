@@ -91,14 +91,15 @@ def is_blocked(sp, blocked):
 # Hadar, 2026-12-11: only people listed as speakers on the official site are posted. The site lists session
 # chairs (and anyone else) after a "Session Chairs" heading; they are not speakers.
 SITE_URL = "https://nationalconservatism.org/natcon-6-2027/"
-HONORIFIC = re.compile(r"^(senator|sen\.|rep\.|hon\.|fr\.|dr\.)\s+", re.I)
+HONORIFIC = re.compile(r"^(senator|sen|rep|hon|fr|dr)\.?\s+", re.I)
+SNAPSHOT = DIR / "site_speakers.txt"
 PRESENTER = re.compile(r'<a[^>]+href="[^"]*/presenters/([^/"]+)/?"[^>]*>(.*?)</a>', re.I | re.S)
 
 
 def name_key(name):
     """First initial and last name, lowercased, without honorifics or middle names: "Hon. Elbridge A. Colby" and
     "Elbridge Colby" are the same person."""
-    words = HONORIFIC.sub("", " ".join(name.split())).replace("-", " ").lower().split()
+    words = HONORIFIC.sub("", " ".join(name.replace("-", " ").split())).lower().split()
     return (words[0][0], words[-1]) if words else None
 
 
@@ -115,16 +116,31 @@ def parse_site_speakers(page):
     return keys
 
 
+def snapshot_speakers(path=None):
+    """The speaker list saved in natcon6/site_speakers.txt (one presenter slug per line), or None if missing."""
+    try:
+        lines = (path or SNAPSHOT).read_text(encoding="utf-8").splitlines()
+    except FileNotFoundError:
+        return None
+    keys = {name_key(l) for l in lines if l.strip() and not l.startswith("#")} - {None}
+    return keys or None
+
+
 def site_speakers():
-    """The official speaker list, or None if the site can't be read (then nothing new is scheduled)."""
+    """The official speaker list: the live page if it can be read, else the saved copy in site_speakers.txt.
+    None if neither is available (then nothing new is scheduled)."""
     try:
         r = requests.get(SITE_URL, timeout=60, headers={"User-Agent": "Mozilla/5.0 (natcon6 poster)"})
         r.raise_for_status()
+        keys = parse_site_speakers(r.text)
+        if len(keys) >= 10:  # a page with almost no speakers is a block or a broken page, not a real list
+            return keys
+        print(f"speaker list: page read ({r.status_code}, {len(r.text)} bytes) but only {len(keys)} speakers found",
+              file=sys.stderr)
     except requests.RequestException as e:
         print(f"speaker list: {e}", file=sys.stderr)
-        return None
-    keys = parse_site_speakers(r.text)
-    return keys if len(keys) >= 10 else None  # a page with almost no speakers is a broken page, not a real list
+    print("speaker list: using natcon6/site_speakers.txt", file=sys.stderr)
+    return snapshot_speakers()
 
 
 def compose(sp, cfg):
