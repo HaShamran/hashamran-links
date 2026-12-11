@@ -1,11 +1,20 @@
 {
   "newly_live": [],
-  "relays_written": [
-    "2026-08-15-mahoney-how-frances-far-left-radicals-infiltrated-american-schools"
-  ],
-  "tweet": null,
+  "relays_written": [],
+  "tweet": {
+    "slot": "2026-12-11#0",
+    "slug": "2026-08-15-mahoney-how-frances-far-left-radicals-infiltrated-american-schools",
+    "quote": 0,
+    "text": "״הם ביקשו ליצור בני אדם ׳משוחררים׳, מנותקים מעצם הרעיון שהחירות צריכה לבוא יחד עם ריסון עצמי.״ דניאל ג׳. מהוני על מהפכני מאי 1968.\n\nhttps://hashamran.github.io/hashamran-links/2026-08-15-mahoney-how-frances-far-left-radicals-infiltrated-american-schools.html",
+    "at": "2026-12-11T15:49:16+00:00",
+    "buffer_id": "6b1c1b7db64bd9c0f1d18d15"
+  },
   "alerts": [
-    "2026-08-06-simms-the-catholic-church-must-learn-to-speak-to-americas-hebraic-spirit has waited 1d 20h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-08-07-fricke-syria-is-not-yet-safe-for-christians-under-al-sharaa has waited 1d 20h to be published: check that dud is on and signed in to Substack (run login.cmd)"
-  ]
+    "2026-08-05-stepman-the-fall-of-a-dei-darling-reveals-why-universities-wont-reform-themselves has waited 1d 11h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-06-simms-the-catholic-church-must-learn-to-speak-to-americas-hebraic-spirit has waited 2d 11h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-07-fricke-syria-is-not-yet-safe-for-christians-under-al-sharaa has waited 2d 11h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-07-petti-trump-says-he-took-venezuelas-oil-heres-what-actually-happened has waited 1d 11h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-07-sapir-where-did-gender-identity-come-from has waited 1d 11h to be published: check that dud is on and signed in to Substack (run login.cmd)"
+  ],
+  "substack_unreachable": true
 }
