@@ -2021,5 +2021,39 @@
    "הצטיינות ומצוינות"
   ],
   "note": "Stepman 2026-12-10: keep merit distinct from excellence"
+ },
+ {
+  "en": "propositional nation",
+  "he": "האומה הרעיונית",
+  "avoid": [],
+  "note": "MacIntyre 2026-12-11; nation of ideas = אומה של רעיונות / אומת הרעיונות"
+ },
+ {
+  "en": "propositional nationhood / nationalism",
+  "he": "הלאומיות הרעיונית",
+  "avoid": [
+   "לאומנות"
+  ],
+  "note": "never לאומנות"
+ },
+ {
+  "en": "civic nationhood / civic nationalism",
+  "he": "לאומיות אזרחית",
+  "avoid": [],
+  "note": ""
+ },
+ {
+  "en": "census categories",
+  "he": "קטגוריות מפקד האוכלוסין",
+  "avoid": [
+   "קטגוריות המפקד"
+  ],
+  "note": "המפקד alone reads as 'the commander'"
+ },
+ {
+  "en": "conservative movement (US)",
+  "he": "המחנה השמרני (האמריקני)",
+  "avoid": [],
+  "note": "התנועה השמרנית can read as Masorti Judaism"
  }
 ]

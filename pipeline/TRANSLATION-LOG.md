@@ -1026,3 +1026,17 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   dropped made a hedge a flat claim. A pull quote that paraphrases the advocates' logic reads, alone in a tweet, as
   the author's own demand: pick quotes that are the author's view. Italic asterisks show literally in a tweet:
   choose a quote without emphasis. David Cameron = ״דייוויד קמרון״ (Hebrew Wikipedia). ״זה פשוט לא הוגן״ → ״אינו״.
+
+### 2026-12-11 · 2026-12-03-macintyre-the-nation-of-ideas-is-becoming-a-nation-of-nowhere
+- Auron MacIntyre (The Blaze, via a NatCon PDF), about 1,100 words. Dropped: page furniture, a RELATED teaser with
+  its image description, a section tag ("AMNESTY") and the first copy of a pull quote repeated in the body. No bio;
+  brand cover. Title ״״אומה של רעיונות״, אומה בלי מקום״: the slogan keeps its quotation marks (it is the opponents'
+  phrase); "nation of nowhere" copied word for word was rejected.
+- Terms: propositional nation = ״האומה הרעיונית״; propositional nationhood = ״הלאומיות הרעיונית״; civic nationhood =
+  ״לאומיות אזרחית״; "nationalism" = ״לאומיות״, never ״לאומנות״. In the Jay quote "country" = ״המרחב״ (qc's ״הארץ״ rule).
+- Pass 2 (3 major, 23 minor): ״הפרוגרסיבים היחידים״ reads as "the only progressives" → ״היחיד הפרוגרסיבי״. "an
+  exercise in standardization" ≠ ״תרגיל״ (drill) nor ״מלאכה״ → ״תהליך של האחדה״. ״התנועה השמרנית״ can be heard as
+  the Masorti movement → ״המחנה השמרני האמריקני״. ״טרנסית״ is not in Dicta's lexicon → ״טרנסג׳נדרית״. ״קטגוריות
+  המפקד״ reads as "the commander's" → ״מפקד האוכלוסין״. ״שקרי״ implies intent where the English says "false". "if
+  allowed to continue" keeps "allowed". ״בעת החדשה״ is the historians' early-modern era, not "recent".
+- prepare.py again dropped a one-line paragraph (P4) from the section file.
