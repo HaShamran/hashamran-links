@@ -272,7 +272,11 @@
     "text": "We are excited to announce: Fr. Benedict Kiely, founder of Nasarean.org, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/kiely.jpg",
     "buffer_id": "6b1750c747d203cbe2ca1b59",
-    "scheduled_at": "2026-12-08T00:35:18+00:00"
+    "scheduled_at": "2026-12-08T00:35:18+00:00",
+    "status": "sent",
+    "live_at": "2026-12-10T14:03:52.497Z",
+    "link": "https://x.com/1304347141222039554/status/2131027118075048107",
+    "reported": "sent"
   },
   {
     "id": "pinkoski",
@@ -281,7 +285,11 @@
     "text": "We are excited to announce: Nathan Pinkoski, Senior Fellow at the Center for Renewing America, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/pinkoski.jpg",
     "buffer_id": "6b1750c7471145638be018df",
-    "scheduled_at": "2026-12-08T00:35:18+00:00"
+    "scheduled_at": "2026-12-08T00:35:18+00:00",
+    "status": "sent",
+    "live_at": "2026-12-10T18:05:09.218Z",
+    "link": "https://x.com/1304347141222039554/status/2131087837369884800",
+    "reported": "sent"
   },
   {
     "id": "reno",
@@ -290,7 +298,11 @@
     "text": "We are excited to announce: R.R. Reno, editor of First Things, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/reno.jpg",
     "buffer_id": "6b1750c8b97aa26dc90cebf9",
-    "scheduled_at": "2026-12-08T00:35:18+00:00"
+    "scheduled_at": "2026-12-08T00:35:18+00:00",
+    "status": "sent",
+    "live_at": "2026-12-10T23:02:14.351Z",
+    "link": "https://x.com/1304347141222039554/status/2131162602189336743",
+    "reported": "sent"
   },
   {
     "id": "peterson",
@@ -345,5 +357,32 @@
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/doyle.jpg",
     "buffer_id": "6b1a01aca087e453d724b2f4",
     "scheduled_at": "2026-12-10T01:34:33+00:00"
+  },
+  {
+    "id": "andrews",
+    "name": "Helen Andrews",
+    "due": "2026-12-13T14:00:00+00:00",
+    "text": "We are excited to announce: Helen Andrews (@herandrews) will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/andrews.jpg",
+    "buffer_id": "6b1b7c2d623bb285404821a2",
+    "scheduled_at": "2026-12-11T04:29:32+00:00"
+  },
+  {
+    "id": "wolfe",
+    "name": "William Wolfe",
+    "due": "2026-12-13T18:00:00+00:00",
+    "text": "We are excited to announce: William Wolfe (@WilliamWolfe), Founder and Executive Director of the Center for Baptist Leadership, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/wolfe.jpg",
+    "buffer_id": "6b1b7c2ed26164b7b9e6d7e1",
+    "scheduled_at": "2026-12-11T04:29:32+00:00"
+  },
+  {
+    "id": "bernstein",
+    "name": "Elle Bernstein",
+    "due": "2026-12-13T23:00:00+00:00",
+    "text": "We are excited to announce: Elle Bernstein will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/bernstein.jpg",
+    "buffer_id": "6b1b7c2ed26164b7b9e6d7e2",
+    "scheduled_at": "2026-12-11T04:29:32+00:00"
   }
 ]
