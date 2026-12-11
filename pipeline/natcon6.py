@@ -17,6 +17,7 @@ do_not_post.csv (id or name; never posted while listed). Nothing is posted when 
 at PAGES_URL/natcon6/cards/<file>, which is where Buffer fetches them.
 """
 import argparse
+import html
 import csv
 import datetime as dt
 import json
@@ -85,6 +86,45 @@ def needs_approval(sp):
 
 def is_blocked(sp, blocked):
     return sp["id"].lower() in blocked or sp["name"].lower() in blocked or needs_approval(sp)
+
+
+# Hadar, 2026-12-11: only people listed as speakers on the official site are posted. The site lists session
+# chairs (and anyone else) after a "Session Chairs" heading; they are not speakers.
+SITE_URL = "https://nationalconservatism.org/natcon-6-2027/"
+HONORIFIC = re.compile(r"^(senator|sen\.|rep\.|hon\.|fr\.|dr\.)\s+", re.I)
+PRESENTER = re.compile(r'<a[^>]+href="[^"]*/presenters/([^/"]+)/?"[^>]*>(.*?)</a>', re.I | re.S)
+
+
+def name_key(name):
+    """First initial and last name, lowercased, without honorifics or middle names: "Hon. Elbridge A. Colby" and
+    "Elbridge Colby" are the same person."""
+    words = HONORIFIC.sub("", " ".join(name.split())).replace("-", " ").lower().split()
+    return (words[0][0], words[-1]) if words else None
+
+
+def parse_site_speakers(page):
+    """name_key of everyone in the site's speaker list, stopping at the Session Chairs heading."""
+    page = re.split(r"session\s+chairs", page, maxsplit=1, flags=re.I)[0]
+    keys = set()
+    for slug, text in PRESENTER.findall(page):
+        keys.add(name_key(slug))
+        text = re.sub(r"<[^>]+>", " ", html.unescape(text))
+        text = re.split(r"featured speaker|beaconsfield|honoree", text, flags=re.I)[0]
+        keys.add(name_key(text))
+    keys.discard(None)
+    return keys
+
+
+def site_speakers():
+    """The official speaker list, or None if the site can't be read (then nothing new is scheduled)."""
+    try:
+        r = requests.get(SITE_URL, timeout=60, headers={"User-Agent": "Mozilla/5.0 (natcon6 poster)"})
+        r.raise_for_status()
+    except requests.RequestException as e:
+        print(f"speaker list: {e}", file=sys.stderr)
+        return None
+    keys = parse_site_speakers(r.text)
+    return keys if len(keys) >= 10 else None  # a page with almost no speakers is a broken page, not a real list
 
 
 def compose(sp, cfg):
@@ -186,6 +226,9 @@ def run(dry_run=False, now=None, buffer=None, is_up=card_is_up):
     speakers = load_speakers()
     log = load_json(STATE_FILE, [])
     blocked = load_blocked()
+    listed = site_speakers()
+    not_listed = [] if listed is None else [s for s in speakers if name_key(s["name"]) not in listed]
+    blocked = blocked | {s["id"].lower() for s in not_listed}
     by_id = {s["id"]: s for s in speakers}
     cancelled, cancel_failed = [], []
     for e in list(log):  # a speaker put on hold after being queued: take the post back out of Buffer
@@ -203,7 +246,7 @@ def run(dry_run=False, now=None, buffer=None, is_up=card_is_up):
                 print(json.dumps({"cancelled": e["id"]}))
             except tweets.BufferError as err:
                 cancel_failed.append(f"{e['name']} ({err})")
-    todo = plan(speakers, log, cfg, now, blocked)
+    todo = [] if listed is None else plan(speakers, log, cfg, now, blocked)
     sent, skipped = [], []
     channel = None
     for sp, at in todo:
@@ -226,6 +269,10 @@ def run(dry_run=False, now=None, buffer=None, is_up=card_is_up):
         print(json.dumps({"scheduled": entry}, ensure_ascii=False))
     st = status(speakers, log, cfg, now, blocked)
     st["cancelled_in_buffer"] = cancelled
+    st["not_listed_as_speaker"] = [s["name"] for s in not_listed]
+    if listed is None:
+        st["alerts"].insert(0, f"Could not read the speaker list at {SITE_URL}, so nothing new was scheduled. "
+                               "Posts already in Buffer still go out.")
     for c in cancel_failed:
         st["alerts"].insert(0, f"Could not remove the queued post for {c} from Buffer. Delete it in Buffer by hand.")
     if cancelled:

@@ -46,3 +46,10 @@ Hadar (2026-12-04): never post a sitting senator or member of Congress without H
 whose name or title says Senator, Sen., Rep., Representative, Congressman or Congresswoman is held automatically. To post
 one, Hadar approves that person and their `approved` column in speakers.csv is set to `yes`. If someone is put on hold
 after their post was queued, the next run deletes that post from Buffer.
+
+## Only listed speakers
+
+Every run reads the Confirmed Speakers list at https://nationalconservatism.org/natcon-6-2027/ (Hadar, 2026-12-11).
+Anyone in speakers.csv who isn't on it, including session chairs, is held, and a post already queued in Buffer for
+them is taken back out. If the page can't be read, nothing new is scheduled until it can; posts already in Buffer
+still go out. status.json lists the held people under `not_listed_as_speaker`.

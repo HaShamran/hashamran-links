@@ -1,8 +1,20 @@
 import datetime as dt
 from zoneinfo import ZoneInfo
 
+import pytest
+
 import natcon6
 from common import iso
+
+
+class Everyone:
+    def __contains__(self, k):
+        return True
+
+
+@pytest.fixture(autouse=True)
+def site_lists_everyone(monkeypatch):
+    monkeypatch.setattr(natcon6, "site_speakers", lambda: Everyone())
 
 CFG = {"handle": "NatConTalk", "timezone": "America/New_York", "slots": ["09:00", "13:00", "18:00"],
        "first_day": "2026-12-04", "last_day": "2027-01-10", "queue_ahead": 9, "link": "",
@@ -200,3 +212,48 @@ def test_queued_post_of_held_speaker_is_removed_from_buffer(tmp_path, monkeypatc
     _, st = natcon6.run(now=et(4, 12), buffer=b, is_up=lambda s: True)
     assert b.deleted == ["p1"] and st["cancelled_in_buffer"] == ["Senator X"]
     assert [e["id"] for e in natcon6.load_json(natcon6.STATE_FILE, [])] == ["ok"]
+
+
+PAGE = """<h2>Confirmed Speakers</h2>
+<a href="https://nationalconservatism.org/natcon-6-2027/presenters/jim-banks/">Sen. Jim Banks<br><span>Featured Speaker</span></a>
+<a href="/natcon-6-2027/presenters/elbridge-colby/">Hon. Elbridge A. Colby</a>
+<a href="/natcon-6-2027/presenters/r-r-reno/">R.R. Reno</a>
+<a href="/natcon-6-2027/presenters/calley-means/">Calley Means</a>
+<h2>Session Chairs</h2>
+<a href="/natcon-6-2027/presenters/luma-simms/">Luma Simms</a>"""
+
+
+def test_site_list_has_speakers_but_not_session_chairs():
+    keys = natcon6.parse_site_speakers(PAGE)
+    for name in ["Senator Jim Banks", "Elbridge Colby", "R.R. Reno", "Calley Means"]:
+        assert natcon6.name_key(name) in keys, name
+    assert natcon6.name_key("Luma Simms") not in keys
+
+
+def _run_setup(tmp_path, monkeypatch, speakers):
+    monkeypatch.setattr(natcon6, "STATE_FILE", tmp_path / "s.json")
+    monkeypatch.setattr(natcon6, "STATUS_FILE", tmp_path / "st.json")
+    monkeypatch.setattr(natcon6, "CARDS", tmp_path)
+    monkeypatch.setattr(natcon6, "load_config", lambda: CFG)
+    monkeypatch.setattr(natcon6, "load_speakers", lambda: speakers)
+    monkeypatch.setattr(natcon6, "load_blocked", lambda: set())
+    monkeypatch.setattr(natcon6, "alert", lambda m: True)
+    for s in speakers:
+        (tmp_path / f"{s['id']}.png").write_bytes(b"x")
+
+
+def test_only_listed_speakers_are_posted(tmp_path, monkeypatch):
+    sp = [{"id": "simms", "name": "Luma Simms"}, {"id": "means", "name": "Calley Means"}]
+    _run_setup(tmp_path, monkeypatch, sp)
+    monkeypatch.setattr(natcon6, "site_speakers", lambda: natcon6.parse_site_speakers(PAGE))
+    sent, st = natcon6.run(dry_run=True, now=et(3, 12), is_up=lambda s: True)
+    assert st["not_listed_as_speaker"] == ["Luma Simms"] and "Luma Simms" in st["do_not_post"]
+    assert natcon6.plan(sp, [], CFG, et(3, 12), {"simms"})[0][0]["id"] == "means"
+
+
+def test_nothing_new_is_scheduled_when_the_site_cannot_be_read(tmp_path, monkeypatch, capsys):
+    _run_setup(tmp_path, monkeypatch, [{"id": "means", "name": "Calley Means"}])
+    monkeypatch.setattr(natcon6, "site_speakers", lambda: None)
+    sent, st = natcon6.run(dry_run=True, now=et(3, 12), is_up=lambda s: True)
+    assert "would_schedule" not in capsys.readouterr().out
+    assert st["alerts"][0].startswith("Could not read the speaker list")
