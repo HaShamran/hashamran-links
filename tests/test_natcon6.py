@@ -257,3 +257,13 @@ def test_nothing_new_is_scheduled_when_the_site_cannot_be_read(tmp_path, monkeyp
     sent, st = natcon6.run(dry_run=True, now=et(3, 12), is_up=lambda s: True)
     assert "would_schedule" not in capsys.readouterr().out
     assert st["alerts"][0].startswith("Could not read the speaker list")
+
+
+def test_saved_speaker_list_matches_names_on_our_list(tmp_path):
+    f = tmp_path / "s.txt"
+    f.write_text("# header\nsenator-jim-banks\nfr-benedict-kiely\nr-r-reno\nelbridge-a-colby\n")
+    keys = natcon6.snapshot_speakers(f)
+    for name in ["Senator Jim Banks", "Fr. Benedict Kiely", "R.R. Reno", "Elbridge Colby"]:
+        assert natcon6.name_key(name) in keys, name
+    assert natcon6.name_key("Luma Simms") not in keys
+    assert natcon6.snapshot_speakers(tmp_path / "missing.txt") is None
