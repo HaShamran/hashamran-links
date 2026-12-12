@@ -311,7 +311,11 @@
     "text": "We are excited to announce: Matthew Peterson (@docMJP), Editor-in-Chief of Blaze Media, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/peterson.jpg",
     "buffer_id": "6b1884530ab8b19f261bc15b",
-    "scheduled_at": "2026-12-08T22:27:30+00:00"
+    "scheduled_at": "2026-12-08T22:27:30+00:00",
+    "status": "sent",
+    "live_at": "2026-12-11T14:04:21.407Z",
+    "link": "https://x.com/1304347141222039554/status/2131389627055354094",
+    "reported": "sent"
   },
   {
     "id": "simms",
@@ -320,7 +324,11 @@
     "text": "We are excited to announce: Luma Simms, Fellow at the Ethics and Public Policy Center, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/simms.jpg",
     "buffer_id": "6b1884536176b6b8641674ef",
-    "scheduled_at": "2026-12-08T22:27:30+00:00"
+    "scheduled_at": "2026-12-08T22:27:30+00:00",
+    "status": "sent",
+    "live_at": "2026-12-11T18:05:26.719Z",
+    "link": "https://x.com/1304347141222039554/status/2131450299239772631",
+    "reported": "sent"
   },
   {
     "id": "posobiec",
@@ -329,7 +337,11 @@
     "text": "We are excited to announce: Jack Posobiec (@JackPosobiec) will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/posobiec.jpg",
     "buffer_id": "6b1962482da881bfe6bc2d4e",
-    "scheduled_at": "2026-12-09T14:14:31+00:00"
+    "scheduled_at": "2026-12-09T14:14:31+00:00",
+    "status": "sent",
+    "live_at": "2026-12-11T23:02:36.862Z",
+    "link": "https://x.com/1304347141222039554/status/2131525084158243280",
+    "reported": "sent"
   },
   {
     "id": "means",
@@ -384,5 +396,32 @@
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/bernstein.jpg",
     "buffer_id": "6b1b7c2ed26164b7b9e6d7e2",
     "scheduled_at": "2026-12-11T04:29:32+00:00"
+  },
+  {
+    "id": "davis",
+    "name": "Chase Davis",
+    "due": "2026-12-14T14:00:00+00:00",
+    "text": "We are excited to announce: Chase Davis, Lead Pastor of The Well Church in Boulder, CO, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/davis.jpg",
+    "buffer_id": "6b1ccb486424bceeb2f8459c",
+    "scheduled_at": "2026-12-12T04:19:18+00:00"
+  },
+  {
+    "id": "deavel",
+    "name": "David Deavel",
+    "due": "2026-12-14T18:00:00+00:00",
+    "text": "We are excited to announce: David Deavel, Associate Professor of Theology at the University of St. Thomas, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/deavel.jpg",
+    "buffer_id": "6b1ccb49e4127730e13e61a8",
+    "scheduled_at": "2026-12-12T04:19:18+00:00"
+  },
+  {
+    "id": "fry",
+    "name": "William Fry",
+    "due": "2026-12-14T23:00:00+00:00",
+    "text": "We are excited to announce: William Fry will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/fry.jpg",
+    "buffer_id": "6b1ccb4a669944ad5fb2f8cb",
+    "scheduled_at": "2026-12-12T04:19:18+00:00"
   }
 ]
