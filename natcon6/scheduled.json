@@ -350,7 +350,11 @@
     "text": "We are excited to announce: Calley Means (@calleymeans) will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/means.jpg",
     "buffer_id": "6b1962493d4cbb6b7bdb5784",
-    "scheduled_at": "2026-12-09T14:14:31+00:00"
+    "scheduled_at": "2026-12-09T14:14:31+00:00",
+    "status": "sent",
+    "live_at": "2026-12-12T14:02:47.807Z",
+    "link": "https://x.com/1304347141222039554/status/2131751621738516784",
+    "reported": "sent"
   },
   {
     "id": "lonsdale",
@@ -359,7 +363,11 @@
     "text": "We are excited to announce: Joe Lonsdale (@JTLonsdale), Founder and Managing Partner at 8VC, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/lonsdale.jpg",
     "buffer_id": "6b1a01ab59e95c301961d739",
-    "scheduled_at": "2026-12-10T01:34:33+00:00"
+    "scheduled_at": "2026-12-10T01:34:33+00:00",
+    "status": "sent",
+    "live_at": "2026-12-12T18:03:47.812Z",
+    "link": "https://x.com/1304347141222039554/status/2131812272452280533",
+    "reported": "sent"
   },
   {
     "id": "doyle",
@@ -368,7 +376,11 @@
     "text": "We are excited to announce: John Doyle (@JohnDoyle), host of The John Doyle Show on Blaze Media, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/doyle.jpg",
     "buffer_id": "6b1a01aca087e453d724b2f4",
-    "scheduled_at": "2026-12-10T01:34:33+00:00"
+    "scheduled_at": "2026-12-10T01:34:33+00:00",
+    "status": "sent",
+    "live_at": "2026-12-12T23:01:48.391Z",
+    "link": "https://x.com/1304347141222039554/status/2131887268952498280",
+    "reported": "sent"
   },
   {
     "id": "andrews",
@@ -423,5 +435,32 @@
     "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/fry.jpg",
     "buffer_id": "6b1ccb4a669944ad5fb2f8cb",
     "scheduled_at": "2026-12-12T04:19:18+00:00"
+  },
+  {
+    "id": "galardi",
+    "name": "Jennifer Galardi",
+    "due": "2026-12-15T14:00:00+00:00",
+    "text": "We are excited to announce: Jennifer Galardi, Senior Policy Analyst at The Heritage Foundation, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/galardi.jpg",
+    "buffer_id": "6b1e0a7a576400542851ad77",
+    "scheduled_at": "2026-12-13T03:01:12+00:00"
+  },
+  {
+    "id": "greene",
+    "name": "Russ Greene",
+    "due": "2026-12-15T18:00:00+00:00",
+    "text": "We are excited to announce: Russ Greene, Executive Director of the Prime Mover Institute, will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/greene.jpg",
+    "buffer_id": "6b1e0a7ccc218f1d977de258",
+    "scheduled_at": "2026-12-13T03:01:12+00:00"
+  },
+  {
+    "id": "kurtz",
+    "name": "Devon Kurtz",
+    "due": "2026-12-15T23:00:00+00:00",
+    "text": "We are excited to announce: Devon Kurtz will address NatCon 6 in Washington, DC, January 11-13.\n\nDon't miss the conservative event of the year! Register here: https://nationalconservatism.org/natcon-6-2027/",
+    "image": "https://hashamran.github.io/hashamran-links/natcon6/cards/kurtz.jpg",
+    "buffer_id": "6b1e0a7d2efac0defcf144ee",
+    "scheduled_at": "2026-12-13T03:01:12+00:00"
   }
 ]
