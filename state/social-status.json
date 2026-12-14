@@ -1,12 +1,19 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-12-14#2",
+    "slug": "2026-08-06-simms-the-catholic-church-must-learn-to-speak-to-americas-hebraic-spirit",
+    "quote": 1,
+    "text": "״כך התגלגלה אמריקה להיות השוטר של העולם: לא מתוך אמונה שהעולם רחוק כמה צעדים בלבד מאוטופיה ליברלית־דמוקרטית, אלא מתוך תחושה מולדת שהאדם נפול [...]״ לומה סימס.\n\nhttps://hashamran.github.io/hashamran-links/2026-08-06-simms-the-catholic-church-must-learn-to-speak-to-americas-hebraic-spirit.html",
+    "at": "2026-12-14T19:05:24+00:00",
+    "buffer_id": "6b203df522b5db086d400697"
+  },
   "alerts": [
-    "2026-08-05-stepman-the-fall-of-a-dei-darling-reveals-why-universities-wont-reform-themselves has waited 4d 14h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-08-07-petti-trump-says-he-took-venezuelas-oil-heres-what-actually-happened has waited 4d 14h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-05-stepman-the-fall-of-a-dei-darling-reveals-why-universities-wont-reform-themselves has waited 4d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-07-petti-trump-says-he-took-venezuelas-oil-heres-what-actually-happened has waited 4d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-08-07-sapir-where-did-gender-identity-come-from has waited 4d 14h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-12-03-macintyre-the-nation-of-ideas-is-becoming-a-nation-of-nowhere has waited 3d 14h to be published: check that dud is on and signed in to Substack (run login.cmd)"
+    "2026-12-03-macintyre-the-nation-of-ideas-is-becoming-a-nation-of-nowhere has waited 3d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)"
   ],
   "substack_unreachable": true
 }
