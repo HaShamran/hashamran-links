@@ -1,10 +1,11 @@
-# Confirmed Speakers on https://nationalconservatism.org/natcon-6-2027/ as of 2026-12-11 (session chairs left out).
+# Confirmed Speakers on https://nationalconservatism.org/natcon-6-2027/ as of 2026-12-15 (session chairs left out).
 # Used when the live page can't be read from GitHub Actions. Refresh it when new speakers are added.
 senator-jim-banks
 senator-mike-lee
 senator-eric-schmitt
 joe-lonsdale
 rep-jim-jordan
+riley-m-moore
 brendan-carr
 elbridge-a-colby
 paul-gottfried
@@ -18,7 +19,6 @@ rachel-bovard
 danny-burmawi
 elle-bernstein
 will-chamberlain
-victoria-coates
 ken-cuccinelli
 chase-davis
 steve-deace
@@ -36,6 +36,7 @@ tom-klingenstein
 michael-knowles
 devon-kurtz
 daniel-mccarthy
+sean-mcmeekin
 calley-means
 amanda-milius
 wade-miller
