@@ -2055,5 +2055,56 @@
   "he": "המחנה השמרני (האמריקני)",
   "avoid": [],
   "note": "התנועה השמרנית can read as Masorti Judaism"
+ },
+ {
+  "en": "White House chief of staff",
+  "he": "ראש הסגל בבית הלבן"
+ },
+ {
+  "en": "homeland security adviser",
+  "he": "היועץ לביטחון המולדת"
+ },
+ {
+  "en": "Homeland Security Council",
+  "he": "המועצה לביטחון המולדת"
+ },
+ {
+  "en": "national cyber director",
+  "he": "מנהל הסייבר הלאומי"
+ },
+ {
+  "en": "U.S. Park Police",
+  "he": "משטרת הפארקים של ארצות הברית"
+ },
+ {
+  "en": "Situation Room",
+  "he": "חדר המצב"
+ },
+ {
+  "en": "Nationalists (Spanish Civil War)",
+  "he": "הלאומיים",
+  "avoid": [
+   "הלאומנים"
+  ],
+  "note": "house rule: never לאומן"
+ },
+ {
+  "en": "firewall (against a party, German Brandmauer)",
+  "he": "חומת אש"
+ },
+ {
+  "en": "Catalan(s)",
+  "he": "קטלאני/קטלאנים",
+  "avoid": [
+   "קטלונים"
+  ]
+ },
+ {
+  "en": "cudgel",
+  "he": "כלי נשק",
+  "avoid": [
+   "אלה"
+  ],
+  "note": "unvocalized אלה reads as 'these'"
  }
 ]

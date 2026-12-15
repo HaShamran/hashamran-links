@@ -953,7 +953,8 @@
     "date": "December 6, 2026",
     "context": "Steve Sailer, “John Wayne and Military Service” Steve Sailer's Substack , December 6, 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
-    "status": "queued"
+    "status": "paywalled",
+    "note": "2026-12-15: paid-subscribers-only Substack post by Steve Sailer (\"PAID\", \"Paywall here.\" mid-text); the NatCon PDF is a subscriber copy. No bypass."
   },
   {
     "url": "https://nationalconservatism.org/wp-content/uploads/2026/12/How-Stephen-Miller-Learned-to-Bend-the-Government-Bureaucracy-to-His-Will-WSJ.pdf",
@@ -963,7 +964,8 @@
     "date": "December 5, 2026",
     "context": "Philip Wegmann, “How Stephen Miller Learned to Bend the Government Bureaucracy to His Will” The Wall Street Journal , December 5, 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
-    "status": "queued"
+    "status": "translated",
+    "post": "posts/2026-12-05-wegmann-how-stephen-miller-learned-to-bend-the-government-bureaucracy-to-his-will/post.json"
   },
   {
     "url": "https://dailywire.com/news/immigrants-from-one-country-are-on-welfare-but-live-better-than-you",
@@ -973,7 +975,8 @@
     "date": "December 9, 2026",
     "context": "Luke Rosiak, “81% Of Immigrants From One Tiny Asian Country Are On Welfare, But They Live Better Than You” Daily Wire , December 9, 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
-    "status": "queued"
+    "status": "skipped",
+    "note": "2026-12-15: names little-known private individuals (refugee home-care business owners) as Medicaid scammers; house rule holds such accusations"
   },
   {
     "url": "https://chroniclesmagazine.org/view/hold-fast",
@@ -983,7 +986,8 @@
     "date": "December 2026",
     "context": "Wade Miller, “Hold Fast” Chronicles , December 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
-    "status": "queued"
+    "status": "skipped",
+    "note": "2026-12-15: casts Muslims as a group as Christianity's enemy and says Muslim officeholders cannot truly take the oath of office; collective accusation against a religious group, not right for השמרן"
   },
   {
     "url": "https://americanmind.org/salvo/the-medias-eternal-far-right-trope",
@@ -993,7 +997,8 @@
     "date": "December 4, 2026",
     "context": "Daniel J. Mahoney, “The Media’s Eternal “Far-Right” Trope” The American Mind , December 4, 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
-    "status": "queued"
+    "status": "translated",
+    "post": "posts/2026-12-04-mahoney-the-medias-eternal-far-right-trope/post.json"
   },
   {
     "url": "https://heritage.org/marriage-and-family/report/republican-motherhood-the-cornerstone-american-greatness",

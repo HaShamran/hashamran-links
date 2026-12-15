@@ -1040,3 +1040,25 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   המפקד״ reads as "the commander's" → ״מפקד האוכלוסין״. ״שקרי״ implies intent where the English says "false". "if
   allowed to continue" keeps "allowed". ״בעת החדשה״ is the historians' early-modern era, not "recent".
 - prepare.py again dropped a one-line paragraph (P4) from the section file.
+
+### 2026-12-15 · 2026-12-05-wegmann-how-stephen-miller-learned-to-bend-the-government-bureaucracy-to-his-will
+- Philip Wegmann (Wall Street Journal news feature, via a NatCon PDF), about 1,530 words. Dropped: WSJ page furniture,
+  photo captions, "Most Popular" and "Further Reading" inserts that split sentences mid-line. Bio from the PDF's own
+  author box. Brand cover. Title ״כך למד סטיבן מילר להכפיף את הביורוקרטיה״ keeps "learned" (the years of preparation).
+- Terms: chief of staff = ״ראש הסגל״; homeland security adviser = ״היועץ לביטחון המולדת״; Homeland Security Council =
+  ״המועצה לביטחון המולדת״; national cyber director = ״מנהל הסייבר הלאומי״; Park Police = ״משטרת הפארקים״.
+  populist = ״פופוליסטי״ (US-POLITICS.md), not ״עממי״: my brief had it wrong.
+- Pass 2 (1 major, 17 minor): a paraphrase ("called the Park Police Trump's secret weapon") must not get quotation
+  marks. "pressed pause" = ״השהה״, not ״עצר״. "record" ≠ ״מורשת״ (legacy). ״רשימת מבקריו... רואה בו״ is a calque and
+  unvocalized ״מפלגת״ reads as "a party" → ״מי שמפלג את הציבור״. "a clear break from" → ״שונה בתכלית מ״. Jan. 6 = ״בקפיטול״,
+  not ״גבעת הקפיטול״. ״תוכנית״ → ״תכנית״ (the glossary; qc blocks it). qc also needed 6 different connectives in
+  news copy (אמנם/ואולם, אך, עם זאת, שכן, לא זו בלבד... אלא, אפוא).
+
+### 2026-12-15 · 2026-12-04-mahoney-the-medias-eternal-far-right-trope
+- Daniel J. Mahoney (The American Mind), about 980 words; footer and related-post images dropped. Bio and photo from
+  the page; book title translated with the English in parentheses.
+- Terms: Spanish Civil War "Nationalists" = ״הלאומיים״ (never ״לאומנים״); far-right = ״הימין הקיצוני״; firewall
+  (German Brandmauer) = ״חומת אש״; "the 'centrist' establishment" = ״ממסד ה״מרכז״״ (״הממסד ה״מרכזי״״ reads as "main").
+- Pass 2 (2 major, 14 minor): ״באלה״ (cudgel) in a subtitle reads first as ״באֵלֶּה״: a homograph, caught only by the
+  reviewer since the back-translator already knew the sense. Catalans = ״קטלאנים״. "if there was one" is emphatic,
+  not doubt. Fix-checker caught an added fact ("descendants of the expelled" for "of Spanish descent").
