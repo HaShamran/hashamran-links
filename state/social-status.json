@@ -1,9 +1,16 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-12-15#2",
+    "slug": "2026-08-05-stepman-the-fall-of-a-dei-darling-reveals-why-universities-wont-reform-themselves",
+    "quote": 1,
+    "text": "״הממסד האקדמי בבריטניה אינו מזועזע מכך שאחד מחוקריו הבכירים נחשף. הבעיה, כפי שהוא מפרש אותה כעת, היא שכמה אנשים שמו לב ואמרו משהו.״ ג׳ארט סטפמן על פרשת ארדיי.\n\nhttps://hashamran.github.io/hashamran-links/2026-08-05-stepman-the-fall-of-a-dei-darling-reveals-why-universities-wont-reform-themselves.html",
+    "at": "2026-12-15T19:35:24+00:00",
+    "buffer_id": "6b21967d4a64895771e9b64d"
+  },
   "alerts": [
-    "2026-08-07-sapir-where-did-gender-identity-come-from has waited 5d 14h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-07-sapir-where-did-gender-identity-come-from has waited 5d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-12-03-macintyre-the-nation-of-ideas-is-becoming-a-nation-of-nowhere has waited 4d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)"
   ],
   "substack_unreachable": true
