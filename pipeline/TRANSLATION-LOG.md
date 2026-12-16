@@ -1062,3 +1062,25 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
 - Pass 2 (2 major, 14 minor): ״באלה״ (cudgel) in a subtitle reads first as ״באֵלֶּה״: a homograph, caught only by the
   reviewer since the back-translator already knew the sense. Catalans = ״קטלאנים״. "if there was one" is emphatic,
   not doubt. Fix-checker caught an added fact ("descendants of the expelled" for "of Spanish descent").
+
+### 2026-12-16 · 2026-12-09-rosiak-81-of-immigrants-from-one-tiny-asian-country-are-on-welfare-but-they-live-better-than-you
+- Luke Rosiak (Daily Wire), about 2,100 words. Skipped on 15 Dec as naming private people; Hadar cleared it ("nothing
+  wrong with these pieces"). Dropped the "Read Part 1" teaser and the closing video plug. Captions folded into image
+  alt text; no bio. Title ״הפליטים מבהוטן ומכרה הזהב של מדיקייד״.
+- Terms: Medicaid = ״מדיקייד״ (US-POLITICS.md; Hebrew Wikipedia has ״מדיקאייד״, but the house table wins for programs);
+  home care = ״סיעוד ביתי״; food stamps = ״תלושי מזון״; chumps = ״פראיירים״; Dauphin = ״דאופין״.
+- Pass 2 (2 major, 18 minor): ״תושבי בהוטן מעל גיל 60״ reads as residents of the country → ״בני בהוטן״. A pronoun
+  slip (״ישלם לה״ for "paid [the family]") moved a money claim onto a named private person: with named people, check
+  every pronoun. "multiple DUIs" ≠ ״הורשעו״ (convicted). ״ברווחה״ in a title reads "in comfort", not "on welfare".
+  ״ים אדום״ alone can read as the Red Sea → ״ים של אדום״. ״העולים החדשים״ is for Jewish immigrants.
+- qc bug: the glossary avoid-string ״רגל רבוע״ also matches the correct ״רגל רבועה״, so ״רגל מרובעת״ was used.
+
+### 2026-12-16 · 2026-12-01-miller-hold-fast
+- Wade Miller (Chronicles), about 1,950 words; also cleared by Hadar on 15 Dec. The deck went into the subtitle;
+  flourish separators dropped. No bio. Galatians 6:9 rendered in New Testament Hebrew style.
+- Terms: Red-Green Alliance = ״הברית האדומה־ירוקה״; pro-lifers = ״מתנגדי הפלות (״פרו־לייף״)״; take the oath of office =
+  ״יישבעו אמונים עם כניסתם לתפקיד״.
+- Pass 2 (3 major, 13 minor): ״הפסד פשוט אינו אפשרות״ reads "a simple loss" → ״אינו בא בחשבון כלל״. A one-word title
+  (״החזיקו מעמד״) needs a second half that says what the piece is about. ״תוצאה של בחירות אחת״ clashes in number →
+  ״מערכת בחירות אחת״. "woke" was dropped at its first use. The reviewer flagged ״שום דבר מזה לא יהיה קל.״ as added,
+  but it is in the source: prepare.py dropped the one-line paragraph again.

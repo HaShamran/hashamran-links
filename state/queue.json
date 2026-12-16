@@ -975,8 +975,9 @@
     "date": "December 9, 2026",
     "context": "Luke Rosiak, “81% Of Immigrants From One Tiny Asian Country Are On Welfare, But They Live Better Than You” Daily Wire , December 9, 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
-    "status": "queued",
-    "note": "2026-12-15: Hadar cleared it (\"nothing wrong with these pieces\"); translate, do not skip or hold"
+    "status": "translated",
+    "note": "2026-12-15: Hadar cleared it (\"nothing wrong with these pieces\"); translate, do not skip or hold",
+    "post": "posts/2026-12-09-rosiak-81-of-immigrants-from-one-tiny-asian-country-are-on-welfare-but-they-live-better-than-you/post.json"
   },
   {
     "url": "https://chroniclesmagazine.org/view/hold-fast",
@@ -986,8 +987,9 @@
     "date": "December 2026",
     "context": "Wade Miller, “Hold Fast” Chronicles , December 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
-    "status": "queued",
-    "note": "2026-12-15: Hadar cleared it (\"nothing wrong with these pieces\"); translate, do not skip or hold"
+    "status": "translated",
+    "note": "2026-12-15: Hadar cleared it (\"nothing wrong with these pieces\"); translate, do not skip or hold",
+    "post": "posts/2026-12-01-miller-hold-fast/post.json"
   },
   {
     "url": "https://americanmind.org/salvo/the-medias-eternal-far-right-trope",

@@ -2102,9 +2102,42 @@
  {
   "en": "cudgel",
   "he": "כלי נשק",
+  "note": "in a title or subtitle, unvocalized אלה reads as 'these'; prefer כלי נשק"
+ },
+ {
+  "en": "Medicaid",
+  "he": "מדיקייד",
   "avoid": [
-   "אלה"
+   "מדיקאייד"
   ],
-  "note": "unvocalized אלה reads as 'these'"
+  "note": "US-POLITICS.md house form"
+ },
+ {
+  "en": "home care / home health (Medicaid)",
+  "he": "סיעוד ביתי"
+ },
+ {
+  "en": "food stamps",
+  "he": "תלושי מזון"
+ },
+ {
+  "en": "newcomers (refugees, immigrants)",
+  "he": "הבאים החדשים",
+  "avoid": [
+   "העולים החדשים"
+  ],
+  "note": "עולים is for Jewish immigrants to Israel"
+ },
+ {
+  "en": "Red-Green Alliance",
+  "he": "הברית האדומה־ירוקה"
+ },
+ {
+  "en": "pro-lifers",
+  "he": "מתנגדי הפלות (״פרו־לייף״)"
+ },
+ {
+  "en": "oath of office",
+  "he": "שבועת האמונים עם הכניסה לתפקיד"
  }
 ]
