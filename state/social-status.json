@@ -1,10 +1,17 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-12-16#2",
+    "slug": "2026-08-07-sapir-where-did-gender-identity-come-from",
+    "quote": 0,
+    "text": "״עד מהרה התברר כי ענייני הטרנסג׳נדרים שונים מן היסוד. [...] הזהות המגדרית היא כיום נטל בחירות כבד על הדמוקרטים.״ ליאור ספיר ב־City Journal.\n\nhttps://hashamran.github.io/hashamran-links/2026-08-07-sapir-where-did-gender-identity-come-from.html",
+    "at": "2026-12-16T19:05:23+00:00",
+    "buffer_id": "6b22e0f41ec38a1df2346f1d"
+  },
   "alerts": [
     "2026-12-04-mahoney-the-medias-eternal-far-right-trope has waited 1d 14h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-12-05-wegmann-how-stephen-miller-learned-to-bend-the-government-bureaucracy-to-his-will has waited 1d 14h to be published: check that dud is on and signed in to Substack (run login.cmd)"
+    "2026-12-05-wegmann-how-stephen-miller-learned-to-bend-the-government-bureaucracy-to-his-will has waited 1d 15h to be published: check that dud is on and signed in to Substack (run login.cmd)"
   ],
   "substack_unreachable": true
 }
