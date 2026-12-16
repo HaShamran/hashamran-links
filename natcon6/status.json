@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T11:40:41+00:00",
+  "checked_at": "2026-12-16T05:05:05+00:00",
   "speakers": 44,
   "do_not_post": [
     "Yoram Hazony",
@@ -50,7 +50,7 @@
     "Matthew Peterson at 2026-12-07T14:00:00+00:00: An unknown error has occurred. Please retry the post again, and get in touch if this persists."
   ],
   "scheduled": 40,
-  "waiting_in_buffer": 4,
+  "waiting_in_buffer": 1,
   "left": 0,
   "open_slots": 77,
   "alerts": [],
