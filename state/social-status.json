@@ -1,10 +1,11 @@
 {
   "newly_live": [],
-  "relays_written": [],
+  "relays_written": [
+    "2026-12-03-macintyre-the-nation-of-ideas-is-becoming-a-nation-of-nowhere"
+  ],
   "tweet": null,
   "alerts": [
-    "2026-12-03-macintyre-the-nation-of-ideas-is-becoming-a-nation-of-nowhere has waited 5d 6h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-12-04-mahoney-the-medias-eternal-far-right-trope has waited 1d 5h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-12-04-mahoney-the-medias-eternal-far-right-trope has waited 1d 6h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-12-05-wegmann-how-stephen-miller-learned-to-bend-the-government-bureaucracy-to-his-will has waited 1d 6h to be published: check that dud is on and signed in to Substack (run login.cmd)"
   ],
   "substack_unreachable": true
