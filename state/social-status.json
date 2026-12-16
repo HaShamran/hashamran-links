@@ -1,18 +1,13 @@
 {
   "newly_live": [],
-  "relays_written": [],
-  "tweet": {
-    "slot": "2026-12-16#0",
-    "slug": "2026-08-05-stepman-the-fall-of-a-dei-darling-reveals-why-universities-wont-reform-themselves",
-    "quote": 2,
-    "text": "״אל תשכחו את טירוף הווֹק של העשור האחרון, ואל תשכחו מה נדרש כדי לעצור אותו.״ ג׳ארט סטפמן.\n\nhttps://hashamran.github.io/hashamran-links/2026-08-05-stepman-the-fall-of-a-dei-darling-reveals-why-universities-wont-reform-themselves.html",
-    "at": "2026-12-16T09:05:40+00:00",
-    "buffer_id": "6b225464434bb1a60017bc60"
-  },
+  "relays_written": [
+    "2026-08-07-sapir-where-did-gender-identity-come-from"
+  ],
+  "tweet": null,
   "alerts": [
-    "2026-08-07-sapir-where-did-gender-identity-come-from has waited 6d 4h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-12-03-macintyre-the-nation-of-ideas-is-becoming-a-nation-of-nowhere has waited 5d 5h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-12-04-mahoney-the-medias-eternal-far-right-trope has waited 1d 4h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-12-04-mahoney-the-medias-eternal-far-right-trope has waited 1d 5h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-12-05-wegmann-how-stephen-miller-learned-to-bend-the-government-bureaucracy-to-his-will has waited 1d 5h to be published: check that dud is on and signed in to Substack (run login.cmd)"
-  ]
+  ],
+  "substack_unreachable": true
 }
