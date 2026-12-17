@@ -1,14 +1,7 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": {
-    "slot": "2026-12-17#1",
-    "slug": "2026-12-04-mahoney-the-medias-eternal-far-right-trope",
-    "quote": 0,
-    "text": "״האמת היא שבעיני התקשורת המרכזית יש רק ״ימין קיצוני״, ולעולם לא ״שמאל קיצוני״.״ דניאל ג׳. מהוני ב־The American Mind.\n\nhttps://hashamran.github.io/hashamran-links/2026-12-04-mahoney-the-medias-eternal-far-right-trope.html",
-    "at": "2026-12-17T14:05:23+00:00",
-    "buffer_id": "6b23ec257349f11e56e656ef"
-  },
+  "tweet": null,
   "alerts": [
     "2026-12-01-miller-hold-fast has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-12-09-rosiak-81-of-immigrants-from-one-tiny-asian-country-are-on-welfare-but-they-live-better-than-you has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)"
