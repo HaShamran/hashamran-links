@@ -1010,7 +1010,8 @@
     "date": "November 30, 2026",
     "context": "Mary Cuff, “Republican Motherhood: The Cornerstone of American Greatness” The Heritage Foundation , November 30, 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
-    "status": "queued"
+    "status": "failed",
+    "note": "2026-12-17: same Heritage report extraction bug as Papadopoulos and Hammill: text split at footnote pop-ups and italic spans, words lost before them (e.g. the lead-in to the Great Seal motto and the Lewis quote); heritage.org refuses a direct fetch"
   },
   {
     "url": "https://nationalreview.com/article/jd-vance-imports-a-european-political-tradition",
@@ -1020,7 +1021,8 @@
     "date": "December 4, 2026",
     "context": "Rich Lowry, “JD Vance Imports a European Political Tradition” National Review , December 4, 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
-    "status": "queued"
+    "status": "paywalled",
+    "note": "2026-12-17: National Review sign-in wall after 2 paragraphs (\"Create a free account or log in to keep reading\"); no bypass"
   },
   {
     "url": "https://mag.commonplace.org/p/vice-president-vance-the-era-of-rationalization",
@@ -1030,7 +1032,8 @@
     "date": "December 4, 2026",
     "context": "J.D. Vance, “The Era of Rationalization Is Over” Commonplace , December 4, 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
-    "status": "queued"
+    "status": "translated",
+    "post": "posts/2026-12-04-vance-the-era-of-rationalization-is-over/post.json"
   },
   {
     "url": "https://thenationalpulse.com/analysis-post/special-report-hungarys-dark-horse-in-the-deadlocked-un-secretary-general-race",
@@ -1040,7 +1043,8 @@
     "date": "December 2, 2026",
     "context": "Analysis, “Hungary’s Dark Horse in The Deadlocked UN Secretary General Race” The National Pulse , December 2, 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
-    "status": "queued"
+    "status": "translated",
+    "post": "posts/2026-12-02-nationalpulse-hungarys-dark-horse-in-the-deadlocked-un-secretary-general-race/post.json"
   },
   {
     "url": "https://dailysignal.com/2026/12/03/woke-is-back-lhttps://www.dailysignal.com/2026/12/03/woke-is-back-left-attack-on-john-wayne/eft-attack-on-john-wayne",

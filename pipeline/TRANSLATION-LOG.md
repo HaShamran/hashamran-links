@@ -1084,3 +1084,27 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   (״החזיקו מעמד״) needs a second half that says what the piece is about. ״תוצאה של בחירות אחת״ clashes in number →
   ״מערכת בחירות אחת״. "woke" was dropped at its first use. The reviewer flagged ״שום דבר מזה לא יהיה קל.״ as added,
   but it is in the source: prepare.py dropped the one-line paragraph again.
+
+### 2026-12-17 · 2026-12-04-vance-the-era-of-rationalization-is-over
+- JD Vance's Samford University speech (Commonplace), about 5,900 words. Reader comments dropped; the caption became
+  the image alt text. The source itself repeats part of P21 in P23 and a sentence of P55 in P49: kept. Scripture: Genesis
+  3:6 in the original Hebrew; John 8:32, Galatians 5:13 and 6:9 in Hebrew NT style. Tolkien's last line ״ובכן, חזרתי״.
+- Name: ״ג׳יי. די. ואנס״ (Hebrew Wikipedia and six earlier posts), not ״ג׳יי די ואנס״. Samford needs ״שבאלבמה״: the
+  back-translator read it as Stanford. Birmingham = ״ברמינגהאם שבאלבמה״.
+- Title ״עידן התירוצים תם״: ״רציונליזציה״ alone in a title reads as economic streamlining or rationalism.
+- Terms: super intelligence = ״בינת־על״; universal destination of goods = ״הייעוד האוניברסלי של הטובין״; wage slaves =
+  ״עבדי שכר״; "the legislature" (Congress) = ״הקונגרס״; "in our own country" = ״במולדתנו״ (not ״בארצנו שלנו״: double
+  possessive). Several ״בארץ הזאת״ for the US were rewritten before qc.
+- Pass 2 (2 major, 30 minor): "fight for American health care" ≠ ״בריאותם״ (their health). Fix-checker: ״במקרה טוב״ means
+  "at best", not "by chance"; ״חתרני״ is subversive, not pernicious; ״להסיח את הדעת מ״ is reflexive → ״את תשומת הלב״.
+- Not translated today: Heritage "Republican Motherhood" (failed: the known Heritage extraction bug, text lost around
+  footnotes and italic spans) and Lowry's NR column on Vance (paywalled, sign-in wall).
+
+### 2026-12-17 · 2026-12-02-nationalpulse-hungarys-dark-horse-in-the-deadlocked-un-secretary-general-race
+- The National Pulse analysis, no named author (credited to the editors), about 950 words; Pulse+ box and comments
+  dropped. Brand cover.
+- Terms: Security Council straw-poll "encourage" / "discourage" = ״עידוד״ / ״אי־עידוד״ (״ריפוי ידיים״ is an idiom, not a
+  ballot option); maverick = ״שובר מוסכמות״ (״עצמאי״ reads "self-employed"); "orthodoxies" = ״דוגמות״ (״אורתודוקסיות״ reads
+  as Jewish Orthodoxy); "nationalist reformer" = ״רפורמטור לאומי״.
+- Pass 2 (1 major, 16 minor): a title ״...במרוץ לאו״ם״ must say the race is for Secretary-General. "Sources told this
+  publication" must not become ״אמרו לנו״: on השמרן it reads as our own scoop; name the outlet. "understands" is a hedge.

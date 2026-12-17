@@ -2139,5 +2139,43 @@
  {
   "en": "oath of office",
   "he": "שבועת האמונים עם הכניסה לתפקיד"
+ },
+ {
+  "en": "JD Vance",
+  "he": "ג׳יי. די. ואנס",
+  "note": "Hebrew Wikipedia"
+ },
+ {
+  "en": "super intelligence (SI)",
+  "he": "בינת־על"
+ },
+ {
+  "en": "universal destination of goods",
+  "he": "הייעוד האוניברסלי של הטובין"
+ },
+ {
+  "en": "wage slaves",
+  "he": "עבדי שכר"
+ },
+ {
+  "en": "straw poll (UN Security Council)",
+  "he": "הצבעת גישוש"
+ },
+ {
+  "en": "encourage / discourage votes (UN SG selection)",
+  "he": "קולות ״עידוד״ / ״אי־עידוד״",
+  "avoid": [
+   "ריפוי ידיים"
+  ]
+ },
+ {
+  "en": "maverick",
+  "he": "שובר מוסכמות",
+  "note": "עצמאי reads as self-employed"
+ },
+ {
+  "en": "orthodoxies (prevailing dogmas)",
+  "he": "הדוגמות השולטות",
+  "note": "אורתודוקסיות reads as Jewish Orthodoxy"
  }
 ]
