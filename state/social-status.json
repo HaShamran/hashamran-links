@@ -1,18 +1,10 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": {
-    "slot": "2026-12-17#0",
-    "slug": "2026-12-05-wegmann-how-stephen-miller-learned-to-bend-the-government-bureaucracy-to-his-will",
-    "quote": 0,
-    "text": "״מילר הוא האיש שעוקף את כל זה. הוא פשוט מכיר את המערכת.״ סטיב באנון על האופן שבו ראש הסגל החדש של טראמפ עוקף את הביורוקרטיה.\n\nhttps://hashamran.github.io/hashamran-links/2026-12-05-wegmann-how-stephen-miller-learned-to-bend-the-government-bureaucracy-to-his-will.html",
-    "at": "2026-12-17T09:05:22+00:00",
-    "buffer_id": "6b23a5d339e4a5cb3fdd85ac"
-  },
+  "tweet": null,
   "alerts": [
     "2026-12-01-miller-hold-fast has waited 1d 5h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-12-04-mahoney-the-medias-eternal-far-right-trope has waited 2d 4h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-12-04-mahoney-the-medias-eternal-far-right-trope has waited 2d 5h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-12-09-rosiak-81-of-immigrants-from-one-tiny-asian-country-are-on-welfare-but-they-live-better-than-you has waited 1d 5h to be published: check that dud is on and signed in to Substack (run login.cmd)"
-  ],
-  "substack_unreachable": true
+  ]
 }
