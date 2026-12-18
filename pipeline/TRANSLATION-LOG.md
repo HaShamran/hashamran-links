@@ -1108,3 +1108,26 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   as Jewish Orthodoxy); "nationalist reformer" = ״רפורמטור לאומי״.
 - Pass 2 (1 major, 16 minor): a title ״...במרוץ לאו״ם״ must say the race is for Secretary-General. "Sources told this
   publication" must not become ״אמרו לנו״: on השמרן it reads as our own scoop; name the outlet. "understands" is a hedge.
+
+### 2026-12-18 · 2026-12-03-stepman-woke-is-back-the-lefts-attack-on-john-wayne-is-just-the-beginning
+- Daily Signal column, about 830 words. Queue URL was malformed (two URLs glued); extracted from the clean dailysignal.com
+  URL. Summary bullets, "Trending" box and promo dropped.
+- Title: a cut-down ״ג׳ון ויין הוא רק ההתחלה״ is undecodable (beginning of what?) and drops the attacker; final
+  ״מתקפת השמאל על ג׳ון ויין היא רק ההתחלה״.
+- Terms: "dishonored" ≠ ״יבוזו״ (reads "despised" or, unvowelled, "plundered") → ״יושפלו״; "coiled like a snake" =
+  ״מכורבל כנחש״ (״מפותל״ = winding); "unleash a culture war on" = ״לפתוח במלחמת תרבות נגד״; "racially essentialist" =
+  ״מהותנות גזעית״ (not ״גזעני מהותני״); "more productive" = ״מועיל יותר״ (not ״פורה״); "stand for civilization" = ״ניצבים
+  לצד הציוויליזציה״. Red/blue and "the Duke" need a first-use gloss for Israeli readers.
+- Connectives added to pass qc must carry a relation the English has: reviewer removed an added ״אפוא״ and ״לפיכך״.
+- Fox News David Marcus column on the same John Wayne story: skipped as a duplicate of this one.
+
+### 2026-12-18 · 2026-12-12-joshi-the-illusions-of-egalitarianism
+- Hrishikesh Joshi, Desert Philosophy (Substack), about 3,000 words, on Kekes's *The Illusions of Egalitarianism*.
+  Reader comments dropped; 16 block quotes restored as "> " (extraction lost the markers); one AVIF illustration dropped;
+  Holodomor photo kept with a Hebrew caption. No author bio on the page, so none.
+- Kekes's "merit" (desert) = ״ראויוּת (merit)״, never ״כשרון״ (talent), which collides with Rawls's "natural talents".
+- Book titles: Rawls ״תאוריה של צדק״ (Hebrew Wikipedia), Nietzsche ״שקיעת האלילים״, ״מעבר לטוב ולרע״, Descartes ״הגיונות״.
+- Calques caught: window-dressing ≠ ״קישוט חלון״ (״למראית עין״); shibboleth ≠ ״שיבולת״ (״אות ההיכר״); launchpad ≠
+  ״כר זינוק״ (״קרש קפיצה״); "It would be one thing if" → ״אילו... ניחא״; "plausibly" ≠ ״באופן סביר״; "innocuous" ≠ ״תמימה״
+  (״אינה מזיקה״); "disarming" = ״מפרקת מנשק״; "children of God" = ״ילדי האל״ (״בני האלוהים״ = Genesis 6 beings);
+  "counterparts" ≠ ״עמיתיהם״. ״הכשרים״ (capacities) is a homograph of "kosher": use ״הכושר״.

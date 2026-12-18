@@ -1054,7 +1054,8 @@
     "date": "December 3, 2026",
     "context": "Jarrett Stepman, “Woke Is Back: The Left’s Attack on John Wayne Is Just the Beginning” Daily Signal , December 3, 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
-    "status": "queued"
+    "status": "translated",
+    "post": "posts/2026-12-03-stepman-woke-is-back-the-lefts-attack-on-john-wayne-is-just-the-beginning/post.json"
   },
   {
     "url": "https://foxnews.com/opinion/david-marcus-woke-back-american-icon-john-wayne-first-shameful-scalp.amp",
@@ -1064,6 +1065,109 @@
     "date": "December 2, 2026",
     "context": "David Marcus, “Woke is Back, and American Icon John Wayne is its First Shameful Scalp” Fox News , December 2, 2026",
     "first_seen": "2026-12-11T03:43:53+00:00",
+    "status": "skipped",
+    "note": "Same news story and argument as Stepman (Daily Signal) John Wayne essay, translated 2026-12-18; a second column on it would duplicate."
+  },
+  {
+    "url": "https://desertphilosophy.substack.com/p/the-illusions-of-egalitarianism",
+    "title": "The Illusions of Egalitarianism",
+    "author": "Hrishikesh Joshi",
+    "publication": "Desert Philosophy",
+    "date": "December 12, 2026",
+    "context": "Hrishikesh Joshi, “The Illusions of Egalitarianism” Desert Philosophy , December 12, 2026",
+    "first_seen": "2026-12-18T03:43:57+00:00",
+    "status": "translated",
+    "post": "posts/2026-12-12-joshi-the-illusions-of-egalitarianism/post.json"
+  },
+  {
+    "url": "https://washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms",
+    "title": "Supreme Court Lets Stand Texas, Louisiana Laws on Ten Commandments in Public Schools",
+    "author": "Justin Jouvenal, Michelle Boorstein and Julian Mark",
+    "publication": "The Washington Post",
+    "date": "December 14, 2026",
+    "context": "Justin Jouvenal, Michelle Boorstein and Julian Mark, “Supreme Court Lets Stand Texas, Louisiana Laws on Ten Commandments in Public Schools” The Washington Post , December 14, 2026",
+    "first_seen": "2026-12-18T03:43:57+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://theatlantic.com/politics/2026/12/ai-far-left-communists-oppose-data-centers/689757?taid=6b200eff4cbad50001c923d0",
+    "title": "The Pro-Chinese Communists Guiding The Data-Center Revolt",
+    "author": "Marc Novicoff",
+    "publication": "The Atlantic",
+    "date": "December 14, 2026",
+    "context": "Marc Novicoff, “The Pro-Chinese Communists Guiding The Data-Center Revolt” The Atlantic , December 14, 2026",
+    "first_seen": "2026-12-18T03:43:57+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://chroniclesmagazine.org/view/how-the-neoconservatives-clung-to-power",
+    "title": "How The Neoconservatives Clung to Power",
+    "author": "Paul Gottfried",
+    "publication": "Chronicles",
+    "date": "December 1, 2026",
+    "context": "Paul Gottfried, “How The Neoconservatives Clung to Power” Chronicles , December 1, 2026",
+    "first_seen": "2026-12-18T03:43:57+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://americanmind.org/salvo/jd-vance-and-the-future-of-the-american-right",
+    "title": "JD Vance And The Future of The American Right",
+    "author": "Carson Holloway",
+    "publication": "The American Mind",
+    "date": "December 15, 2026",
+    "context": "Carson Holloway, “JD Vance And The Future of The American Right” The American Mind , December 15, 2026",
+    "first_seen": "2026-12-18T03:43:57+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://nationalconservatism.org/wp-content/uploads/2026/12/AI-Is-Not-Intelligent-First-Things.pdf",
+    "title": "AI is Not Intelligent",
+    "author": "Edward Feser",
+    "publication": "First Things",
+    "date": "December 11, 2026",
+    "context": "Edward Feser, “AI is Not Intelligent” First Things , December 11, 2026",
+    "first_seen": "2026-12-18T03:43:57+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://stateoftheday.us/p/magas-thot-leaders",
+    "title": "MAGA’s Thot Leaders",
+    "author": "Amber Duke",
+    "publication": "State of The Day",
+    "date": "December 16, 2026",
+    "context": "Amber Duke, “MAGA’s Thot Leaders” State of The Day , December 16, 2026",
+    "first_seen": "2026-12-18T03:43:57+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://deseret.com/politics/2026/12/16/jordan-peterson-emerges-for-first-interview-in-17-months-to-talk-about-faith-nick-fuentes-and-suffering",
+    "title": "In His First Interview Since Disappearing, a Suffering Jordan Peterson Makes The Case For Belief",
+    "author": "Brigham Tomco",
+    "publication": "Deseret",
+    "date": "December 16, 2026",
+    "context": "Brigham Tomco, “In His First Interview Since Disappearing, a Suffering Jordan Peterson Makes The Case For Belief” Deseret , December 16, 2026",
+    "first_seen": "2026-12-18T03:43:57+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://nationalconservatism.org/wp-content/uploads/2026/12/theblaze.com-The-nation-of-ideas-is-becoming-a-nation-of-nowhere-1.pdf",
+    "title": "The ‘Nation of Ideas’ is Becoming a Nation of Nowhere",
+    "author": "Auron MacIntyre",
+    "publication": "The Blaze",
+    "date": "December 3, 2026",
+    "context": "Auron MacIntyre, “The ‘Nation of Ideas’ is Becoming a Nation of Nowhere” The Blaze , December 3, 2026",
+    "first_seen": "2026-12-18T03:43:57+00:00",
+    "status": "skipped",
+    "note": "2026-12-18: duplicate of the MacIntyre essay already translated and live (posts/2026-12-03-macintyre-the-nation-of-ideas-is-becoming-a-nation-of-nowhere)"
+  },
+  {
+    "url": "https://dailywire.com/news/do-not-succumb-to-jd-vance-derangement-syndrome",
+    "title": "Do Not Succumb to JD Vance Derangement Syndrome",
+    "author": "Ben Domenech",
+    "publication": "Daily Wire",
+    "date": "December 15, 2026",
+    "context": "Ben Domenech, “Do Not Succumb to JD Vance Derangement Syndrome” Daily Wire , December 15, 2026",
+    "first_seen": "2026-12-18T03:43:57+00:00",
     "status": "queued"
   }
 ]
