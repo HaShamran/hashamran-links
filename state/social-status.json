@@ -1,17 +1,9 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": {
-    "slot": "2026-12-18#1",
-    "slug": "2026-12-01-miller-hold-fast",
-    "quote": 0,
-    "text": "״תוצאתה של מערכת בחירות אחת אינה מכריעה את המאבק על נשמתה של אמריקה, כשם שחבטה אחת במחבט גולף אינה קובעת את תוצאת הסיבוב כולו.״ וייד מילר ב־Chronicles.\n\nhttps://hashamran.github.io/hashamran-links/2026-12-01-miller-hold-fast.html",
-    "at": "2026-12-18T14:05:31+00:00",
-    "buffer_id": "6b253dac357e9bab2bc8ea50"
-  },
+  "tweet": null,
   "alerts": [
     "2026-12-02-nationalpulse-hungarys-dark-horse-in-the-deadlocked-un-secretary-general-race has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-12-04-vance-the-era-of-rationalization-is-over has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)"
-  ],
-  "substack_unreachable": true
+  ]
 }
