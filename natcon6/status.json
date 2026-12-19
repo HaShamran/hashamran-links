@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T02:36:59+00:00",
+  "checked_at": "2026-12-19T15:57:26+00:00",
   "speakers": 44,
   "do_not_post": [
     "Yoram Hazony",
@@ -52,7 +52,7 @@
   "scheduled": 40,
   "waiting_in_buffer": 0,
   "left": 0,
-  "open_slots": 69,
+  "open_slots": 68,
   "alerts": [
     "Every speaker in speakers.csv has been posted. Add more speakers to keep posting."
   ],
