@@ -1131,3 +1131,26 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   ״כר זינוק״ (״קרש קפיצה״); "It would be one thing if" → ״אילו... ניחא״; "plausibly" ≠ ״באופן סביר״; "innocuous" ≠ ״תמימה״
   (״אינה מזיקה״); "disarming" = ״מפרקת מנשק״; "children of God" = ״ילדי האל״ (״בני האלוהים״ = Genesis 6 beings);
   "counterparts" ≠ ״עמיתיהם״. ״הכשרים״ (capacities) is a homograph of "kosher": use ״הכושר״.
+
+### 2026-12-19 · 2026-12-15-holloway-jd-vance-and-the-future-of-the-american-right
+- The American Mind op-ed, about 1,050 words, defending Vance's Samford speech. Claremont disclaimer and related-post
+  images dropped. Bio from the essay page (book title: ״אין חירות להוצאת דיבה״; libel = דיבה, not השמצה).
+- The Vance passage it quotes is kept word for word as already published in our Samford post: the same speech must read
+  the same on השמרן, even where a fix-checker would phrase it differently.
+- Caught: "risk making it toxic" ≠ ״מסכנים את הפיכתה לרעל״ (that means endangering the outcome) → ״עלולים להפוך אותה״;
+  golden ticket ≠ ״כרטיס זהב״ → ״מתכון בטוח״; ״פוליטיקה״ has no construct form ״פוליטיקה הבחירות״; "conservative
+  orthodoxy" ≠ ״הדוגמה״ (reads "the example"); politically viable = ״בעל סיכוי פוליטי״, not ״בר־קיימא״; "in modern
+  times" ≠ ״בעת החדשה״ (a period name); "cost him the election" ≠ ״עלו לו בהפסד״ → ״פגעו בו בבחירות״.
+
+### 2026-12-19 · 2026-12-01-gottfried-how-the-neoconservatives-clung-to-power
+- Chronicles essay, about 2,800 words. Hard-line opinion from a mainstream conservative outlet, so translated per Hadar's
+  15 Dec rule. No author bio on the page.
+- "Jewish nationalists" = ״יהודים לאומיים״: the first draft had ״לאומנים״, caught before qc. Never ״לאומן״.
+- Title: ״בשלטון״ alone reads as government; the essay is about power inside the movement → ״כך נאחזו הניאו־שמרנים
+  בשלטון בימין״ (״נאחזו״ keeps "clung").
+- Caught: "Vance straddle" ≠ ״הפיסוק״ (punctuation!) → ״התמרון הכפול״; propositional nation = ״רעיונית״ (glossary);
+  Schmitt = ״המושג של הפוליטי״; grist for the mill = ״מביאה מים לטחנתם״; fishing expedition = ״לחטט בעברו״;
+  "used to excess" ≠ ״נעשה בה שימוש״ → ״נשחקה מרוב שימוש״; "in relative terms" ≠ ״במונחים יחסיים״ → ״כעניין יחסי״;
+  the Warren Court needs ״בית המשפט העליון בראשות ארל וורן״.
+- Not translated today: WaPo Ten Commandments report (paywalled, 381 words came through) and The Atlantic data-center
+  piece (failed: Cloudflare bot check, Firecrawl 403).

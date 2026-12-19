@@ -1087,7 +1087,8 @@
     "date": "December 14, 2026",
     "context": "Justin Jouvenal, Michelle Boorstein and Julian Mark, “Supreme Court Lets Stand Texas, Louisiana Laws on Ten Commandments in Public Schools” The Washington Post , December 14, 2026",
     "first_seen": "2026-12-18T03:43:57+00:00",
-    "status": "queued"
+    "status": "paywalled",
+    "note": "WaPo paywall: only 381 words of a news report came through. No bypass."
   },
   {
     "url": "https://theatlantic.com/politics/2026/12/ai-far-left-communists-oppose-data-centers/689757?taid=6b200eff4cbad50001c923d0",
@@ -1097,7 +1098,8 @@
     "date": "December 14, 2026",
     "context": "Marc Novicoff, “The Pro-Chinese Communists Guiding The Data-Center Revolt” The Atlantic , December 14, 2026",
     "first_seen": "2026-12-18T03:43:57+00:00",
-    "status": "queued"
+    "status": "failed",
+    "note": "Blocked by Cloudflare bot check; Firecrawl refused (403)."
   },
   {
     "url": "https://chroniclesmagazine.org/view/how-the-neoconservatives-clung-to-power",
@@ -1107,7 +1109,8 @@
     "date": "December 1, 2026",
     "context": "Paul Gottfried, “How The Neoconservatives Clung to Power” Chronicles , December 1, 2026",
     "first_seen": "2026-12-18T03:43:57+00:00",
-    "status": "queued"
+    "status": "translated",
+    "post": "posts/2026-12-01-gottfried-how-the-neoconservatives-clung-to-power/post.json"
   },
   {
     "url": "https://americanmind.org/salvo/jd-vance-and-the-future-of-the-american-right",
@@ -1117,7 +1120,8 @@
     "date": "December 15, 2026",
     "context": "Carson Holloway, “JD Vance And The Future of The American Right” The American Mind , December 15, 2026",
     "first_seen": "2026-12-18T03:43:57+00:00",
-    "status": "queued"
+    "status": "translated",
+    "post": "posts/2026-12-15-holloway-jd-vance-and-the-future-of-the-american-right/post.json"
   },
   {
     "url": "https://nationalconservatism.org/wp-content/uploads/2026/12/AI-Is-Not-Intelligent-First-Things.pdf",
