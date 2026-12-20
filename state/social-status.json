@@ -3,8 +3,9 @@
   "relays_written": [],
   "tweet": null,
   "alerts": [
-    "2026-12-01-gottfried-how-the-neoconservatives-clung-to-power has waited 1d 2h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-12-01-gottfried-how-the-neoconservatives-clung-to-power has waited 1d 3h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-12-12-joshi-the-illusions-of-egalitarianism has waited 2d 2h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-12-15-holloway-jd-vance-and-the-future-of-the-american-right has waited 1d 2h to be published: check that dud is on and signed in to Substack (run login.cmd)"
-  ]
+    "2026-12-15-holloway-jd-vance-and-the-future-of-the-american-right has waited 1d 3h to be published: check that dud is on and signed in to Substack (run login.cmd)"
+  ],
+  "substack_unreachable": true
 }
