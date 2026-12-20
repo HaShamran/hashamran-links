@@ -1131,7 +1131,8 @@
     "date": "December 11, 2026",
     "context": "Edward Feser, “AI is Not Intelligent” First Things , December 11, 2026",
     "first_seen": "2026-12-18T03:43:57+00:00",
-    "status": "queued"
+    "status": "translated",
+    "post": "posts/2026-12-11-feser-ai-is-not-intelligent/post.json"
   },
   {
     "url": "https://stateoftheday.us/p/magas-thot-leaders",
@@ -1141,7 +1142,8 @@
     "date": "December 16, 2026",
     "context": "Amber Duke, “MAGA’s Thot Leaders” State of The Day , December 16, 2026",
     "first_seen": "2026-12-18T03:43:57+00:00",
-    "status": "queued"
+    "status": "translated",
+    "post": "posts/2026-12-16-duke-magas-thot-leaders/post.json"
   },
   {
     "url": "https://deseret.com/politics/2026/12/16/jordan-peterson-emerges-for-first-interview-in-17-months-to-talk-about-faith-nick-fuentes-and-suffering",

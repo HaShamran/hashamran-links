@@ -1154,3 +1154,25 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   the Warren Court needs ״בית המשפט העליון בראשות ארל וורן״.
 - Not translated today: WaPo Ten Commandments report (paywalled, 381 words came through) and The Atlantic data-center
   piece (failed: Cloudflare bot check, Firecrawl 403).
+
+### 2026-12-20 · 2026-12-11-feser-ai-is-not-intelligent
+- Edward Feser, First Things (NatCon-hosted PDF of the web page), about 1,600 words. Site navigation, sidebar and
+  footer stripped; PDF line breaks joined. Bio from the page. No images, so brand cover.
+- Terms: Chinese Room = ״החדר הסיני״ and intentionality = ״התכוונות״ (Hebrew Wikipedia); simulation/simulate =
+  ״הדמיה/לדמות״ throughout, including the subtitle (not ״לחקות״); "manipulate symbols" = ״לטפל בסמלים״, not ״לתפעל״
+  (operating a machine); "reduce X to" = ״להסביר כ... בלבד״ / ״לפרק ל...״, not ״לצמצם״; "doing arithmetic" = ״ביצוע
+  פעולות חשבון״ (bare ״חשבון״ reads as a bill); "Now," in an argument = ״ובכן,״, not ״והנה,״; ״משמעות״ is feminine
+  (״מובנית״). Penn and Teller need ״צמד הקוסמים״ for Israeli readers.
+- An English sentence quoted inside Hebrew needs its question mark at the end plus an LRM mark.
+
+### 2026-12-20 · 2026-12-16-duke-magas-thot-leaders
+- Amber Duke, State of The Day (Substack), about 1,800 words. The paywall marker was only the upgrade box; the full text
+  came through. Reader comments and "More from" dropped.
+- Title: the English puns on a sexual slur ("thot"); the Hebrew title does not render it. ״משפיעניות הימין״ alone reads as
+  the Israeli right → ״הימין האמריקני״. Same for ״הגבול הדרומי״ → ״של ארצות הברית״.
+- Repentance = ״חזרה בתשובה״ (bare ״תשובה״ reads "answer"); qualification = ״כישור״, not ״הכשרה״ (training); "quite a
+  stretch" = ״מוגזמת למדי״ (not ״מתיחה״, not ״מרחיקת לכת״); "dismissed as trolling" = ״פטרה כטרולינג״ (״ביטלה״ is a
+  calque); ״קנאים״ reads "zealots" → ״מקנאים״; feminization = ״פמיניזציה״; a woman contact = ״אשת קשר״.
+- qc connectives: reviewer removed an added ״הרי״ and ״אפוא״ with no English relation; replaced by ״יתר על כן״ (English
+  "also") and ״שכן״ (the line explains the one before).
+- Not translated: nothing failed today; Jordan Peterson (Deseret) and Domenech (Daily Wire) stay queued.
