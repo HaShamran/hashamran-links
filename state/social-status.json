@@ -1,10 +1,17 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-12-21#1",
+    "slug": "2026-12-01-gottfried-how-the-neoconservatives-clung-to-power",
+    "quote": 0,
+    "text": "״מעמדם השולט נובע פחות מיכולתם לנצח בוויכוחים ויותר מכוחם לחסל יריבים או לדחוק אותם לשוליים.״ פול גוטפריד על הניאו־שמרנים.\n\nhttps://hashamran.github.io/hashamran-links/2026-12-01-gottfried-how-the-neoconservatives-clung-to-power.html",
+    "at": "2026-12-21T14:05:28+00:00",
+    "buffer_id": "6b293229c541a1599b4e52ea"
+  },
   "alerts": [
-    "2026-12-11-feser-ai-is-not-intelligent has waited 1d 9h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-12-16-duke-magas-thot-leaders has waited 1d 9h to be published: check that dud is on and signed in to Substack (run login.cmd)"
+    "2026-12-11-feser-ai-is-not-intelligent has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-12-16-duke-magas-thot-leaders has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)"
   ],
   "substack_unreachable": true
 }
