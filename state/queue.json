@@ -1153,7 +1153,8 @@
     "date": "December 16, 2026",
     "context": "Brigham Tomco, “In His First Interview Since Disappearing, a Suffering Jordan Peterson Makes The Case For Belief” Deseret , December 16, 2026",
     "first_seen": "2026-12-18T03:43:57+00:00",
-    "status": "queued"
+    "status": "translated",
+    "post": "posts/2026-12-16-tomco-jordan-peterson-makes-the-case-for-belief/post.json"
   },
   {
     "url": "https://nationalconservatism.org/wp-content/uploads/2026/12/theblaze.com-The-nation-of-ideas-is-becoming-a-nation-of-nowhere-1.pdf",
@@ -1174,6 +1175,15 @@
     "date": "December 15, 2026",
     "context": "Ben Domenech, “Do Not Succumb to JD Vance Derangement Syndrome” Daily Wire , December 15, 2026",
     "first_seen": "2026-12-18T03:43:57+00:00",
-    "status": "queued"
+    "status": "paywalled",
+    "note": "Daily Wire members wall: only the first two paragraphs came through (\"Continue Reading / Log In\"). No bypass."
+  },
+  {
+    "url": "https://restoringthewest.com/p/oxford-is-shaping-britains-future",
+    "title": "Oxford is Shaping Britain’s Future. That Should Worry Everyone.",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "failed",
+    "source": "backfill",
+    "note": "Site TLS certificate invalid (ERR_CERT_AUTHORITY_INVALID) and Firecrawl HTTP 500 on two tries."
   }
 ]

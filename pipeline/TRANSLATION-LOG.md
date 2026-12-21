@@ -1176,3 +1176,19 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
 - qc connectives: reviewer removed an added ״הרי״ and ״אפוא״ with no English relation; replaced by ״יתר על כן״ (English
   "also") and ״שכן״ (the line explains the one before).
 - Not translated: nothing failed today; Jordan Peterson (Deseret) and Domenech (Daily Wire) stay queued.
+
+### 2026-12-21 · 2026-12-16-tomco-jordan-peterson-makes-the-case-for-belief
+- Deseret News profile by Brigham Tomco, about 6,000 words: Peterson's first interview after 17 months of illness.
+  Summary bullets at the top dropped; the five photos kept. No author bio on the page.
+- Title: ״ג׳ורדן פיטרסון שב מן התהום״ said the opposite of the essay (he is still in the pit) → ״ממעמקים: ג׳ורדן פיטרסון
+  והטיעון בעד אמונה״. A title must not resolve what the essay leaves open.
+- "white nationalist": first draft had ״לאומן״ (forbidden) and the glossary's ״גזען לבן״ shifts the meaning → ״דוגל
+  בלאומיות לבנה״. Fix the glossary entry.
+- Caught: conspiracists = ״הוגי קונספירציות״ (״קונספירטורים״ = conspirators); prescient ≠ ״נבואיות״ (the next line is
+  about prophecy) → ״מרחיקות ראות״; bristles = ״מתקומם״ (not ״מזדקף״); bad actors = ״גורמים זדוניים״; group-based
+  thinking ≠ ״חשיבה קבוצתית״ (groupthink); religionists ≠ ״אנשי דת״ (clergy); bigot ≠ ״קנאי״ (zealot); catastrophist =
+  ״קטסטרופיסט״, not ״נביא זעם״; grace before a meal ≠ ״ברכת המזון״ (the Jewish blessing after); ark ≠ ״כתיבה״ (reads
+  "writing") → ״כתיבת נח״; sect ≠ ״כת״ (cult) → ״זרם״; accreditation = ״הסמכה״; plural ״אוניברסיטאות״; martyrdom = ״מות
+  קדושים״ (not ״קידוש השם״, a Jewish term); marital divorce ״גירושים״ trips the deportations glossary check → ״פירוק נישואים״.
+- Not translated today: Domenech, Daily Wire (paywalled, members wall); Restoring the West "Oxford is Shaping Britain's
+  Future" (failed: invalid TLS certificate and Firecrawl 500).

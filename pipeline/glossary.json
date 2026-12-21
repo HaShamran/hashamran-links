@@ -1918,11 +1918,11 @@
  },
  {
   "en": "white nationalist",
-  "he": "גזען לבן",
+  "he": "דוגל בלאומיות לבנה",
   "avoid": [
    "לאומן לבן"
   ],
-  "note": "never לאומן (Hadar 2026-11-08)"
+  "note": "not גזען לבן (shifts meaning) and never לאומן (house rule)"
  },
  {
   "en": "Fall of man (theology)",
@@ -2311,5 +2311,39 @@
   "en": "quite a stretch (argument)",
   "he": "מוגזם למדי",
   "note": "not מתיחה"
+ },
+ {
+  "en": "conspiracist / conspiracy theorist",
+  "he": "הוגה קונספירציות",
+  "note": "קונספירטור = conspirator"
+ },
+ {
+  "en": "bigot",
+  "he": "בעל דעות קדומות",
+  "note": "קנאי = zealot"
+ },
+ {
+  "en": "grace (before a meal, Christian)",
+  "he": "הברכה שלפני הארוחה",
+  "note": "ברכת המזון is the Jewish blessing after"
+ },
+ {
+  "en": "sect (Christian denomination)",
+  "he": "זרם",
+  "note": "כת = cult"
+ },
+ {
+  "en": "martyrdom (Christian)",
+  "he": "מות קדושים",
+  "note": "not קידוש השם"
+ },
+ {
+  "en": "prescient",
+  "he": "מרחיק ראות"
+ },
+ {
+  "en": "bad actors",
+  "he": "גורמים זדוניים",
+  "note": "calque: שחקנים רעים"
  }
 ]
