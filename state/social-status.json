@@ -1,8 +1,16 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-12-22#1",
+    "slug": "2026-12-16-duke-magas-thot-leaders",
+    "quote": 0,
+    "text": "״חזרה בתשובה היא דבר טוב, אך אין היא כישור מקצועי, וגם אינה מקנה מומחיות תאולוגית.״ אמבר דיוק על כוכבות פורנו לשעבר שהפכו למורות דרך נוצריות.\n\nhttps://hashamran.github.io/hashamran-links/2026-12-16-duke-magas-thot-leaders.html",
+    "at": "2026-12-22T14:05:27+00:00",
+    "buffer_id": "6b2a83a8eaf370008999365d"
+  },
   "alerts": [
-    "2026-12-16-tomco-jordan-peterson-makes-the-case-for-belief has waited 1d 9h to be published: check that dud is on and signed in to Substack (run login.cmd)"
-  ]
+    "2026-12-16-tomco-jordan-peterson-makes-the-case-for-belief has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)"
+  ],
+  "substack_unreachable": true
 }
