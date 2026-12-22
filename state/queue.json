@@ -1185,5 +1185,29 @@
     "status": "failed",
     "source": "backfill",
     "note": "Site TLS certificate invalid (ERR_CERT_AUTHORITY_INVALID) and Firecrawl HTTP 500 on two tries."
+  },
+  {
+    "url": "https://dailywire.com/news/the-neutrality-myth-liberty-order-and-the-common-good",
+    "title": "The Neutrality Myth: Liberty, Order, and the Common Good",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-08-04-walker-the-neutrality-myth-liberty-order-and-the-common-good/post.json"
+  },
+  {
+    "url": "https://firstthings.com/the-founders-and-the-common-good",
+    "title": "The Founders and the Common Good",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-07-21-munoz-the-founders-and-the-common-good/post.json"
+  },
+  {
+    "url": "https://firstthings.com/a-catholic-moment-or-an-evangelical-century",
+    "title": "A Catholic Moment or an Evangelical Century?",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-08-03-cline-a-catholic-moment-or-an-evangelical-century/post.json"
   }
 ]

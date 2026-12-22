@@ -332,17 +332,20 @@
   "https://dailywire.com/news/the-neutrality-myth-liberty-order-and-the-common-good": {
     "title": "The Neutrality Myth: Liberty, Order, and the Common Good",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-22T03:43:46+00:00"
   },
   "https://firstthings.com/the-founders-and-the-common-good": {
     "title": "The Founders and the Common Good",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-22T03:43:46+00:00"
   },
   "https://firstthings.com/a-catholic-moment-or-an-evangelical-century": {
     "title": "A Catholic Moment or an Evangelical Century?",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-22T03:43:46+00:00"
   },
   "https://washingtonmonthly.com/2026/07/29/the-quiet-redesign-of-the-bachelors-degree": {
     "title": "The Quiet Redesign of the Bachelor’s Degree",

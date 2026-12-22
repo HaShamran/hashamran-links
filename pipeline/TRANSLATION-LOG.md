@@ -1192,3 +1192,36 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   קדושים״ (not ״קידוש השם״, a Jewish term); marital divorce ״גירושים״ trips the deportations glossary check → ״פירוק נישואים״.
 - Not translated today: Domenech, Daily Wire (paywalled, members wall); Restoring the West "Oxford is Shaping Britain's
   Future" (failed: invalid TLS certificate and Firecrawl 500).
+
+### 2026-12-22 · 2026-08-04-walker-the-neutrality-myth-liberty-order-and-the-common-good
+- Andrew T. Walker, The Daily Wire, about 2,700 words. Trailing reader comment and X handle dropped; bio from the
+  essay's own author box ("Managing Editor" = ״העורך המנהל״, not ״העורך הראשי״).
+- common good = ״טובת הכלל״ throughout (it gets a glossary entry); thick/thin = ״עבה/דלה״; intrinsic goods = ״טובין בעלי
+  ערך עצמי״, kept apart from substantive = ״מהותי״; proceduralism and "procedures" must share one root (״פרוצדורליזם/נהלים״
+  broke the link → ״הליכים פורמליים״).
+- Caught: "harbors no doubts" ≠ ״אינו חושש מספקות״ (is not afraid of doubts); ״אינה רשות״ reads "is not an authority" →
+  ״אינה עניין של בחירה״ (quote changed with it); ״השגחתו החסודה״ (pious) → ״הרחומה״; "post-Fall" needs the Fall named
+  (״החטא הקדמון״); ״לנהל של ממש״ is broken (של ממש modifies nouns); imperative ״היה ברור״ reads as past → ״אמור בבירור״;
+  "culture war" = ״מלחמת התרבות״ (singular, US-POLITICS.md). Subtitle: a two-word phrase is ״צירוף״, not ״מילה״.
+
+### 2026-12-22 · 2026-07-21-munoz-the-founders-and-the-common-good
+- Vincent Phillip Muñoz, First Things, about 4,100 words. No author bio on the page, so none. Founders' quotations
+  (Hamilton, Wilson, Madison, Jefferson, Seabury) are our own translations.
+- Title: bare ״האבות המייסדים״ reads as Israel's founders → ״האבות המייסדים של אמריקה״. Same trap: bare ״יום העצמאות״
+  is Israel's → ״יום העצמאות האמריקני״. Any American "national" noun that has an Israeli twin needs the country.
+- liberty/license = ״חירות/הפקרות״; natural-rights republicanism = ״הרפובליקניזם של הזכויות הטבעיות״, glossed once as
+  self-government, not the party. "The Farmer Refuted" = ״הפרכת האיכר״ (not ״האיכר המופרך״); A. W. Farmer = "A Westchester
+  Farmer"; Seabury was loyal to the British crown (״הנאמן לכתר האמריקני״ was wrong). Brackets in a quotation only where
+  the source has them. Shortening ״של״ by construct forms broke ״לגופם או לרכושם של אחרים״ and ״גבולותיה ואת היקפה של״:
+  keep ״של״ where a parallel suffix depends on it.
+
+### 2026-12-22 · 2026-08-03-cline-a-catholic-moment-or-an-evangelical-century
+- Timon Cline, First Things, about 1,170 words. No author bio on the page.
+- Repeat mistake (already in the 2026-12-02 entry): converts ≠ ״מומרים״ (apostates) → ״מצטרפים לכנסייה״; doctrinally ≠
+  ״דוקטרינרי״ (doctrinaire). Searched all posts: the three other hits are correct uses (apostates from Islam; doctrinaire
+  economics; Hanson's "converts" in scare quotes). Both now have glossary entries.
+- Caught: "past half century" first drafted as ״חצי היובל״ (25 years!); frontier ״פרוטסטנטיות הספר״ reads "of the Book" →
+  pointed ״הסְּפָר״; steeple = ״מגדל פעמונים״, not ״צריח״ (minaret/turret); "in recent days" = ״לאחרונה״, not ״בימים
+  האחרונים״; "poster children", "punched above its weight", "ecosystem" are calques; "prodigal children" = ״בניה האובדים״.
+  Obergefell and Dobbs glossed for Israeli readers; "Americanism" glossed as the heresy Leo XIII condemned.
+- Not translated today: none failed; all three queued items done.
