@@ -1,7 +1,14 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-12-23#1",
+    "slug": "2026-08-04-walker-the-neutrality-myth-liberty-order-and-the-common-good",
+    "quote": 0,
+    "text": "״הכיכר הציבורית לעולם אינה ריקה. תמיד ממלא אותה חזון של מישהו על הטוב.״ אנדרו ט. ווקר.\n\nhttps://hashamran.github.io/hashamran-links/2026-08-04-walker-the-neutrality-myth-liberty-order-and-the-common-good.html",
+    "at": "2026-12-23T14:05:24+00:00",
+    "buffer_id": "6b2bd5252753ca5a6809725c"
+  },
   "alerts": [
     "2026-07-21-munoz-the-founders-and-the-common-good has waited 1d 9h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-08-03-cline-a-catholic-moment-or-an-evangelical-century has waited 1d 9h to be published: check that dud is on and signed in to Substack (run login.cmd)"
