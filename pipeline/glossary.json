@@ -2405,5 +2405,68 @@
   "he": "יום העצמאות האמריקני",
   "avoid": [],
   "note": "bare ״יום העצמאות״ is Israel's. Muñoz 2026-12-22"
+ },
+ {
+  "en": "plead the Fifth",
+  "he": "לשמור על זכות השתיקה (התיקון החמישי)",
+  "avoid": [],
+  "note": "not ״נאחז״. Adams 2026-12-23"
+ },
+ {
+  "en": "accountability (hold to account)",
+  "he": "דין וחשבון",
+  "avoid": [],
+  "note": "keep one term; ״אחריות״ is responsibility. Adams 2026-12-23"
+ },
+ {
+  "en": "hacks (journalists)",
+  "he": "כתבלבים",
+  "avoid": [],
+  "note": "Adams 2026-12-23"
+ },
+ {
+  "en": "lab leak",
+  "he": "הדליפה מן המעבדה",
+  "avoid": [],
+  "note": "Adams 2026-12-23"
+ },
+ {
+  "en": "newspaper of record",
+  "he": "עיתון דגל",
+  "avoid": [
+   "עיתון רשומות",
+   "עיתוני הרשומות"
+  ],
+  "note": "״רשומות״ is Israel's official gazette. O'Neill 2026-12-23"
+ },
+ {
+  "en": "illegal arrivals / illegal immigrants",
+  "he": "מהגרים שהגיעו שלא כחוק, מהגרים בלתי חוקיים",
+  "avoid": [],
+  "note": "not ״מסתננים״ (Israeli term for African asylum seekers). O'Neill 2026-12-23"
+ },
+ {
+  "en": "keffiyeh",
+  "he": "כאפייה",
+  "avoid": [],
+  "note": "Hebrew Wikipedia; ״כפייה״ reads coercion. O'Neill 2026-12-23"
+ },
+ {
+  "en": "euphemism",
+  "he": "לשון נקייה (הלשון הנקייה)",
+  "avoid": [],
+  "note": "O'Neill 2026-12-23"
+ },
+ {
+  "en": "red rag to a bull",
+  "he": "סדין אדום",
+  "avoid": [],
+  "note": "O'Neill 2026-12-23"
+ },
+ {
+  "en": "asylum seeker",
+  "he": "מבקש מקלט",
+  "avoid": [],
+  "note": "O'Neill 2026-12-23"
  }
 ]

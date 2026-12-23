@@ -1225,3 +1225,25 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
   האחרונים״; "poster children", "punched above its weight", "ecosystem" are calques; "prodigal children" = ״בניה האובדים״.
   Obergefell and Dobbs glossed for Israeli readers; "Americanism" glossed as the heresy Leo XIII condemned.
 - Not translated today: none failed; all three queued items done.
+
+### 2026-12-23 · 2026-08-03-adams-no-one-failed-harder-during-covid-than-our-media
+- Becket Adams, The Hill, about 1,000 words; hard-line media-criticism column, translated per the 15 Dec rule. Bio from
+  the essay's own closing line; related-story thumbnails and the copyright line dropped.
+- Title: ״אף אחד לא נכשל בקורונה יותר מהתקשורת״ reads as the Israeli media ("failed in Corona") → ״העיתונות שהמליכה
+  את פאוצ׳י״. Same TITLES.md §9 trap as the Founders title yesterday: a bare national noun needs its country or a name.
+- pleading the Fifth = ״שמר על זכות השתיקה / נשען על התיקון החמישי״, not ״נאחז״ (desperation the English lacks);
+  accountability = ״דין וחשבון״ throughout (not ״אחריות״); "failed the public" ≠ ״הכשילה״ (made it stumble) → ״כשלה
+  בחובתה כלפי הציבור״; "talking point" ≠ ״מסר תעמולה״; "originated" ≠ ״נוצר״ (reads "engineered") → ״מקורו״; hacks =
+  ״כתבלבים״; "editors Dean Baquet" → ״העורכים, דין באקה,״ (else ״עורכי דין״). An unnamed person keeps the source's
+  (non-)gender: generic masculine, no facts from outside the essay.
+
+### 2026-12-23 · 2026-08-02-oneill-the-overwhelming-migrant-blitz-on-spain
+- Brendan O'Neill, New York Post (adapted from Spiked), about 1,150 words; polemical column, translated faithfully.
+  Advertisement lines, newsletter box and image captions dropped; three photos kept.
+- Israeli-loaded words: "illegal arrivals" ≠ ״מסתננים״; "newspaper of record" ≠ ״עיתון רשומות״ (Israel's gazette) →
+  ״עיתון דגל״; "invaded" in a headline ≠ ״פלושה״ (squatted land) → ״תחת פלישה״; keffiyeh = ״כאפייה״ (״כפייה״ =
+  coercion); red rag = ״סדין אדום״; euphemism with the article = ״הלשון הנקייה״. Keep the author's register: "intruded"
+  is not ״פלשו״, "soft-touch" is ״טרף קל״, "inertia" is ״חוסר מעש״, not ״אוזלת יד״.
+- Title must name the migrants (״הסתערות המהגרים על סאוטה״); bare ״ההסתערות״ reads military.
+- Not translated today: Manno, Washington Monthly, "The Quiet Redesign of the Bachelor's Degree": skipped, not right for
+  השמרן (centre-left policy explainer by a Progressive Policy Institute adviser, no conservative argument).

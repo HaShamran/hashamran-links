@@ -1209,5 +1209,29 @@
     "status": "translated",
     "source": "backfill",
     "post": "posts/2026-08-03-cline-a-catholic-moment-or-an-evangelical-century/post.json"
+  },
+  {
+    "url": "https://washingtonmonthly.com/2026/07/29/the-quiet-redesign-of-the-bachelors-degree",
+    "title": "The Quiet Redesign of the Bachelor’s Degree",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "skipped",
+    "source": "backfill",
+    "note": "2026-12-23 run: not right for השמרן. Washington Monthly policy explainer on bachelor's-degree redesign by a Progressive Policy Institute adviser; no conservative argument"
+  },
+  {
+    "url": "https://thehill.com/opinion/healthcare/6000938-fauci-congress-fifth-amendment",
+    "title": "No One Failed Harder During COVID Than Our Media",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-08-03-adams-no-one-failed-harder-during-covid-than-our-media/post.json"
+  },
+  {
+    "url": "https://nypost.com/2026/08/02/opinion/the-overwhelming-migrant-blitz-on-spain-shatters-globalist-fiction-and-proves-over-leaders-have-abandoned-sovereign-borders",
+    "title": "The Overwhelming Migrant Blitz on Spain Shatters Globalist Fiction and Proves Our Leaders Have Abandoned Sovereign Borders",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-08-02-oneill-the-overwhelming-migrant-blitz-on-spain/post.json"
   }
 ]
