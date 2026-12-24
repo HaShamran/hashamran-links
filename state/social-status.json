@@ -1,18 +1,12 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": {
-    "slot": "2026-12-24#1",
-    "slug": "2026-12-16-tomco-jordan-peterson-makes-the-case-for-belief",
-    "quote": 1,
-    "text": "״אם נביא הוא מי שמצביע על המובן מאליו, אז זה אני.״ ג׳ורדן פיטרסון בראיון ל־Deseret News.\n\nhttps://hashamran.github.io/hashamran-links/2026-12-16-tomco-jordan-peterson-makes-the-case-for-belief.html",
-    "at": "2026-12-24T14:05:48+00:00",
-    "buffer_id": "6b2d26bd19ced2050abc8060"
-  },
+  "tweet": null,
   "alerts": [
-    "2026-07-21-munoz-the-founders-and-the-common-good has waited 2d 9h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-07-21-munoz-the-founders-and-the-common-good has waited 2d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-08-02-oneill-the-overwhelming-migrant-blitz-on-spain has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-08-03-adams-no-one-failed-harder-during-covid-than-our-media has waited 1d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-08-03-cline-a-catholic-moment-or-an-evangelical-century has waited 2d 9h to be published: check that dud is on and signed in to Substack (run login.cmd)"
-  ]
+    "2026-08-03-cline-a-catholic-moment-or-an-evangelical-century has waited 2d 10h to be published: check that dud is on and signed in to Substack (run login.cmd)"
+  ],
+  "substack_unreachable": true
 }
