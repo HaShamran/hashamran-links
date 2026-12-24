@@ -1,11 +1,19 @@
 {
   "newly_live": [],
   "relays_written": [],
-  "tweet": null,
+  "tweet": {
+    "slot": "2026-12-24#0",
+    "slug": "2026-08-04-walker-the-neutrality-myth-liberty-order-and-the-common-good",
+    "quote": 2,
+    "text": "״עלינו להתנגד לשתי פנטזיות בבת אחת: שהמדינה יכולה להביא אותנו לשלמות, ושהמדינה יכולה להישאר נייטרלית.״ אנדרו ט. ווקר.\n\nhttps://hashamran.github.io/hashamran-links/2026-08-04-walker-the-neutrality-myth-liberty-order-and-the-common-good.html",
+    "at": "2026-12-24T09:05:25+00:00",
+    "buffer_id": "6b2ce056fbf01ead7300aee4"
+  },
   "alerts": [
     "2026-07-21-munoz-the-founders-and-the-common-good has waited 2d 4h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-08-02-oneill-the-overwhelming-migrant-blitz-on-spain has waited 1d 4h to be published: check that dud is on and signed in to Substack (run login.cmd)",
-    "2026-08-03-adams-no-one-failed-harder-during-covid-than-our-media has waited 1d 4h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-02-oneill-the-overwhelming-migrant-blitz-on-spain has waited 1d 5h to be published: check that dud is on and signed in to Substack (run login.cmd)",
+    "2026-08-03-adams-no-one-failed-harder-during-covid-than-our-media has waited 1d 5h to be published: check that dud is on and signed in to Substack (run login.cmd)",
     "2026-08-03-cline-a-catholic-moment-or-an-evangelical-century has waited 2d 4h to be published: check that dud is on and signed in to Substack (run login.cmd)"
-  ]
+  ],
+  "substack_unreachable": true
 }
