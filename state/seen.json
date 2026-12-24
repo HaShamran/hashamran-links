@@ -368,27 +368,32 @@
   "https://amgreatness.com/2026/08/02/the-rise-and-fall-of-anthony-fauci": {
     "title": "The Rise and Fall of Anthony Fauci",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-24T03:43:51+00:00"
   },
   "https://wsj.com/opinion/iran-is-a-hedgehog-trump-is-a-fox-7f2cf112": {
     "title": "Iran is a Hedgehog, Trump is a Fox",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-24T03:43:51+00:00"
   },
   "https://amgreatness.com/2026/07/28/the-socialist-monster-awakes": {
     "title": "The Socialist Monster Awakens",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-24T03:44:30+00:00"
   },
   "https://hollywoodreporter.com/movies/movie-features/bring-back-hollywood-asshole-joseph-kahn-column-1236653278": {
     "title": "Bring Back the Hollywood Asshole!",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-24T03:44:30+00:00"
   },
   "https://time.com/article/2026/07/23/unitree-china-human-robotics": {
     "title": "The Robots Cometh",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-24T03:44:30+00:00"
   },
   "https://americanmind.org/salvo/how-third-worldism-can-destroy-the-west": {
     "title": "How Third-Worldism Can Destroy the West",
@@ -13673,6 +13678,11 @@
   "https://dailywire.com/news/do-not-succumb-to-jd-vance-derangement-syndrome": {
     "title": "Do Not Succumb to JD Vance Derangement Syndrome",
     "first_seen": "2026-12-18T03:43:57+00:00",
+    "status": "queued"
+  },
+  "https://cbn.com/article/purpose/inside-middle-earth": {
+    "title": "Inside Middle Earth",
+    "first_seen": "2026-12-24T03:43:45+00:00",
     "status": "queued"
   }
 }

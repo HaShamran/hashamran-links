@@ -1247,3 +1247,26 @@ Eydar essays were restructured in English. Newspaper Hebrew: vocabulary only, ne
 - Title must name the migrants (״הסתערות המהגרים על סאוטה״); bare ״ההסתערות״ reads military.
 - Not translated today: Manno, Washington Monthly, "The Quiet Redesign of the Bachelor's Degree": skipped, not right for
   השמרן (centre-left policy explainer by a Progressive Policy Institute adviser, no conservative argument).
+
+### 2026-12-24 · 2026-07-28-hanson-the-socialist-monster-awakens
+- Victor Davis Hanson, American Greatness, about 1,800 words; the page itself starts at the first subhead (reviewer
+  checked the live page). Bio from the essay's author box, book titles glossed in Hebrew.
+- Caught: "lower the bar for extremism" went through three wrong drafts (״הנמיכו את רף הקיצוניות״ reads "reduced
+  extremism"; "the bar above which one is extreme" inverts it) → ״הרחיקו את הגבול שמעבר לו נחשבת עמדה לקיצונית״. Any
+  "bar" idiom: say which way the line moved. "would-be assassin" ≠ bare ״מתנקש״ (reads as a successful one); "how this
+  plays out" ≠ ״איך מסתדר״ → ״לאן יוביל״; "canonization" ≠ ״הקדשה״ (dedication) → ״העלאה לדרגת קדוש״; "hoaxes" ≠
+  ״מתיחות״ (pranks); minority leader = ״מנהיגת המיעוט״; US Cabinet ≠ ״הקבינט״ → ״הממשלה״; "born ... by" = ״נוצרו״.
+  Glossary checks caught deportations = ״גירוש״ (not ״גירושים״) and Middle America = ״אמריקה העממית״.
+- Counted connectives are qc.py's list only: ״יתרה מזו״ and ״במילים אחרות״ do not count; ״יתר על כן״, ״כלומר״ do.
+
+### 2026-12-24 · 2026-07-27-kahn-bring-back-the-hollywood-asshole
+- Joseph Kahn, The Hollywood Reporter, about 1,400 words; brash, profane first column by a music-video director. Bio from
+  the essay's closing line; related stories and the subscribe line dropped; five photos kept.
+- "asshole" = ״מניאק״ (register kept); "Stop fucking around" = ״תפסיקו לזיין את השכל״. "having a soul" ≠ ״להחזיק נשמה״
+  (barely alive) → ״להיות בעלי נשמה״. Connective padding must fit the register: ״ברם״ and ״לפיכך״ were too stiff for a
+  brash column, and "But." as a punchline stays ״אבל.״; find counted connectives where the English has a real joint.
+- Glosses must be right: Dan Lin heads Netflix's film division, not "content"; Vanguard is an asset manager (״ענקית
+  ההשקעות״), not a fund; Kirkland = Costco's house brand.
+- Not translated today: Kimball, "The Rise and Fall of Anthony Fauci" (American Greatness), held for Hadar: it endorses
+  a list of medical claims as fact (mRNA shots dangerous, ivermectin worked). Mead, WSJ: paywalled. Basham, CBN "Inside
+  Middle Earth": skipped, a 2003 article re-dated 22 Dec 2026 by a site migration.

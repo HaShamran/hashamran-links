@@ -1233,5 +1233,55 @@
     "status": "translated",
     "source": "backfill",
     "post": "posts/2026-08-02-oneill-the-overwhelming-migrant-blitz-on-spain/post.json"
+  },
+  {
+    "url": "https://cbn.com/article/purpose/inside-middle-earth",
+    "title": "Inside Middle Earth",
+    "author": "Megan Basham",
+    "publication": "The Christian Broadcasting Network",
+    "date": "December 22, 2026",
+    "context": "Megan Basham, “Inside Middle Earth” The Christian Broadcasting Network , December 22, 2026",
+    "first_seen": "2026-12-24T03:43:45+00:00",
+    "status": "skipped",
+    "note": "2026-12-24 run: not right as a new post. It is Megan Basham's 2003 Return of the King junket report (Iraq war as current events), re-dated 22 Dec 2026 by a CBN site migration"
+  },
+  {
+    "url": "https://amgreatness.com/2026/08/02/the-rise-and-fall-of-anthony-fauci",
+    "title": "The Rise and Fall of Anthony Fauci",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "held",
+    "source": "backfill",
+    "note": "2026-12-24 run: held for Hadar. The column endorses, as fact, a list of medical claims (vaccines dangerous, ivermectin and hydroxychloroquine worked, masks and distancing a hoax, remdesivir a killer). Publishing that automatically under השמרן is an editorial call; asked in the daily-run thread"
+  },
+  {
+    "url": "https://wsj.com/opinion/iran-is-a-hedgehog-trump-is-a-fox-7f2cf112",
+    "title": "Iran is a Hedgehog, Trump is a Fox",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "paywalled",
+    "source": "backfill",
+    "note": "2026-12-24 run: WSJ paywall, only the 377-word preview came through; no bypass"
+  },
+  {
+    "url": "https://amgreatness.com/2026/07/28/the-socialist-monster-awakes",
+    "title": "The Socialist Monster Awakens",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-07-28-hanson-the-socialist-monster-awakens/post.json"
+  },
+  {
+    "url": "https://hollywoodreporter.com/movies/movie-features/bring-back-hollywood-asshole-joseph-kahn-column-1236653278",
+    "title": "Bring Back the Hollywood Asshole!",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "translated",
+    "source": "backfill",
+    "post": "posts/2026-07-27-kahn-bring-back-the-hollywood-asshole/post.json"
+  },
+  {
+    "url": "https://time.com/article/2026/07/23/unitree-china-human-robotics",
+    "title": "The Robots Cometh",
+    "first_seen": "2026-10-21T23:06:44+00:00",
+    "status": "queued",
+    "source": "backfill"
   }
 ]
