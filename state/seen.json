@@ -398,12 +398,14 @@
   "https://americanmind.org/salvo/how-third-worldism-can-destroy-the-west": {
     "title": "How Third-Worldism Can Destroy the West",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-25T03:43:59+00:00"
   },
   "https://townhall.com/columnists/kurtschlichter/2026/07/23/democrats-are-walking-into-a-minefield-n2679951": {
     "title": "Democrats are Walking Into a Minefield",
     "first_seen": "2026-10-21T23:06:44+00:00",
-    "status": "baseline"
+    "status": "queued",
+    "backfilled_at": "2026-12-25T03:43:59+00:00"
   },
   "https://wsj.com/opinion/if-britain-has-a-new-prime-minister-its-a-day-ending-in-y-4240d7ff": {
     "title": "If Britain Has a New Prime Minister, It’s a Day Ending in Y",
