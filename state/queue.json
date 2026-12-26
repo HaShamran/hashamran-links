@@ -1297,5 +1297,65 @@
     "first_seen": "2026-10-21T23:06:44+00:00",
     "status": "queued",
     "source": "backfill"
+  },
+  {
+    "url": "https://nationalconservatism.org/wp-content/uploads/2026/12/We-Should-Treat-Divorce-Like-the-Tragedy-It-Is.pdf",
+    "title": "We Should Treat Divorce Like the Tragedy It Is",
+    "author": "Louise Perry",
+    "publication": "The New York Times",
+    "date": "December 20, 2026",
+    "context": "Louise Perry, “We Should Treat Divorce Like the Tragedy It Is” The New York Times , December 20, 2026",
+    "first_seen": "2026-12-26T03:43:51+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://cityjournal.substack.com/p/the-gop-should-want-to-win-new-york",
+    "title": "The GOP Should Want to Win New York City",
+    "author": "Philip Reichert",
+    "publication": "City Journal",
+    "date": "December 16, 2026",
+    "context": "Philip Reichert, “The GOP Should Want to Win New York City” City Journal , December 16, 2026",
+    "first_seen": "2026-12-26T03:43:51+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://letter.palladiummag.com/p/the-meaning-and-end-of-religious",
+    "title": "The Meaning and End of Religious Studies",
+    "author": "Benjamin Parry",
+    "publication": "The Palladium Letter",
+    "date": "December 22, 2026",
+    "context": "Benjamin Parry, “The Meaning and End of Religious Studies” The Palladium Letter , December 22, 2026",
+    "first_seen": "2026-12-26T03:43:51+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://americanmind.org/salvo/what-is-total-boomer-luxury-communism",
+    "title": "What Is Total Boomer Luxury Communism?",
+    "author": "Russ Greene",
+    "publication": "The American Mind",
+    "date": "December 10, 2025",
+    "context": "Russ Greene, “What Is Total Boomer Luxury Communism?” The American Mind , December 10, 2025",
+    "first_seen": "2026-12-26T03:43:51+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://nationalconservatism.org/wp-content/uploads/2026/12/Opinion-_-Josh-Hawley_-We-Got-a-Lot-Wrong-This-Year.-Republicans-Need-to-Admit-It.-The-New-York-Times.pdf",
+    "title": "We Got a Lot Wrong This Year. Republicans Need to Admit It.",
+    "author": "Josh Hawley",
+    "publication": "The New York Times",
+    "date": "December 17, 2026",
+    "context": "Josh Hawley, “We Got a Lot Wrong This Year. Republicans Need to Admit It.” The New York Times , December 17, 2026",
+    "first_seen": "2026-12-26T03:43:51+00:00",
+    "status": "queued"
+  },
+  {
+    "url": "https://city-journal.org/article/university-civic-centers-liberal-arts-western-civilization",
+    "title": "What Critics Get Wrong About Civics Centers",
+    "author": "John D. Sailer",
+    "publication": "City Journal",
+    "date": "December 17, 2026",
+    "context": "John D. Sailer, “What Critics Get Wrong About Civics Centers” City Journal , December 17, 2026",
+    "first_seen": "2026-12-26T03:43:51+00:00",
+    "status": "queued"
   }
 ]
